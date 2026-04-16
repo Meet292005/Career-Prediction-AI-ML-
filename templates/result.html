@@ -147,36 +147,46 @@
         </div>
     </div>
 </div>
-
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<script>
-    const pro = {{ probabilities | tojson }};
-    const labels = Object.keys(pro);
-    const values = Object.values(pro);
 
-    new Chart(document.getElementById('careerChart'), {
-        type: 'pie',
-        data: {
-            labels: labels,
-            datasets: [{
-                data: values,
-                borderWidth: 1,
-                hoverOffset: 8
-            }]
-        },
-        options: {
-            plugins: {
-                legend: { position: 'top' },
-                tooltip: {
-                    callbacks: {
-                        label: (ctx) => `${ctx.label}: ${parseFloat(ctx.raw).toFixed(2)}%`
+<script>
+    let pro = {};
+
+    try {
+        pro = {{ probabilities | tojson | safe }};
+    } catch (e) {
+        console.log("Error loading probabilities", e);
+        pro = {};
+    }
+
+    const labels = Object.keys(pro || {});
+    const values = Object.values(pro || {});
+
+    // If no data, show fallback
+    if (labels.length === 0) {
+        document.getElementById("careerChart").outerHTML =
+            "<p style='text-align:center;font-weight:600;'>No probability data available</p>";
+    } else {
+        new Chart(document.getElementById('careerChart'), {
+            type: 'pie',
+            data: {
+                labels: labels,
+                datasets: [{
+                    data: values,
+                    borderWidth: 1,
+                    hoverOffset: 8
+                }]
+            },
+            options: {
+                plugins: {
+                    legend: { position: 'top' },
+                    tooltip: {
+                        callbacks: {
+                            label: (ctx) => `${ctx.label}: ${parseFloat(ctx.raw).toFixed(2)}%`
+                        }
                     }
                 }
             }
-        }
-    });
+        });
+    }
 </script>
-
-
-</body>
-</html>
