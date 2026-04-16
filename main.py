@@ -21,7 +21,7 @@ app.add_middleware(
 )
 
 # Load Model
-model_path = "career_pipeline.pkl"
+model_path = os.path.join(os.path.dirname(__file__), "career_pipeline.pkl")
 if not os.path.exists(model_path):
     raise FileNotFoundError(f"Model file not found: {model_path}")
 model = joblib.load(model_path)
