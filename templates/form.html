@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Career Input Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #a5c7ff, #e0ecff);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 10px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .box-wrapper {
+            background: white;
+            border-radius: 18px;
+            border: 1px solid rgba(0, 0, 0, 0.07);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            max-width: 1000px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        .illustration img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+
+        @media(max-width: 768px) {
+            .illustration {
+                text-align: center;
+                margin-bottom: 20px;
+            }
+        }
+
+        .btn-primary {
+            background: #3b82f6;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box-wrapper">
+        <div class="row align-items-center">
+
+            <!-- Illustration Column -->
+            <div class="col-md-6 illustration d-none d-md-block text-center">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" alt="Career Illustration">
+            </div>
+
+            <!-- Form Column -->
+            <div class="col-md-6">
+
+                <h3 class="fw-bold mb-3 text-center text-md-start">Career Input Form</h3>
+
+                <form action="/predict" method="post">
+
+                    <div class="mb-3">
+                        <label class="form-label">Age</label>
+                        <input type="number" class="form-control" name="age" placeholder="Enter your age" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Programming Skills</label>
+                        <select class="form-select" name="programming" required>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Math Skills</label>
+                        <select class="form-select" name="math" required>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Communication</label>
+                        <select class="form-select" name="communication" required>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Creativity</label>
+                        <select class="form-select" name="creativity" required>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label">Interests</label>
+                        <select class="form-select" name="interests" required>
+                            <option>Tech</option>
+                            <option>Business</option>
+                            <option>Design</option>
+                            <option>Science</option>
+                            <option>Social</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Study Hours (per week)</label>
+                        <input type="number" class="form-control" name="study_hours" placeholder="e.g., 10" required
+                            min="1" max="80">
+                    </div>
+
+
+                    <button type="submit" class="btn btn-primary w-100 py-2">
+                        Predict Career
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

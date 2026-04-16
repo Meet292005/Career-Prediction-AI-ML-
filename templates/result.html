@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Prediction Result</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<style>
+    body {
+        background: linear-gradient(135deg, #9cc7ff, #d4e7ff);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Poppins", sans-serif;
+        padding: 20px;
+    }
+
+    .dashboard-card {
+        background: #ffffff;
+        border-radius: 18px;
+        width: 100%;
+        max-width: 1100px;
+        box-shadow: 0 10px 35px rgba(0,0,0,0.15);
+        overflow: hidden;
+        animation: fadeUp .6s ease;
+        padding: 0;
+    }
+
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(18px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .header {
+        background: linear-gradient(135deg, #4f8bff, #7fa9ff);
+        color: white;
+        padding: 20px 30px;
+        font-size: 22px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .content {
+        padding: 30px;
+    }
+
+    .title {
+        font-weight: 600;
+        margin-bottom: 15px;
+        font-size: 18px;
+    }
+
+    .data-box {
+        background: #f7faff;
+        border-radius: 12px;
+        padding: 18px;
+        border-left: 4px solid #4f8bff;
+        margin-bottom: 20px;
+    }
+
+    .data-item {
+        font-size: 15px;
+        padding: 3px 0;
+    }
+
+    .data-item span {
+        font-weight: 600;
+    }
+
+    .career-box {
+        background: #eef4ff;
+        border-radius: 10px;
+        padding: 16px;
+        font-weight: 600;
+        border-left: 6px solid #4478ff;
+        margin-bottom: 25px;
+    }
+
+    .btn-custom {
+        background: #4b6bff;
+        border-radius: 8px;
+        padding: 10px 26px;
+        font-weight: 600;
+        color: white;
+        border: none;
+        transition: .3s;
+    }
+
+    .btn-custom:hover {
+        background: #2e49d5;
+    }
+
+    /* Responsive stacking */
+    @media(max-width: 992px) {
+        .row-flex {
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="dashboard-card">
+    
+    <div class="header">
+        <i class="bi bi-graph-up"></i> Career Prediction Result
+    </div>
+
+    <div class="content">
+
+        <div class="row row-flex">
+            
+            <!-- LEFT SIDE: DATA -->
+            <div class="col-lg-5 col-md-12 mb-4">
+                <div class="title">Your Input Summary</div>
+
+                <div class="data-box">
+                    <div class="data-item"><span>Age:</span> {{ age }}</div>
+                    <div class="data-item"><span>Programming Skills:</span> {{ programming }}</div>
+                    <div class="data-item"><span>Math Skills:</span> {{ math }}</div>
+                    <div class="data-item"><span>Communication:</span> {{ communication }}</div>
+                    <div class="data-item"><span>Creativity:</span> {{ creativity }}</div>
+                    <div class="data-item"><span>Interests:</span> {{ interests }}</div>
+                    <div class="data-item"><span>Study Hours:</span> {{ study_hours }}</div>
+                </div>
+
+                <div class="career-box">
+                    <i class="bi bi-check2-circle"></i>
+                    Suggested Career: <span class="text-primary">{{ result }}</span>
+                </div>
+
+                <a href="/" class="btn btn-custom"><i class="bi bi-arrow-left"></i> Back to Form</a>
+            </div>
+
+            <!-- RIGHT SIDE: PIE CHART -->
+            <div class="col-lg-7 col-md-12 d-flex justify-content-center align-items-center">
+                <canvas id="careerChart" style="max-height:380px; width:100%;"></canvas>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const pro = {{ probabilities | tojson }};
+    const labels = Object.keys(pro);
+    const values = Object.values(pro);
+
+    new Chart(document.getElementById('careerChart'), {
+        type: 'pie',
+        data: {
+            labels: labels,
+            datasets: [{
+                data: values,
+                borderWidth: 1,
+                hoverOffset: 8
+            }]
+        },
+        options: {
+            plugins: {
+                legend: { position: 'top' },
+                tooltip: {
+                    callbacks: {
+                        label: (ctx) => `${ctx.label}: ${parseFloat(ctx.raw).toFixed(2)}%`
+                    }
+                }
+            }
+        }
+    });
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,3001 @@
+Age,Programming_Skills,Math_Skills,Communication,Creativity,Interests,Study_Hours,Recommended_Career
+21,Medium,Medium,Medium,Low,Business,38,Psychologist
+18,Medium,Medium,High,Low,Tech,32,Software Engineer
+27,Low,Low,Low,High,Design,39,UI/UX Designer
+29,Medium,Low,Low,Medium,Science,20,Software Engineer
+25,Medium,Medium,Medium,High,Business,25,Data Scientist
+22,Medium,Low,High,Medium,Social,17,Psychologist
+27,Medium,High,Medium,Medium,Business,39,Business Analyst
+19,Medium,Low,Medium,Medium,Business,36,Business Analyst
+21,Medium,Medium,Medium,High,Design,10,UI/UX Designer
+24,High,High,High,Low,Science,17,Data Scientist
+17,High,Low,High,Low,Science,17,Business Analyst
+21,High,Medium,High,Medium,Business,16,Business Analyst
+25,High,Low,Low,Medium,Science,37,UI/UX Designer
+25,Low,Medium,Low,Medium,Design,32,Psychologist
+22,Low,Medium,Medium,Medium,Design,7,UI/UX Designer
+19,Low,Medium,High,Medium,Social,22,Psychologist
+18,Medium,Medium,Low,Medium,Science,30,Psychologist
+22,High,High,Low,Medium,Social,6,Psychologist
+22,Low,Low,High,High,Tech,8,Psychologist
+17,High,Low,Low,High,Design,32,UI/UX Designer
+20,Low,High,Medium,Medium,Business,32,Data Scientist
+19,High,Medium,Medium,Medium,Design,29,Business Analyst
+16,Medium,High,Medium,High,Tech,30,UI/UX Designer
+22,Low,Medium,High,Medium,Business,6,Business Analyst
+26,Medium,High,Medium,Medium,Science,38,Data Scientist
+28,Low,Medium,Medium,High,Science,34,UI/UX Designer
+20,Low,High,Medium,Medium,Design,25,Data Scientist
+16,Medium,High,Medium,Low,Business,27,Psychologist
+30,High,Medium,Medium,High,Business,37,Business Analyst
+26,Medium,Low,Low,Low,Social,6,Software Engineer
+19,Medium,Low,Low,High,Tech,31,Software Engineer
+15,Medium,Low,Low,High,Science,26,Data Scientist
+26,High,Low,Low,High,Design,38,UI/UX Designer
+24,Low,Medium,Medium,Low,Business,20,Business Analyst
+20,Medium,Medium,High,Medium,Science,24,Software Engineer
+27,Low,Medium,High,Medium,Design,30,Software Engineer
+26,Low,Medium,High,Medium,Science,20,UI/UX Designer
+23,Medium,Medium,Medium,Low,Design,10,Business Analyst
+15,Low,Low,Medium,Medium,Science,27,Software Engineer
+25,Medium,Low,Medium,Medium,Social,12,Psychologist
+25,High,Low,Low,Low,Tech,10,Software Engineer
+29,Low,Medium,Low,Medium,Science,26,UI/UX Designer
+24,Medium,Low,Medium,High,Tech,10,Business Analyst
+30,Low,Low,High,High,Science,36,Psychologist
+26,High,Medium,Low,High,Business,21,Business Analyst
+26,Medium,High,Low,Medium,Social,21,Data Scientist
+30,High,Low,High,High,Social,27,Psychologist
+29,Medium,Medium,Low,High,Tech,17,UI/UX Designer
+28,Low,Medium,High,Low,Business,36,Business Analyst
+28,Medium,High,High,Low,Design,26,Psychologist
+29,High,High,High,Medium,Social,11,Psychologist
+28,Medium,Low,Medium,Medium,Business,26,UI/UX Designer
+17,High,Low,Medium,Medium,Business,25,UI/UX Designer
+26,High,High,Medium,Medium,Tech,10,Software Engineer
+21,Low,Medium,Medium,High,Business,18,Software Engineer
+18,Low,Medium,Medium,Medium,Business,20,Business Analyst
+30,Medium,Medium,Low,Low,Design,7,UI/UX Designer
+23,Medium,Medium,Medium,High,Tech,13,UI/UX Designer
+17,High,High,Medium,Medium,Tech,25,Software Engineer
+19,High,High,High,High,Business,34,Business Analyst
+17,Medium,High,High,Low,Design,34,Data Scientist
+21,Low,Low,Medium,High,Science,36,Data Scientist
+19,High,High,Low,Low,Social,27,Data Scientist
+23,Low,Low,High,Low,Tech,7,UI/UX Designer
+21,High,Low,Medium,Low,Design,5,Psychologist
+16,Medium,High,High,High,Design,7,UI/UX Designer
+18,Medium,Low,High,High,Business,11,Business Analyst
+23,Low,Low,Low,Medium,Social,7,Business Analyst
+26,Medium,Low,High,High,Tech,40,UI/UX Designer
+28,Medium,High,Low,Medium,Science,7,Data Scientist
+16,Medium,Medium,Medium,Medium,Business,8,Software Engineer
+24,Low,Medium,Medium,High,Tech,35,Psychologist
+23,High,Low,Low,Low,Tech,6,Software Engineer
+24,High,High,High,Medium,Design,18,Psychologist
+19,Low,High,Low,High,Social,35,Business Analyst
+16,Low,Medium,Low,High,Science,6,Psychologist
+18,Low,Medium,Medium,High,Social,35,Psychologist
+26,Medium,Low,High,High,Design,26,UI/UX Designer
+29,Medium,High,High,Low,Science,14,Data Scientist
+26,Medium,Medium,High,High,Science,34,Business Analyst
+21,Low,High,Medium,Medium,Business,37,Psychologist
+26,Medium,Medium,Medium,High,Science,23,Business Analyst
+27,Medium,High,Low,Medium,Tech,29,Data Scientist
+22,Medium,High,Low,Medium,Social,5,Data Scientist
+29,High,Medium,Medium,Medium,Social,36,Psychologist
+17,Low,High,Medium,Medium,Business,29,Psychologist
+28,Medium,Medium,Medium,Low,Science,21,Psychologist
+15,Medium,Low,High,High,Design,18,UI/UX Designer
+18,Medium,Medium,Medium,High,Tech,17,Business Analyst
+16,High,High,Low,Low,Business,6,Business Analyst
+22,Medium,Medium,Low,High,Science,36,UI/UX Designer
+18,High,Low,High,Medium,Design,36,Data Scientist
+16,Low,Medium,High,Medium,Science,10,UI/UX Designer
+28,Low,Medium,High,Low,Business,29,Business Analyst
+20,High,Medium,Low,High,Design,7,UI/UX Designer
+20,Medium,Medium,High,High,Design,22,UI/UX Designer
+24,Low,High,Low,Medium,Design,7,UI/UX Designer
+18,Low,Low,Low,Medium,Design,9,Software Engineer
+20,Low,Medium,High,Low,Science,28,Business Analyst
+27,High,Low,Low,Medium,Design,38,Software Engineer
+29,Low,Low,Medium,Low,Science,28,Software Engineer
+16,Medium,High,Low,Low,Design,40,UI/UX Designer
+24,Low,High,Medium,Medium,Design,32,Software Engineer
+26,Medium,Medium,High,High,Business,38,Business Analyst
+16,Low,High,Medium,Medium,Science,20,Data Scientist
+24,Medium,High,Medium,Low,Science,40,Data Scientist
+28,Low,High,Low,Medium,Social,11,Business Analyst
+18,High,Low,Medium,High,Business,22,UI/UX Designer
+28,Low,High,Medium,High,Science,10,Data Scientist
+29,Medium,Medium,Low,High,Business,32,Business Analyst
+30,High,Medium,Medium,Medium,Business,38,Psychologist
+29,Medium,Low,Low,High,Business,33,Software Engineer
+22,Medium,Medium,High,Low,Tech,8,UI/UX Designer
+28,Medium,Low,Medium,Medium,Science,18,Data Scientist
+21,Medium,Low,Low,Medium,Business,9,Business Analyst
+26,Medium,Medium,Medium,Medium,Tech,29,Software Engineer
+23,High,High,Medium,High,Tech,12,Software Engineer
+28,Medium,High,High,High,Design,19,UI/UX Designer
+22,Medium,Medium,High,Low,Design,23,Business Analyst
+19,High,High,Medium,Low,Science,15,Data Scientist
+30,Medium,High,High,Medium,Design,24,Business Analyst
+27,Low,High,Medium,Low,Science,40,Data Scientist
+16,Medium,Low,Low,Medium,Tech,22,Psychologist
+29,High,Medium,Medium,High,Tech,18,Software Engineer
+19,Low,High,Medium,High,Science,29,Data Scientist
+22,Medium,Medium,Medium,Medium,Design,20,Business Analyst
+24,Low,Medium,High,High,Design,22,UI/UX Designer
+23,Medium,Medium,Medium,Medium,Science,5,Psychologist
+26,Low,Medium,High,Low,Social,5,Psychologist
+26,Medium,Medium,High,Medium,Design,5,Psychologist
+26,High,Low,Medium,Medium,Business,25,Psychologist
+27,Medium,Medium,Medium,High,Design,29,UI/UX Designer
+23,Medium,High,Medium,Low,Social,31,Psychologist
+27,High,High,High,Medium,Tech,14,Software Engineer
+29,High,Low,Medium,Medium,Tech,16,Software Engineer
+27,Low,High,Low,High,Tech,32,Software Engineer
+15,Medium,Medium,Medium,Medium,Design,36,Business Analyst
+23,Low,Medium,Medium,High,Tech,37,Business Analyst
+21,High,High,Low,High,Social,12,Psychologist
+23,High,High,Low,Low,Social,30,Business Analyst
+22,Medium,High,Medium,Medium,Design,6,Business Analyst
+15,High,Medium,Medium,High,Business,39,Psychologist
+26,Medium,High,Medium,Medium,Design,38,Data Scientist
+22,Medium,Low,Low,High,Tech,10,Data Scientist
+22,Low,High,Low,Low,Design,35,Psychologist
+29,High,High,Medium,Low,Social,27,Psychologist
+25,Low,Medium,Medium,High,Design,16,UI/UX Designer
+17,High,Low,Low,High,Design,32,UI/UX Designer
+15,High,High,Medium,High,Business,19,Software Engineer
+22,High,Low,Medium,Medium,Social,23,Psychologist
+17,Low,Low,Low,High,Science,16,Business Analyst
+17,Medium,High,Low,High,Science,6,Data Scientist
+15,Low,Medium,Low,High,Social,15,Business Analyst
+25,Medium,High,High,Medium,Science,29,Data Scientist
+19,Low,Medium,High,Medium,Tech,25,Data Scientist
+24,High,Low,High,High,Science,40,Psychologist
+21,Medium,High,High,Medium,Tech,13,Software Engineer
+24,Medium,Medium,Medium,Medium,Social,16,Psychologist
+23,Medium,Low,Medium,Medium,Science,14,Psychologist
+26,Medium,High,Medium,Medium,Science,9,Data Scientist
+21,Medium,Medium,Low,Medium,Tech,37,Data Scientist
+23,Medium,Medium,Medium,Low,Tech,9,Data Scientist
+22,High,Medium,High,High,Design,20,UI/UX Designer
+26,Medium,High,Medium,Medium,Business,33,Business Analyst
+16,High,High,Medium,Medium,Science,22,Data Scientist
+15,High,High,Low,Low,Business,33,UI/UX Designer
+30,Low,Low,Medium,Low,Business,10,Software Engineer
+21,High,High,Medium,Low,Science,22,Data Scientist
+21,Low,Medium,High,High,Tech,36,Software Engineer
+28,High,Medium,Medium,Low,Design,35,UI/UX Designer
+22,Medium,Medium,High,High,Social,15,Psychologist
+19,High,High,Medium,Low,Science,30,Data Scientist
+17,High,High,High,Low,Science,32,Data Scientist
+26,High,Low,Medium,Low,Social,31,Psychologist
+22,High,Medium,Medium,Low,Business,23,Data Scientist
+20,Medium,High,Medium,High,Design,31,UI/UX Designer
+25,Low,Low,High,High,Business,24,Business Analyst
+17,Medium,High,High,Medium,Social,7,Psychologist
+15,Low,Medium,Low,Low,Social,20,Psychologist
+17,Medium,Medium,Low,Low,Design,33,Software Engineer
+19,Medium,Low,High,Medium,Social,19,Psychologist
+29,High,Low,Medium,High,Social,34,Psychologist
+28,Medium,High,Medium,Low,Design,5,UI/UX Designer
+17,High,Low,Medium,High,Science,33,Business Analyst
+15,Low,High,Low,Medium,Business,34,Business Analyst
+19,High,Medium,High,Low,Science,36,Data Scientist
+24,High,Low,High,Medium,Science,14,Software Engineer
+21,Medium,Low,Medium,Low,Business,31,Psychologist
+29,Medium,Medium,Medium,High,Science,12,Software Engineer
+28,High,High,High,Low,Design,40,Business Analyst
+21,Low,Medium,Low,High,Business,39,Software Engineer
+25,Medium,Medium,High,Low,Tech,40,Business Analyst
+23,Medium,Medium,Low,High,Science,40,UI/UX Designer
+29,Low,Medium,Medium,Low,Social,29,Psychologist
+29,Medium,Medium,High,High,Business,24,Business Analyst
+24,Low,High,Medium,High,Tech,21,UI/UX Designer
+24,Low,Medium,Medium,High,Social,27,Psychologist
+26,Low,Medium,Medium,Medium,Tech,29,Business Analyst
+27,High,Low,Medium,High,Science,35,Psychologist
+17,Medium,High,Low,Medium,Social,10,Psychologist
+29,High,Low,High,Low,Science,39,Software Engineer
+30,Medium,Low,High,Medium,Social,8,Psychologist
+21,Medium,Medium,Medium,Low,Business,24,Business Analyst
+15,Medium,Medium,Medium,High,Design,5,UI/UX Designer
+18,Medium,Medium,Low,Low,Design,30,Data Scientist
+27,Low,Medium,Low,Medium,Tech,38,Psychologist
+30,Medium,High,Medium,Medium,Social,14,Psychologist
+18,Low,Low,High,Medium,Science,27,Psychologist
+28,Medium,High,Medium,Medium,Business,28,UI/UX Designer
+19,Medium,Medium,High,Low,Business,17,Business Analyst
+21,Low,Medium,Low,Medium,Business,33,Psychologist
+21,Low,Medium,Medium,Low,Design,31,Psychologist
+27,High,Low,Low,High,Science,35,Psychologist
+29,Medium,High,Medium,High,Business,14,Business Analyst
+25,Low,Medium,Low,High,Business,35,Business Analyst
+27,High,Medium,High,Low,Tech,14,Software Engineer
+18,Low,Medium,Low,Low,Social,28,UI/UX Designer
+27,Medium,High,High,Low,Social,37,Psychologist
+30,High,Medium,Medium,Low,Social,18,Psychologist
+21,Low,High,High,Low,Tech,39,Software Engineer
+25,Low,Medium,Medium,Medium,Design,38,Psychologist
+17,Low,Low,High,Low,Tech,21,Software Engineer
+20,Medium,Low,Low,Medium,Business,25,Business Analyst
+26,Low,Medium,High,High,Science,36,Psychologist
+16,Medium,Low,High,Medium,Business,7,Business Analyst
+24,Low,Low,Low,Medium,Business,19,Software Engineer
+27,Medium,High,Low,Medium,Science,12,Data Scientist
+28,High,High,Medium,Medium,Social,36,Psychologist
+23,High,High,High,Low,Tech,30,Software Engineer
+19,Medium,Low,Medium,Medium,Design,34,Software Engineer
+20,Medium,Low,Medium,Medium,Business,13,Data Scientist
+26,Medium,Low,Low,High,Business,36,Business Analyst
+26,Medium,High,Low,High,Design,15,UI/UX Designer
+26,Medium,High,High,Medium,Tech,26,UI/UX Designer
+26,Low,Medium,Low,Medium,Business,38,UI/UX Designer
+18,High,Low,Medium,Low,Design,22,Data Scientist
+28,Medium,Medium,High,High,Business,23,Business Analyst
+28,Low,Medium,Low,Medium,Social,22,Software Engineer
+25,Medium,Medium,Medium,Low,Social,22,Psychologist
+30,Medium,Medium,Low,Low,Business,16,Data Scientist
+24,High,High,Medium,Low,Business,8,Data Scientist
+21,High,Low,Low,High,Social,31,Business Analyst
+26,High,Low,High,Low,Business,9,Business Analyst
+23,Low,High,Medium,Medium,Tech,10,Psychologist
+21,Medium,Low,Medium,Medium,Tech,17,Software Engineer
+28,Medium,Low,Medium,Medium,Science,27,UI/UX Designer
+15,Low,Low,Low,High,Tech,29,UI/UX Designer
+15,Low,Low,High,High,Business,8,Business Analyst
+23,High,Medium,Medium,Medium,Business,36,Data Scientist
+25,Low,High,Medium,Low,Design,19,Data Scientist
+28,Medium,Medium,Low,Medium,Tech,30,Data Scientist
+23,Low,Medium,Medium,Medium,Social,15,Psychologist
+18,Low,Medium,Low,Medium,Social,13,Software Engineer
+27,Low,Medium,Medium,Medium,Science,15,Data Scientist
+23,High,High,Low,Low,Design,6,Data Scientist
+17,High,High,High,Medium,Social,31,Psychologist
+21,High,Low,Low,Low,Science,30,Psychologist
+20,Medium,High,High,High,Tech,12,Software Engineer
+22,Low,Medium,High,Medium,Design,25,Business Analyst
+25,Medium,High,Low,High,Design,25,UI/UX Designer
+23,Medium,Medium,Medium,Low,Business,12,Business Analyst
+28,High,High,Low,Medium,Tech,5,Software Engineer
+19,Low,High,Medium,High,Design,17,UI/UX Designer
+15,Medium,Low,High,Low,Science,13,Psychologist
+17,Low,Medium,Medium,High,Social,32,Psychologist
+24,Medium,High,Medium,Medium,Tech,10,UI/UX Designer
+26,High,High,Low,Medium,Tech,27,Software Engineer
+22,Medium,Low,Medium,Medium,Design,40,Business Analyst
+29,Medium,High,Low,Medium,Design,21,Software Engineer
+25,Medium,Medium,High,Medium,Design,13,UI/UX Designer
+20,Medium,Low,Medium,Medium,Science,16,Data Scientist
+30,High,Medium,High,Medium,Business,26,Business Analyst
+30,High,Low,Low,Medium,Design,16,Software Engineer
+22,High,High,Medium,Low,Business,10,UI/UX Designer
+23,High,Medium,Medium,Low,Business,13,Business Analyst
+18,Medium,High,Low,Low,Tech,7,Data Scientist
+15,Medium,Low,Medium,Medium,Social,38,Psychologist
+28,Medium,Medium,High,High,Social,12,Psychologist
+15,Low,Low,High,High,Science,14,Data Scientist
+24,High,Low,Medium,Low,Science,13,Software Engineer
+18,Low,Low,Medium,High,Social,18,Psychologist
+26,High,Low,Low,Medium,Social,31,Data Scientist
+28,Medium,Medium,High,High,Tech,36,UI/UX Designer
+21,Medium,Low,Low,High,Tech,8,Psychologist
+16,Medium,Medium,High,High,Social,6,Psychologist
+17,High,Medium,Medium,Low,Design,37,Business Analyst
+15,Medium,High,Medium,Low,Design,25,Software Engineer
+19,Medium,High,High,Low,Tech,5,Psychologist
+15,Low,Medium,Low,High,Business,15,Psychologist
+22,Medium,Medium,Medium,Medium,Social,5,Psychologist
+15,Low,Low,Medium,High,Science,15,Software Engineer
+25,High,High,Low,Medium,Design,11,UI/UX Designer
+15,Medium,Low,Medium,High,Business,6,Business Analyst
+16,Medium,Low,Medium,Low,Design,19,Software Engineer
+16,Low,Low,High,Low,Business,12,Business Analyst
+26,Low,Medium,Low,Medium,Social,30,Psychologist
+20,High,Low,High,Medium,Social,39,Psychologist
+21,Low,High,Low,Medium,Social,25,Psychologist
+19,Low,Low,Low,High,Tech,12,Software Engineer
+30,Low,Medium,Low,Low,Business,36,Psychologist
+15,High,Low,Low,Medium,Science,12,Software Engineer
+15,High,Low,Low,High,Science,14,Software Engineer
+17,Medium,High,High,Low,Social,27,Psychologist
+28,Low,Low,Medium,High,Science,8,Business Analyst
+16,Medium,High,Low,High,Design,34,UI/UX Designer
+19,High,Medium,Low,Low,Business,27,Software Engineer
+26,Medium,Low,High,Low,Business,9,Business Analyst
+24,Low,High,High,Medium,Business,25,Business Analyst
+30,Low,Low,Low,High,Design,10,UI/UX Designer
+20,Low,High,Low,Medium,Tech,21,Psychologist
+30,Medium,Low,Low,Medium,Design,29,Data Scientist
+21,High,High,Low,High,Business,28,Business Analyst
+18,Low,Low,Low,Low,Business,26,Psychologist
+21,Low,Medium,Medium,High,Business,17,Psychologist
+25,Low,High,Low,High,Science,21,Data Scientist
+22,High,High,Medium,Medium,Tech,18,Software Engineer
+25,Low,High,Low,High,Design,38,UI/UX Designer
+15,High,High,High,High,Business,30,Business Analyst
+29,Medium,High,High,Low,Social,23,Psychologist
+20,Medium,Low,Medium,Medium,Tech,30,Business Analyst
+22,Low,Low,Medium,Medium,Social,7,Psychologist
+19,Low,Low,Medium,Low,Tech,6,Business Analyst
+18,Medium,Medium,Medium,High,Business,32,Psychologist
+16,High,Medium,High,Low,Tech,6,Software Engineer
+20,Medium,Medium,Medium,Medium,Tech,26,Data Scientist
+20,Medium,Low,High,Medium,Business,11,Business Analyst
+25,Low,Medium,High,Low,Social,8,Psychologist
+29,High,Low,Medium,High,Social,24,Psychologist
+30,High,Medium,Medium,High,Science,10,UI/UX Designer
+30,Low,Medium,Low,Medium,Social,13,Psychologist
+15,High,High,Low,Low,Social,35,Business Analyst
+23,Medium,High,Medium,Low,Tech,30,Software Engineer
+26,Medium,Medium,Low,Medium,Science,40,Software Engineer
+25,High,Low,High,Low,Business,30,Business Analyst
+20,High,Medium,Low,Medium,Business,32,Business Analyst
+30,Medium,Low,Medium,High,Design,9,UI/UX Designer
+27,Low,Medium,Medium,Medium,Science,14,Business Analyst
+17,Medium,Medium,Medium,High,Tech,22,UI/UX Designer
+18,High,Low,Medium,Medium,Design,19,Business Analyst
+26,Low,Low,High,Medium,Design,37,Software Engineer
+25,Medium,High,Medium,High,Business,9,Data Scientist
+18,Medium,High,Medium,Medium,Social,26,Psychologist
+17,Medium,Medium,Low,High,Tech,26,Business Analyst
+24,Medium,Low,Medium,Low,Science,26,UI/UX Designer
+17,High,Low,High,Low,Design,19,Data Scientist
+29,Low,Medium,Medium,High,Tech,21,UI/UX Designer
+17,Low,High,High,Medium,Business,32,Business Analyst
+18,Low,Low,Medium,High,Design,26,UI/UX Designer
+30,High,High,Low,High,Design,25,UI/UX Designer
+21,Medium,Low,Low,Low,Business,21,Data Scientist
+18,Low,High,Medium,Medium,Business,9,Business Analyst
+23,High,Medium,Medium,Medium,Business,22,Software Engineer
+15,High,High,High,Medium,Tech,21,Software Engineer
+22,High,Medium,Low,High,Tech,8,Software Engineer
+30,High,Medium,Medium,Low,Tech,11,Software Engineer
+21,Low,Low,Medium,Medium,Social,29,Psychologist
+16,High,Low,Medium,High,Design,13,UI/UX Designer
+22,Medium,High,Low,Low,Tech,23,Data Scientist
+15,High,High,Low,High,Social,13,Psychologist
+25,High,High,Low,Medium,Design,27,UI/UX Designer
+26,High,Medium,Low,High,Tech,35,Software Engineer
+23,Medium,High,Low,Medium,Business,36,Data Scientist
+23,Low,Low,Low,Low,Science,35,UI/UX Designer
+16,Medium,Medium,Medium,Medium,Tech,21,Software Engineer
+21,High,Medium,Medium,Low,Science,26,UI/UX Designer
+29,High,Medium,High,High,Tech,39,Software Engineer
+28,Low,Medium,Low,Low,Business,34,UI/UX Designer
+24,Low,Low,Medium,High,Science,30,Psychologist
+17,Low,Medium,Medium,Medium,Social,10,Psychologist
+21,High,High,Low,Medium,Business,38,UI/UX Designer
+26,High,Medium,High,Low,Science,36,Data Scientist
+30,Low,Low,Low,Medium,Science,29,UI/UX Designer
+24,Medium,Low,High,Medium,Business,17,Business Analyst
+30,High,Low,High,Low,Business,6,Business Analyst
+23,High,Low,Medium,High,Business,9,Business Analyst
+18,Medium,Medium,Medium,Medium,Design,15,UI/UX Designer
+26,Medium,Medium,Medium,Medium,Social,15,Psychologist
+15,Medium,Medium,Medium,Medium,Tech,28,Business Analyst
+16,Low,Medium,Medium,Low,Science,18,UI/UX Designer
+15,Medium,High,Low,High,Tech,34,UI/UX Designer
+30,Medium,Low,Low,Medium,Business,39,Data Scientist
+28,High,Medium,Medium,Low,Social,25,Psychologist
+26,Medium,High,Medium,Medium,Social,9,Psychologist
+19,High,Low,High,Medium,Design,6,Business Analyst
+19,Low,Low,Low,Medium,Business,38,Business Analyst
+30,Medium,High,High,Medium,Science,15,Data Scientist
+25,Low,Medium,Low,Low,Design,40,Psychologist
+21,Low,Medium,Medium,Low,Business,15,UI/UX Designer
+23,High,Low,Medium,High,Design,13,UI/UX Designer
+23,High,Medium,Medium,Low,Tech,10,Software Engineer
+17,Low,Medium,Low,High,Business,38,UI/UX Designer
+17,Medium,Low,Medium,Low,Science,36,Data Scientist
+30,High,Medium,High,High,Science,16,Psychologist
+30,Low,Low,Medium,Medium,Business,36,Psychologist
+17,Medium,Medium,Medium,Medium,Design,21,Data Scientist
+18,High,Low,High,Low,Social,8,Psychologist
+22,Medium,Low,High,Low,Business,37,Business Analyst
+20,Low,Low,Medium,Low,Science,13,Business Analyst
+22,Medium,Low,Low,Low,Tech,38,Software Engineer
+15,High,High,High,Medium,Science,34,Data Scientist
+22,Medium,Low,Medium,Medium,Social,24,Psychologist
+18,Low,Medium,Low,Medium,Science,27,Data Scientist
+25,High,Low,Low,High,Social,39,Business Analyst
+15,Low,Medium,High,Medium,Business,27,Business Analyst
+22,High,High,Low,Medium,Science,27,Data Scientist
+18,Low,Low,High,Medium,Design,27,Psychologist
+20,High,High,Low,Medium,Design,32,Data Scientist
+22,Medium,Low,High,Medium,Science,23,Software Engineer
+18,Medium,High,Medium,High,Science,34,Data Scientist
+28,Low,Medium,Medium,Low,Tech,25,UI/UX Designer
+17,Medium,High,High,Low,Science,28,Data Scientist
+30,High,Medium,Medium,Medium,Tech,25,Software Engineer
+28,High,Medium,Medium,Low,Tech,30,Software Engineer
+23,Medium,Low,Low,High,Tech,40,Data Scientist
+17,Medium,Low,Low,High,Tech,30,Software Engineer
+23,High,High,Low,Low,Business,37,Software Engineer
+27,High,Medium,Medium,Low,Design,40,Data Scientist
+16,Medium,Medium,Low,Medium,Tech,8,Business Analyst
+30,Medium,High,Low,Medium,Design,13,Data Scientist
+28,Medium,Medium,Medium,Low,Tech,12,Psychologist
+16,Medium,High,Medium,High,Design,6,UI/UX Designer
+16,Low,High,High,Medium,Science,33,Data Scientist
+20,Medium,Medium,Low,Medium,Science,27,Software Engineer
+17,Medium,High,Low,Low,Design,10,Software Engineer
+30,High,Low,High,High,Tech,40,Software Engineer
+27,Low,Low,Low,Low,Business,25,UI/UX Designer
+23,Medium,Medium,High,High,Design,26,UI/UX Designer
+18,Medium,Low,High,Medium,Social,13,Psychologist
+15,Medium,High,High,Medium,Business,38,Business Analyst
+18,Low,High,Low,High,Social,30,Software Engineer
+15,Medium,Medium,High,High,Design,5,UI/UX Designer
+28,Medium,Medium,High,Medium,Tech,40,UI/UX Designer
+19,Medium,High,Medium,Low,Social,9,Psychologist
+30,Medium,Medium,Medium,High,Design,26,UI/UX Designer
+18,Medium,Medium,Low,Medium,Business,8,Software Engineer
+22,High,Medium,Low,Low,Tech,6,Software Engineer
+30,Low,High,Medium,High,Social,20,Psychologist
+22,High,Medium,Medium,Low,Design,20,Software Engineer
+21,Medium,High,Medium,Low,Tech,26,Data Scientist
+17,Low,High,Medium,Low,Tech,5,Data Scientist
+15,Low,Medium,Medium,Medium,Science,19,Psychologist
+30,Medium,Medium,Medium,Medium,Tech,28,Business Analyst
+15,High,High,High,Medium,Design,8,Psychologist
+30,High,Medium,Low,Medium,Business,22,Software Engineer
+26,High,High,Medium,Medium,Science,21,Data Scientist
+25,Medium,High,Low,Medium,Design,11,Psychologist
+17,Medium,Medium,Medium,Low,Design,14,Data Scientist
+20,Low,High,High,High,Design,5,UI/UX Designer
+21,Medium,High,High,Low,Social,6,Psychologist
+20,Medium,High,Low,High,Social,26,Software Engineer
+28,Low,Medium,High,Low,Business,36,Business Analyst
+28,Low,Low,Low,High,Design,33,UI/UX Designer
+20,Medium,Medium,Medium,Low,Social,39,Psychologist
+20,High,Medium,Low,Low,Social,21,Software Engineer
+27,High,Medium,High,High,Social,16,Psychologist
+17,High,High,Medium,High,Business,28,Psychologist
+20,Medium,Medium,Medium,Medium,Business,34,UI/UX Designer
+22,Medium,Medium,High,High,Design,34,UI/UX Designer
+25,Medium,Low,Low,Medium,Science,24,Business Analyst
+25,High,High,Low,High,Design,11,UI/UX Designer
+16,Low,Medium,High,Medium,Social,11,Psychologist
+19,Medium,Low,Medium,Medium,Social,34,Psychologist
+28,High,Low,Low,Medium,Tech,16,Software Engineer
+15,Medium,High,Medium,Medium,Design,35,Psychologist
+26,Medium,Medium,Medium,High,Social,22,Psychologist
+29,Medium,Low,Low,Low,Social,6,Psychologist
+30,Low,High,Low,Low,Science,37,Data Scientist
+15,Medium,High,Low,Medium,Tech,15,Business Analyst
+19,Medium,High,Medium,Medium,Design,38,Software Engineer
+26,Low,Medium,High,Low,Business,20,Business Analyst
+27,Low,Medium,High,Medium,Design,39,Software Engineer
+30,High,High,Medium,High,Design,37,UI/UX Designer
+17,Low,Medium,Low,Low,Science,25,UI/UX Designer
+18,Medium,High,High,Medium,Design,24,Psychologist
+17,Low,Low,Medium,High,Science,12,Business Analyst
+30,High,Medium,Low,Medium,Science,30,Psychologist
+15,Low,Low,High,High,Social,37,Psychologist
+30,Medium,Low,High,High,Business,30,Business Analyst
+15,High,Low,High,Medium,Science,34,Data Scientist
+26,High,Low,High,Medium,Tech,35,Software Engineer
+26,Low,High,Low,Medium,Tech,37,Psychologist
+28,High,Low,Low,Medium,Business,15,Psychologist
+27,Medium,Medium,Medium,High,Science,9,Data Scientist
+28,Medium,High,Low,Medium,Business,6,Data Scientist
+19,Low,Medium,Medium,Low,Social,17,Psychologist
+20,Low,Low,High,Low,Tech,22,Business Analyst
+17,High,High,High,Low,Design,30,Software Engineer
+26,Medium,Medium,Medium,Low,Tech,29,UI/UX Designer
+23,Medium,High,High,High,Science,18,Data Scientist
+19,High,High,High,Medium,Business,9,Business Analyst
+22,High,High,Medium,Medium,Tech,6,Software Engineer
+27,Low,Medium,Low,Medium,Design,8,Data Scientist
+15,Medium,Medium,Low,High,Design,16,UI/UX Designer
+28,Low,Medium,Medium,Medium,Business,15,Software Engineer
+19,High,Low,Low,High,Business,8,Business Analyst
+29,Medium,High,Low,Medium,Tech,13,Psychologist
+17,High,Low,Low,High,Science,14,Business Analyst
+26,Low,Medium,Medium,Medium,Social,31,Psychologist
+15,Low,High,High,Low,Design,10,Business Analyst
+18,Low,Medium,Low,Medium,Business,19,Data Scientist
+29,Low,Medium,High,Medium,Social,35,Psychologist
+27,Low,Medium,Medium,Low,Social,26,Psychologist
+19,High,High,Low,Medium,Social,10,UI/UX Designer
+30,Low,Medium,High,Medium,Science,37,Data Scientist
+21,Low,High,Medium,Low,Business,33,Psychologist
+15,High,Low,Medium,High,Design,25,UI/UX Designer
+30,Medium,High,High,Medium,Business,34,Business Analyst
+17,High,High,Low,High,Tech,25,Software Engineer
+30,Low,Low,Medium,Medium,Design,40,Data Scientist
+16,Medium,Medium,Low,Medium,Business,26,Psychologist
+23,Low,Low,High,Medium,Design,24,Data Scientist
+24,Low,High,Medium,Medium,Tech,26,UI/UX Designer
+29,High,Medium,Medium,High,Design,15,UI/UX Designer
+20,Low,Medium,Low,Low,Social,35,Software Engineer
+24,Medium,Low,Medium,High,Science,17,UI/UX Designer
+17,Medium,Low,High,High,Tech,22,Data Scientist
+22,Medium,Low,Medium,Medium,Design,26,Business Analyst
+28,High,Medium,Medium,High,Tech,21,Software Engineer
+22,Low,Medium,Medium,Medium,Social,29,Psychologist
+16,Medium,High,High,High,Science,36,Data Scientist
+30,High,Medium,Medium,High,Tech,19,Software Engineer
+29,Medium,Medium,High,Low,Social,17,Psychologist
+20,High,High,High,High,Social,30,Psychologist
+21,Low,High,Medium,Medium,Social,15,Psychologist
+16,Medium,High,Low,Medium,Design,17,Software Engineer
+29,Low,Medium,Medium,Medium,Business,37,Business Analyst
+25,High,Low,High,Low,Tech,5,Software Engineer
+24,High,Low,Low,Medium,Business,31,UI/UX Designer
+16,Low,High,Medium,High,Social,40,Psychologist
+24,Medium,Low,High,Low,Business,36,Business Analyst
+15,Low,Medium,Medium,Low,Social,19,Psychologist
+22,Medium,Medium,Medium,Low,Social,35,Psychologist
+15,Medium,Medium,Low,Medium,Science,10,Software Engineer
+23,High,Medium,Low,High,Science,29,Data Scientist
+25,Medium,Low,High,High,Business,22,Business Analyst
+20,Medium,Medium,Low,High,Tech,26,Business Analyst
+30,Low,Medium,Low,Medium,Business,35,Data Scientist
+21,Low,High,High,Low,Tech,40,Psychologist
+27,Low,High,Medium,High,Business,13,Software Engineer
+24,Low,High,High,High,Design,7,UI/UX Designer
+21,High,High,High,Medium,Design,37,Business Analyst
+24,Medium,Medium,Low,Medium,Tech,31,UI/UX Designer
+17,Medium,Low,Low,High,Science,5,UI/UX Designer
+16,Low,Medium,High,High,Tech,13,UI/UX Designer
+23,High,Medium,Medium,Medium,Business,9,UI/UX Designer
+22,High,Medium,Low,High,Social,19,Business Analyst
+27,Low,Medium,High,Low,Design,13,Psychologist
+26,High,Medium,Low,Medium,Social,32,UI/UX Designer
+24,Medium,Medium,High,Medium,Design,17,UI/UX Designer
+21,Low,Medium,Low,Low,Business,28,UI/UX Designer
+23,Medium,Low,Low,Low,Design,14,Psychologist
+18,Medium,High,Low,Low,Tech,26,Software Engineer
+27,Low,Low,High,Medium,Social,26,Psychologist
+18,High,Low,Medium,High,Social,24,Psychologist
+15,High,Medium,High,High,Business,14,Business Analyst
+22,Medium,Medium,Medium,Medium,Social,14,Psychologist
+30,Medium,Medium,Medium,Medium,Business,30,UI/UX Designer
+28,Medium,Low,Low,High,Science,29,UI/UX Designer
+30,Medium,Medium,Medium,Low,Tech,32,UI/UX Designer
+28,Medium,Medium,Medium,High,Design,17,UI/UX Designer
+26,Low,High,Medium,High,Design,19,UI/UX Designer
+17,Medium,High,Low,Low,Design,10,Software Engineer
+21,High,Medium,High,High,Science,16,UI/UX Designer
+29,Medium,Medium,Low,High,Tech,23,Software Engineer
+26,Low,High,High,Low,Social,36,Psychologist
+16,High,Low,Low,Low,Social,15,Software Engineer
+16,Low,Medium,Medium,Low,Tech,37,Data Scientist
+30,Low,Medium,Medium,Medium,Tech,6,Data Scientist
+21,Low,High,Medium,Medium,Design,19,UI/UX Designer
+29,Medium,Low,Medium,Medium,Social,40,Psychologist
+20,High,Medium,Medium,Low,Tech,9,Software Engineer
+17,Medium,High,Medium,High,Social,19,Psychologist
+23,Low,Medium,High,Medium,Tech,14,Business Analyst
+24,High,Low,Medium,Low,Business,21,Data Scientist
+29,High,High,High,Medium,Design,38,Data Scientist
+28,High,Medium,Low,Medium,Tech,28,Software Engineer
+27,Low,Medium,Medium,Medium,Science,14,Business Analyst
+20,Medium,Low,Medium,Low,Tech,34,Psychologist
+24,High,Medium,Medium,Low,Business,7,UI/UX Designer
+24,High,Medium,Medium,High,Science,7,Psychologist
+20,Low,Low,Medium,High,Science,9,Psychologist
+15,Low,Low,Low,Medium,Tech,32,Software Engineer
+18,Medium,High,Low,Medium,Business,18,Software Engineer
+24,High,Low,Low,Medium,Science,15,UI/UX Designer
+20,Medium,Low,Medium,High,Design,12,UI/UX Designer
+29,Medium,Medium,Medium,Medium,Design,12,Business Analyst
+20,Low,High,High,High,Social,16,Psychologist
+25,Medium,Low,High,Medium,Social,19,Psychologist
+26,High,Medium,Low,Medium,Business,23,Software Engineer
+19,Medium,Low,High,Medium,Science,32,Data Scientist
+15,High,Low,High,High,Design,11,UI/UX Designer
+22,High,Low,Medium,High,Design,11,UI/UX Designer
+19,Low,High,Medium,Low,Business,34,UI/UX Designer
+26,Medium,Low,High,Medium,Science,22,Psychologist
+26,Low,Low,Medium,Medium,Business,28,UI/UX Designer
+26,High,Medium,High,Medium,Tech,10,Software Engineer
+19,Medium,High,Low,High,Design,8,UI/UX Designer
+21,Medium,Low,Low,High,Business,7,Software Engineer
+18,High,Medium,Medium,High,Business,10,Business Analyst
+20,Medium,Low,Medium,High,Tech,30,Psychologist
+27,High,Medium,High,Low,Social,15,Psychologist
+30,Medium,Medium,High,High,Design,33,UI/UX Designer
+18,Low,Medium,Medium,High,Business,24,Business Analyst
+28,Medium,Medium,Low,Medium,Design,14,UI/UX Designer
+29,High,Medium,High,High,Social,30,Psychologist
+17,Medium,Low,Medium,Low,Business,31,Business Analyst
+21,High,Medium,Low,High,Tech,18,Software Engineer
+22,High,Low,Medium,Medium,Design,40,Business Analyst
+18,Low,High,High,Low,Tech,16,UI/UX Designer
+30,High,High,High,Medium,Social,27,Psychologist
+27,Low,High,Medium,Medium,Social,25,Psychologist
+16,Low,High,Medium,Low,Design,12,Psychologist
+26,Low,Medium,High,Low,Social,13,Psychologist
+24,High,High,Medium,Medium,Science,28,Data Scientist
+28,Medium,Low,Medium,Medium,Design,35,Business Analyst
+17,Low,Medium,Low,High,Science,29,Business Analyst
+15,Medium,Medium,High,High,Social,21,Psychologist
+22,Medium,Medium,Low,Medium,Design,33,UI/UX Designer
+29,Low,High,Low,High,Science,7,Data Scientist
+17,High,Low,Medium,Medium,Social,25,Psychologist
+26,High,Medium,Low,High,Business,12,Data Scientist
+24,Medium,High,Medium,Low,Business,18,Business Analyst
+21,High,Low,Low,Medium,Tech,20,Software Engineer
+24,Medium,Medium,Medium,Medium,Business,22,Software Engineer
+19,High,High,Low,Low,Science,35,Data Scientist
+24,Medium,Medium,Low,High,Business,15,Psychologist
+19,Medium,Medium,Low,High,Design,24,UI/UX Designer
+28,Low,Low,High,Medium,Design,8,Business Analyst
+21,High,Medium,High,Medium,Design,24,UI/UX Designer
+29,Medium,High,Low,High,Business,35,Software Engineer
+23,Low,Medium,High,High,Business,24,Business Analyst
+26,Low,Medium,Medium,Low,Tech,15,UI/UX Designer
+19,Medium,Low,High,Medium,Social,5,Psychologist
+15,Medium,Low,Medium,Medium,Tech,22,Business Analyst
+24,High,High,Medium,Medium,Science,37,Data Scientist
+24,High,Medium,Low,Low,Design,40,Software Engineer
+15,Low,Medium,Medium,Medium,Business,22,Psychologist
+29,High,Low,High,High,Social,35,Psychologist
+16,Low,Medium,Medium,Medium,Social,39,Psychologist
+30,High,High,Low,High,Business,19,Psychologist
+28,High,Medium,Low,High,Tech,10,Software Engineer
+20,Medium,Low,High,High,Social,12,Psychologist
+30,High,Medium,Medium,Low,Tech,26,Software Engineer
+23,Medium,High,Medium,High,Business,5,Psychologist
+22,Medium,Medium,High,Low,Tech,17,Data Scientist
+27,High,High,Low,Medium,Design,28,UI/UX Designer
+19,Medium,Medium,Medium,Medium,Business,25,Business Analyst
+15,Medium,High,High,Medium,Business,8,Business Analyst
+30,Medium,Medium,Medium,High,Social,11,Psychologist
+27,High,Low,Low,High,Social,16,Software Engineer
+21,Medium,Medium,Medium,Low,Social,17,Psychologist
+30,Low,Low,High,Medium,Design,20,UI/UX Designer
+29,High,High,Low,Medium,Design,10,Business Analyst
+19,High,High,High,Medium,Science,18,Data Scientist
+20,Low,Medium,High,High,Business,35,Business Analyst
+27,Low,Medium,Low,Medium,Social,40,Data Scientist
+21,Low,Low,High,High,Business,39,Business Analyst
+17,Medium,High,Medium,Low,Tech,14,Business Analyst
+26,Medium,Medium,Medium,Medium,Design,21,UI/UX Designer
+24,High,Low,High,Medium,Science,34,Business Analyst
+30,Medium,Medium,High,Low,Tech,11,Software Engineer
+17,Medium,Low,Low,Medium,Business,22,Data Scientist
+19,Medium,Medium,Medium,High,Design,23,UI/UX Designer
+20,High,Medium,Medium,High,Social,19,Psychologist
+23,Medium,Low,Medium,Medium,Tech,26,Software Engineer
+27,High,High,Medium,Medium,Design,34,Data Scientist
+28,Medium,Low,Low,Low,Business,24,Data Scientist
+26,Low,Low,Medium,Low,Business,36,Business Analyst
+19,Medium,Low,Medium,Medium,Tech,29,Software Engineer
+29,Medium,High,Low,Low,Tech,27,Data Scientist
+15,Medium,Medium,High,High,Tech,9,Data Scientist
+28,Low,Medium,High,High,Science,34,Business Analyst
+28,Low,Low,Medium,High,Social,31,Psychologist
+28,High,Low,Low,Medium,Design,11,UI/UX Designer
+18,Low,Medium,Medium,High,Business,9,UI/UX Designer
+19,High,High,Low,Medium,Business,19,Psychologist
+26,Low,High,Low,Medium,Social,12,Psychologist
+30,Medium,Low,High,High,Tech,13,Data Scientist
+24,Medium,Medium,Low,Medium,Tech,15,UI/UX Designer
+24,Medium,High,Low,Low,Business,26,Data Scientist
+30,Medium,Medium,Low,High,Social,38,Software Engineer
+19,Low,High,Low,High,Business,39,UI/UX Designer
+21,Low,Low,Low,High,Tech,17,UI/UX Designer
+18,Medium,High,High,Medium,Design,15,UI/UX Designer
+15,Medium,High,Low,Medium,Tech,36,Psychologist
+28,High,High,Low,High,Design,19,UI/UX Designer
+28,High,Medium,Low,Low,Science,5,Business Analyst
+19,High,Medium,High,Medium,Social,28,Psychologist
+21,High,High,Medium,Low,Science,26,Data Scientist
+24,Medium,Low,Medium,Medium,Tech,7,Business Analyst
+24,Low,Medium,High,Medium,Social,18,Psychologist
+20,High,High,Medium,Low,Tech,6,Software Engineer
+19,Medium,High,Medium,Low,Social,36,Psychologist
+18,Medium,High,Low,Medium,Social,37,Psychologist
+16,Low,Low,Medium,Low,Tech,10,Psychologist
+18,Medium,High,Medium,Low,Tech,29,Psychologist
+29,Medium,High,Medium,High,Social,38,Psychologist
+24,High,Low,Low,Medium,Social,15,Business Analyst
+24,Medium,Medium,Medium,Medium,Tech,11,Data Scientist
+17,Medium,Low,Low,High,Tech,26,Psychologist
+24,High,Medium,Low,Low,Business,14,Data Scientist
+30,Low,High,Medium,Medium,Business,25,Data Scientist
+15,Medium,Medium,High,Medium,Business,10,Business Analyst
+22,Low,High,Medium,High,Science,5,Data Scientist
+19,High,High,Medium,High,Social,38,Psychologist
+27,High,Medium,Low,High,Design,18,UI/UX Designer
+18,Low,High,Low,High,Science,40,Data Scientist
+30,High,Medium,Low,Low,Social,31,Software Engineer
+22,Low,High,Medium,Low,Design,13,Business Analyst
+30,High,Low,Low,Medium,Business,10,Data Scientist
+21,High,High,Low,Low,Design,35,Business Analyst
+16,High,Low,High,High,Tech,21,Software Engineer
+15,Low,Medium,Low,Medium,Tech,40,Business Analyst
+26,High,High,Medium,Low,Social,25,Psychologist
+30,High,Medium,Medium,High,Science,31,Software Engineer
+30,Medium,Medium,Medium,Low,Business,32,Business Analyst
+25,High,Medium,Medium,Medium,Social,20,Psychologist
+18,Low,High,Medium,Medium,Business,39,Data Scientist
+22,High,Low,Low,Medium,Tech,40,Software Engineer
+26,Low,Low,High,Medium,Science,39,UI/UX Designer
+16,High,Low,High,Low,Science,23,Data Scientist
+17,Medium,Medium,Low,Medium,Tech,25,Data Scientist
+26,Low,Low,Low,High,Design,37,UI/UX Designer
+15,Low,Medium,High,High,Science,27,Business Analyst
+15,Low,Medium,Medium,Medium,Design,10,Data Scientist
+27,Medium,Low,Medium,Medium,Business,36,UI/UX Designer
+17,Medium,Medium,Medium,High,Science,26,Business Analyst
+25,Medium,High,Low,High,Tech,7,Psychologist
+19,Low,Low,Medium,Low,Design,39,Data Scientist
+26,Low,Medium,Medium,Medium,Business,20,Data Scientist
+17,High,Medium,Low,High,Business,29,Software Engineer
+15,Low,Medium,Medium,Medium,Science,21,Psychologist
+15,High,High,High,Low,Science,17,Data Scientist
+22,High,Medium,Medium,Medium,Social,32,Psychologist
+24,Medium,Medium,Low,Low,Social,15,Psychologist
+25,Medium,Low,Medium,Medium,Science,14,UI/UX Designer
+26,High,Medium,High,Medium,Social,28,Psychologist
+27,Low,Medium,High,High,Tech,28,Psychologist
+27,Low,Low,Medium,Medium,Tech,37,Software Engineer
+26,Low,Medium,Low,Low,Social,21,UI/UX Designer
+29,High,High,High,Low,Science,40,Data Scientist
+28,Low,Medium,Medium,High,Tech,39,Psychologist
+16,Medium,Medium,Low,Low,Business,10,UI/UX Designer
+27,High,High,Medium,Medium,Science,20,Data Scientist
+17,High,High,Medium,Low,Design,32,Psychologist
+16,Medium,Medium,Medium,High,Design,36,UI/UX Designer
+17,Low,High,Low,Medium,Science,30,Data Scientist
+21,High,High,Medium,Medium,Social,15,Psychologist
+15,Medium,Medium,High,Medium,Tech,29,Psychologist
+24,Low,Medium,High,High,Tech,35,Psychologist
+22,Low,Medium,High,Medium,Science,25,Data Scientist
+27,High,High,High,High,Business,7,Business Analyst
+24,Medium,Medium,Low,High,Social,16,Psychologist
+24,High,Low,Medium,High,Business,29,Data Scientist
+24,High,High,Medium,Medium,Science,21,Data Scientist
+28,Medium,Medium,High,High,Science,40,Business Analyst
+16,Medium,Low,Low,Low,Business,40,Software Engineer
+17,Medium,Medium,High,Medium,Design,23,UI/UX Designer
+23,Medium,Medium,Medium,High,Science,6,UI/UX Designer
+21,Medium,High,High,Low,Social,21,Psychologist
+18,High,Low,Low,Low,Business,34,Business Analyst
+24,Medium,High,Low,Medium,Design,14,Psychologist
+19,High,Medium,High,Medium,Business,39,Business Analyst
+16,Medium,Low,Low,Medium,Design,40,Software Engineer
+27,Medium,High,High,High,Design,37,UI/UX Designer
+25,Medium,Medium,Low,High,Social,5,Business Analyst
+27,Medium,Low,Medium,Medium,Science,22,Business Analyst
+22,High,Medium,Medium,Low,Design,8,UI/UX Designer
+18,Low,High,Medium,High,Science,31,Data Scientist
+23,Medium,Medium,Medium,Low,Social,29,Psychologist
+19,Low,Low,Medium,Low,Science,32,Data Scientist
+27,Medium,Low,Low,Low,Tech,26,Data Scientist
+23,Medium,Low,Low,Medium,Design,29,Psychologist
+18,Medium,High,Medium,Low,Social,21,Psychologist
+24,High,Medium,Medium,Low,Business,16,Psychologist
+19,Medium,Low,High,Medium,Social,20,Psychologist
+23,High,Low,Medium,Low,Design,20,Business Analyst
+22,Medium,Medium,Medium,Medium,Social,21,Psychologist
+30,Medium,High,Medium,High,Business,35,Psychologist
+17,Low,Medium,Low,High,Tech,19,Data Scientist
+15,Low,High,Medium,Low,Design,17,Software Engineer
+17,Medium,Medium,High,Low,Design,31,UI/UX Designer
+30,Medium,Low,High,High,Social,25,Psychologist
+18,Low,High,Medium,Low,Science,6,Data Scientist
+16,Low,Medium,Medium,High,Science,12,Data Scientist
+15,Low,High,High,Low,Business,11,Business Analyst
+21,High,High,Medium,High,Tech,14,Software Engineer
+30,Medium,Low,Low,Medium,Tech,8,Psychologist
+22,Medium,Low,Low,Medium,Social,40,UI/UX Designer
+21,Low,High,Medium,High,Social,39,Psychologist
+28,Medium,Low,High,Medium,Science,7,UI/UX Designer
+30,Low,Low,Medium,Medium,Tech,22,Business Analyst
+19,Low,Low,Low,Medium,Tech,28,Psychologist
+26,Medium,Low,Low,High,Tech,36,Business Analyst
+15,Low,High,High,Low,Business,38,Business Analyst
+21,Low,Low,High,Low,Business,6,Business Analyst
+27,Low,Medium,Medium,Medium,Social,6,Psychologist
+21,Low,Medium,Medium,Low,Science,14,UI/UX Designer
+23,Low,Medium,Low,Medium,Design,27,Business Analyst
+17,Medium,Low,High,Low,Science,19,Psychologist
+23,High,High,High,Medium,Business,16,Business Analyst
+28,Medium,Low,Low,Low,Business,21,Data Scientist
+15,Medium,High,High,Medium,Social,22,Psychologist
+15,Low,High,Low,Low,Design,18,Software Engineer
+28,High,Medium,Low,Low,Tech,21,Software Engineer
+18,Medium,Medium,Low,Low,Design,19,Data Scientist
+30,Low,Medium,Low,High,Design,16,UI/UX Designer
+23,Medium,Medium,Medium,Low,Design,20,UI/UX Designer
+20,Low,High,Medium,High,Social,36,Psychologist
+27,Medium,High,Medium,Low,Business,27,Data Scientist
+25,Medium,Medium,Medium,Low,Tech,38,Business Analyst
+17,High,Medium,Low,Medium,Design,38,Psychologist
+15,Medium,High,Low,Medium,Tech,20,Data Scientist
+18,High,High,Medium,High,Design,38,UI/UX Designer
+26,High,Medium,Medium,High,Business,11,Data Scientist
+27,Low,Medium,Low,High,Tech,37,Psychologist
+23,Low,Low,High,Medium,Science,8,Business Analyst
+17,Medium,High,High,Medium,Business,11,Business Analyst
+26,Medium,Low,High,Medium,Tech,22,Software Engineer
+23,Medium,Medium,Medium,High,Design,8,UI/UX Designer
+21,High,Low,Low,Medium,Design,15,Data Scientist
+26,High,Low,Medium,Medium,Business,24,UI/UX Designer
+28,Medium,Medium,Low,Low,Business,15,Business Analyst
+29,Medium,High,Medium,Low,Design,19,Business Analyst
+30,High,Low,Low,High,Tech,21,Software Engineer
+18,High,Medium,High,Medium,Science,38,Data Scientist
+17,High,Low,Low,Medium,Social,16,Psychologist
+24,Low,Low,High,Low,Business,32,Business Analyst
+29,Medium,Medium,High,High,Design,39,UI/UX Designer
+30,Low,Medium,Medium,Low,Tech,12,Data Scientist
+19,Low,Low,High,High,Business,31,Business Analyst
+19,Low,Medium,Medium,Low,Tech,26,Data Scientist
+17,Medium,Low,High,High,Business,28,Business Analyst
+26,Medium,Medium,Medium,High,Design,6,UI/UX Designer
+23,Low,High,High,Low,Tech,35,Psychologist
+18,Medium,High,Medium,Medium,Design,26,UI/UX Designer
+25,Medium,Medium,High,Medium,Tech,5,Psychologist
+19,Medium,Medium,Medium,Low,Business,18,Data Scientist
+18,Low,High,Medium,High,Social,29,Psychologist
+19,Medium,Low,High,Medium,Social,40,Psychologist
+21,High,High,High,Medium,Science,40,Data Scientist
+30,Low,High,Medium,Low,Science,7,Data Scientist
+23,Low,Low,Low,Medium,Design,9,Software Engineer
+21,Medium,Low,Medium,High,Tech,5,Psychologist
+27,High,High,High,Medium,Science,23,Data Scientist
+19,Medium,Medium,High,High,Business,37,Business Analyst
+24,Medium,Low,High,High,Social,34,Psychologist
+24,Medium,Low,Low,Low,Tech,16,UI/UX Designer
+21,Medium,Medium,Medium,Low,Social,14,Psychologist
+28,Low,Medium,Medium,High,Tech,38,Psychologist
+29,Medium,High,High,Medium,Science,20,Data Scientist
+24,High,High,Low,Low,Science,33,Data Scientist
+19,Medium,Low,High,Low,Design,19,Psychologist
+17,High,Medium,Medium,Medium,Tech,15,Software Engineer
+21,High,Medium,Low,High,Business,38,Business Analyst
+27,Low,Medium,Medium,Low,Science,40,Business Analyst
+25,High,Low,Low,Low,Design,34,Data Scientist
+25,Low,High,Medium,High,Science,39,Data Scientist
+16,Medium,High,Low,High,Social,13,Data Scientist
+29,Low,Medium,Low,Medium,Science,22,Psychologist
+26,Low,Medium,High,High,Tech,23,Software Engineer
+23,Medium,Low,Low,Medium,Design,8,Data Scientist
+24,Low,Medium,Low,High,Tech,10,Psychologist
+24,Medium,Medium,Medium,Medium,Business,37,Psychologist
+26,Medium,Medium,Medium,Low,Business,36,Psychologist
+15,Low,High,High,High,Science,20,Data Scientist
+27,Low,Medium,Medium,Medium,Design,15,Psychologist
+20,Medium,Medium,High,High,Design,26,UI/UX Designer
+21,Medium,High,Medium,Medium,Design,40,Psychologist
+28,High,Low,Low,High,Design,27,UI/UX Designer
+27,Medium,Medium,Low,High,Science,30,Business Analyst
+22,High,Medium,Medium,Low,Tech,35,Software Engineer
+24,Medium,Medium,Medium,High,Science,33,UI/UX Designer
+23,Medium,High,High,Medium,Tech,9,UI/UX Designer
+16,Medium,Medium,Medium,High,Social,29,Psychologist
+25,Low,High,Medium,Medium,Social,38,Psychologist
+24,Medium,Medium,Low,High,Tech,16,Psychologist
+16,High,Medium,Low,Medium,Science,26,Data Scientist
+19,Medium,High,Medium,Low,Business,13,Software Engineer
+27,High,Low,Medium,Low,Science,24,Psychologist
+19,High,Low,Medium,Medium,Business,33,Software Engineer
+20,High,Medium,Low,High,Science,33,Business Analyst
+17,High,Low,Medium,Medium,Design,31,UI/UX Designer
+22,Medium,Low,High,Medium,Design,21,Business Analyst
+30,Medium,Medium,Low,Low,Social,9,Data Scientist
+27,Medium,Medium,Medium,Medium,Social,17,Psychologist
+15,Medium,Medium,High,Low,Tech,19,Data Scientist
+20,Medium,High,Medium,High,Business,19,Psychologist
+18,High,Medium,Medium,High,Design,22,UI/UX Designer
+15,Medium,High,Low,Medium,Science,6,Data Scientist
+29,Medium,Low,Medium,Low,Tech,27,Data Scientist
+21,Low,Medium,Low,Low,Science,17,Data Scientist
+23,Medium,High,High,Medium,Design,8,Business Analyst
+27,Low,Medium,High,Medium,Design,29,Software Engineer
+18,High,High,High,High,Design,15,UI/UX Designer
+18,Medium,Medium,High,Low,Design,16,UI/UX Designer
+20,Low,Low,Medium,High,Science,17,Data Scientist
+26,Low,Medium,Medium,Medium,Tech,13,Data Scientist
+29,Medium,Medium,High,Medium,Design,10,Business Analyst
+17,Medium,High,High,Medium,Social,14,Psychologist
+27,Medium,Low,Medium,Low,Tech,27,UI/UX Designer
+26,Low,High,High,Medium,Social,19,Psychologist
+20,Medium,High,Medium,High,Science,27,Data Scientist
+21,Medium,Low,Medium,Medium,Design,38,Business Analyst
+25,Medium,Medium,Medium,High,Tech,20,Software Engineer
+24,Medium,High,Low,Medium,Design,36,Business Analyst
+24,Medium,High,Low,Low,Design,9,UI/UX Designer
+17,Low,Medium,Low,Medium,Tech,21,UI/UX Designer
+21,High,Medium,Medium,Medium,Design,26,Data Scientist
+28,Medium,Medium,Medium,Medium,Design,22,Software Engineer
+17,Medium,Medium,Medium,Low,Business,32,Psychologist
+27,Low,Low,High,Medium,Business,17,Business Analyst
+27,Medium,High,Medium,Low,Tech,5,Data Scientist
+16,Low,Low,Medium,Low,Tech,23,Business Analyst
+26,Medium,Low,Low,Medium,Design,38,Business Analyst
+28,High,Medium,Low,Medium,Social,8,UI/UX Designer
+24,Medium,Medium,High,High,Tech,7,UI/UX Designer
+18,Low,Medium,Medium,Medium,Design,14,UI/UX Designer
+26,Low,Medium,High,High,Social,32,Psychologist
+22,Medium,Medium,Low,Medium,Business,38,Psychologist
+27,Low,Low,Medium,High,Tech,23,Psychologist
+29,Low,Medium,Low,Low,Design,40,Data Scientist
+23,High,High,Low,High,Business,7,Psychologist
+21,Medium,Medium,Low,Medium,Science,27,UI/UX Designer
+15,Low,Medium,Low,High,Business,21,Data Scientist
+17,High,Medium,Medium,Medium,Design,11,Data Scientist
+27,Low,High,Low,Low,Social,30,Software Engineer
+26,High,Low,High,Medium,Science,22,Psychologist
+28,Medium,Medium,Medium,Low,Science,10,Business Analyst
+23,High,High,Low,Medium,Science,35,Data Scientist
+29,Medium,Medium,Low,Low,Tech,33,Business Analyst
+26,High,Low,Medium,Medium,Design,13,Software Engineer
+15,High,Medium,Low,High,Science,39,UI/UX Designer
+23,Low,Low,High,Medium,Business,21,Business Analyst
+22,High,Medium,High,High,Social,16,Psychologist
+15,Medium,High,Low,Medium,Design,40,Software Engineer
+20,Medium,Low,Medium,Medium,Business,28,UI/UX Designer
+19,Medium,High,Low,High,Tech,14,Psychologist
+20,Medium,Low,Medium,High,Science,34,Psychologist
+24,Low,High,Medium,High,Business,33,Data Scientist
+26,Medium,Medium,Low,Low,Design,14,Data Scientist
+27,Medium,Low,Low,Medium,Business,32,Data Scientist
+30,High,Low,Medium,Low,Tech,22,Software Engineer
+27,High,High,Medium,Medium,Social,21,Psychologist
+27,Medium,Low,Low,Medium,Science,15,Data Scientist
+29,Medium,Low,Medium,High,Design,5,UI/UX Designer
+19,Low,Medium,Medium,High,Science,21,Business Analyst
+30,Low,Medium,High,Medium,Science,40,Data Scientist
+20,Low,Medium,Low,Low,Science,40,Data Scientist
+19,Medium,Low,High,High,Business,13,Business Analyst
+25,Low,Low,Medium,Low,Business,32,Data Scientist
+26,High,Low,Low,Medium,Social,37,UI/UX Designer
+19,Medium,Low,Medium,Low,Tech,7,Data Scientist
+18,Medium,Medium,Medium,Medium,Design,12,Software Engineer
+17,Medium,High,High,High,Business,10,Business Analyst
+17,Low,Low,Low,Low,Science,10,Data Scientist
+18,Medium,Medium,Medium,Medium,Tech,33,Data Scientist
+23,Medium,Medium,Medium,Medium,Design,16,Business Analyst
+16,Medium,High,High,High,Design,13,UI/UX Designer
+29,Medium,High,Medium,High,Design,23,UI/UX Designer
+23,High,High,High,Low,Design,21,Data Scientist
+15,High,Low,High,Low,Social,36,Psychologist
+28,Medium,Low,Low,Medium,Design,39,UI/UX Designer
+29,Medium,Medium,High,Medium,Tech,18,Psychologist
+29,Medium,Low,High,Medium,Business,20,Business Analyst
+15,Low,Medium,Low,Low,Tech,25,Data Scientist
+19,Medium,High,Medium,Low,Science,16,Data Scientist
+20,Low,High,Medium,Medium,Social,28,Psychologist
+20,Medium,High,Low,Low,Social,38,Data Scientist
+17,Medium,Medium,Low,High,Science,12,Data Scientist
+30,Low,Medium,Low,Low,Tech,25,Business Analyst
+21,High,Medium,Low,Low,Tech,12,Software Engineer
+23,High,Low,Medium,High,Science,32,Psychologist
+25,High,High,Low,Medium,Design,20,Business Analyst
+26,Medium,Low,High,High,Design,14,UI/UX Designer
+24,High,Medium,High,Low,Business,19,Business Analyst
+30,Low,Medium,Low,Medium,Tech,8,Business Analyst
+30,High,Medium,Medium,High,Tech,30,Software Engineer
+22,Low,High,Medium,Medium,Science,19,Data Scientist
+20,High,Medium,High,High,Science,40,Business Analyst
+26,Low,High,Low,Medium,Design,36,UI/UX Designer
+22,High,Low,Low,Medium,Tech,8,Software Engineer
+26,High,Medium,High,Medium,Tech,13,Software Engineer
+19,Low,High,High,Medium,Social,39,Psychologist
+22,Medium,Medium,High,Low,Business,32,Business Analyst
+24,High,High,High,Medium,Business,13,Business Analyst
+26,Medium,Low,Low,Medium,Design,6,Psychologist
+18,High,Medium,Medium,Medium,Tech,7,Software Engineer
+24,Medium,Medium,Low,High,Social,9,UI/UX Designer
+22,Medium,High,Low,Medium,Tech,14,UI/UX Designer
+24,Low,Low,High,High,Science,32,Psychologist
+26,Low,High,Low,Low,Design,19,UI/UX Designer
+16,High,Medium,Medium,Medium,Business,18,Psychologist
+26,Medium,Low,High,High,Tech,27,Data Scientist
+26,Medium,Medium,Low,Medium,Design,17,Business Analyst
+19,Medium,Medium,High,Medium,Business,20,Business Analyst
+23,Medium,Medium,High,Low,Tech,34,UI/UX Designer
+18,High,High,Medium,Medium,Social,12,Psychologist
+30,High,Medium,Low,Low,Design,21,Psychologist
+25,Medium,Medium,Medium,High,Tech,34,Software Engineer
+20,High,Medium,Medium,Medium,Business,21,UI/UX Designer
+29,High,Low,Medium,High,Business,39,UI/UX Designer
+15,Medium,Low,Low,Medium,Social,5,Psychologist
+23,High,Medium,High,Medium,Design,28,Software Engineer
+15,Low,Medium,Low,Medium,Design,29,Software Engineer
+19,Low,Low,High,High,Tech,6,Data Scientist
+18,High,Medium,Low,High,Business,29,UI/UX Designer
+27,Medium,Medium,Medium,Low,Business,18,Business Analyst
+26,High,Low,High,Medium,Social,37,Psychologist
+30,High,Medium,Low,Medium,Social,21,UI/UX Designer
+27,Low,Low,Low,Low,Design,35,Business Analyst
+27,High,High,Medium,Medium,Business,14,Business Analyst
+28,Medium,High,High,High,Tech,10,Psychologist
+17,Medium,High,Medium,Medium,Science,29,Data Scientist
+27,Medium,Low,Medium,High,Tech,34,UI/UX Designer
+20,High,High,Low,Medium,Social,38,Psychologist
+16,Low,High,High,Medium,Tech,22,Data Scientist
+17,Medium,High,High,Low,Business,28,Business Analyst
+30,Medium,Low,Medium,High,Design,31,UI/UX Designer
+19,High,Medium,High,High,Science,31,Business Analyst
+29,Medium,High,Medium,Medium,Design,25,Software Engineer
+23,Low,Medium,Medium,Low,Science,23,Business Analyst
+16,Low,Medium,Low,Low,Science,27,Data Scientist
+24,Medium,Medium,Medium,Low,Business,19,Business Analyst
+22,High,Medium,Medium,Medium,Business,6,Psychologist
+28,Low,Low,Low,High,Social,39,UI/UX Designer
+16,Low,Medium,Medium,Low,Social,24,Psychologist
+25,High,Low,High,High,Science,32,Software Engineer
+27,Low,Medium,Medium,Medium,Social,19,Psychologist
+19,High,Low,Medium,Medium,Business,20,Psychologist
+21,Medium,Medium,High,High,Social,37,Psychologist
+22,High,Low,Low,Low,Science,16,UI/UX Designer
+15,Low,Medium,Medium,High,Design,24,UI/UX Designer
+20,Low,High,High,Low,Tech,33,Software Engineer
+15,High,Low,Medium,Medium,Social,7,Psychologist
+16,High,Low,Medium,High,Business,9,Data Scientist
+30,High,Low,Low,High,Design,6,UI/UX Designer
+29,Low,High,High,Medium,Business,27,Business Analyst
+15,High,Medium,Medium,Medium,Social,30,Psychologist
+25,High,Medium,High,High,Science,30,Business Analyst
+19,Medium,Low,Medium,High,Tech,11,Software Engineer
+24,High,Medium,Medium,Low,Tech,14,Software Engineer
+29,High,High,High,High,Design,9,UI/UX Designer
+23,Medium,High,Medium,Medium,Tech,16,Data Scientist
+20,Low,Medium,Medium,Medium,Science,36,UI/UX Designer
+25,Medium,Low,Medium,Medium,Business,35,Software Engineer
+25,Low,Low,High,Medium,Science,26,Data Scientist
+15,Medium,Low,Medium,High,Design,21,UI/UX Designer
+27,Medium,Low,Medium,Medium,Design,24,UI/UX Designer
+15,Low,Low,Low,High,Tech,24,Psychologist
+16,Medium,Low,High,Low,Science,12,Business Analyst
+23,Low,Medium,Low,High,Business,38,Data Scientist
+17,High,High,Medium,High,Science,27,Data Scientist
+29,High,Medium,Medium,Medium,Business,32,Psychologist
+15,Low,High,Medium,Medium,Business,17,UI/UX Designer
+19,High,High,Medium,Medium,Science,33,Data Scientist
+30,Medium,Low,Low,High,Social,12,Software Engineer
+21,Low,High,Medium,High,Science,15,Data Scientist
+20,Low,Low,High,Low,Business,22,Business Analyst
+26,Medium,Medium,High,High,Design,29,UI/UX Designer
+15,High,Medium,Low,Medium,Design,26,Business Analyst
+19,High,High,High,Low,Tech,39,Software Engineer
+29,Low,Low,Medium,High,Design,33,UI/UX Designer
+19,Low,Low,High,Medium,Social,25,Psychologist
+20,Medium,High,Medium,High,Business,11,UI/UX Designer
+17,Low,Low,Medium,Low,Science,16,Data Scientist
+19,Low,Medium,High,Low,Science,40,Business Analyst
+21,Low,High,High,Medium,Social,28,Psychologist
+19,High,High,Medium,Low,Design,36,Psychologist
+19,High,High,Low,High,Business,31,Business Analyst
+19,Medium,High,Medium,Low,Design,36,Psychologist
+24,High,Low,Medium,Medium,Tech,36,Software Engineer
+24,Medium,High,Low,Low,Design,36,UI/UX Designer
+17,Medium,Medium,Low,Low,Tech,30,Software Engineer
+15,Low,Medium,High,High,Science,15,Business Analyst
+19,Medium,Low,Low,Low,Business,22,Software Engineer
+28,High,Medium,Medium,Medium,Tech,9,Software Engineer
+23,Medium,High,Low,High,Design,20,UI/UX Designer
+28,Medium,High,Medium,Medium,Design,15,Software Engineer
+15,Medium,Medium,Low,High,Science,39,Business Analyst
+17,Low,Low,Low,Low,Social,15,Business Analyst
+27,High,Medium,High,Low,Social,27,Psychologist
+27,Medium,High,High,High,Design,38,UI/UX Designer
+18,Medium,High,Low,High,Social,21,Software Engineer
+28,Medium,Medium,Medium,Medium,Business,14,Data Scientist
+15,Medium,Low,Medium,Medium,Social,22,Psychologist
+15,Low,Medium,High,Medium,Business,12,Business Analyst
+22,Medium,Medium,High,Low,Design,30,Data Scientist
+30,Low,High,Medium,High,Design,7,UI/UX Designer
+16,High,Medium,Medium,Medium,Design,28,Business Analyst
+26,High,Medium,High,Medium,Science,7,Software Engineer
+29,High,Medium,Low,High,Social,6,Software Engineer
+22,Medium,Low,Medium,Medium,Tech,39,UI/UX Designer
+21,Medium,High,High,Low,Tech,21,Software Engineer
+24,Low,Medium,High,High,Design,13,UI/UX Designer
+24,High,Medium,Medium,High,Social,40,Psychologist
+16,Low,Medium,Medium,Medium,Business,26,Data Scientist
+20,Medium,Medium,Medium,Low,Tech,35,UI/UX Designer
+20,Low,Medium,Medium,Low,Design,38,Data Scientist
+17,Low,High,Medium,Medium,Tech,28,Psychologist
+25,Medium,Low,Medium,Medium,Tech,13,Business Analyst
+16,Low,Medium,High,High,Tech,6,Psychologist
+26,High,Low,High,High,Design,25,UI/UX Designer
+15,Medium,Medium,Low,High,Design,38,UI/UX Designer
+20,Low,Low,Medium,Medium,Science,31,Business Analyst
+26,Medium,Medium,Medium,High,Science,11,Data Scientist
+19,Low,High,Medium,Medium,Science,26,Data Scientist
+28,Low,High,Low,Low,Tech,8,Data Scientist
+28,High,Medium,Medium,Low,Social,18,Psychologist
+25,Low,Medium,High,Medium,Design,38,Psychologist
+23,High,Low,Medium,High,Science,27,Business Analyst
+15,Low,Medium,High,Low,Social,29,Psychologist
+30,Low,High,High,Low,Science,5,Data Scientist
+29,High,Low,Low,High,Science,19,Business Analyst
+29,Medium,Medium,Low,Low,Social,36,UI/UX Designer
+21,Low,High,High,High,Science,18,Data Scientist
+29,Medium,High,High,Medium,Tech,25,Software Engineer
+19,Low,Low,Low,Low,Tech,11,UI/UX Designer
+19,High,Medium,Low,High,Tech,40,Software Engineer
+28,Medium,Low,Low,Low,Business,25,Data Scientist
+16,High,Low,High,Medium,Science,16,Psychologist
+25,High,High,Low,Low,Business,19,Business Analyst
+17,Medium,High,Medium,Low,Design,19,UI/UX Designer
+21,High,High,High,Low,Social,21,Psychologist
+20,Medium,Low,Low,Low,Design,38,Psychologist
+30,High,High,Medium,Low,Business,39,Psychologist
+26,Low,Medium,Low,High,Tech,18,Software Engineer
+16,Medium,Medium,High,Medium,Science,9,Business Analyst
+20,Medium,Medium,Low,Medium,Science,34,Psychologist
+16,Medium,Low,Medium,Medium,Tech,8,Business Analyst
+16,Medium,High,Medium,High,Science,19,Data Scientist
+16,High,Medium,Low,High,Social,39,UI/UX Designer
+28,Low,Low,Low,High,Social,14,Psychologist
+29,Low,Low,Medium,High,Social,6,Psychologist
+25,High,Low,Low,Medium,Design,28,Psychologist
+17,Medium,Low,High,Medium,Tech,32,UI/UX Designer
+29,High,Medium,High,Medium,Social,26,Psychologist
+16,High,High,Medium,Medium,Business,36,Business Analyst
+18,High,Low,Medium,Medium,Social,35,Psychologist
+23,High,Low,Medium,Medium,Design,23,Business Analyst
+20,Low,Medium,High,High,Business,25,Business Analyst
+15,Low,High,Medium,High,Tech,7,Psychologist
+22,High,Medium,Low,Medium,Tech,10,Software Engineer
+29,Medium,Medium,Low,High,Social,36,UI/UX Designer
+26,Low,Medium,Medium,Low,Business,6,Data Scientist
+28,Medium,Low,Medium,Low,Business,28,Business Analyst
+21,High,Low,Medium,Medium,Social,31,Psychologist
+24,Medium,High,Low,Medium,Social,13,Data Scientist
+17,Medium,Medium,High,Low,Science,17,Psychologist
+15,Medium,Medium,Low,High,Science,18,Data Scientist
+19,Low,High,Low,Medium,Social,15,Data Scientist
+27,Medium,Medium,Medium,Medium,Design,18,Business Analyst
+18,Medium,Low,Low,Low,Science,20,Psychologist
+24,Low,Medium,Medium,Low,Social,14,Psychologist
+22,High,Low,Medium,High,Business,24,Data Scientist
+15,Medium,Low,Medium,Medium,Science,20,Business Analyst
+24,High,Medium,Medium,High,Design,38,UI/UX Designer
+15,High,High,Low,High,Tech,20,Software Engineer
+26,Low,High,Low,Medium,Business,18,Data Scientist
+18,Medium,Medium,High,Low,Design,32,Business Analyst
+22,Medium,Low,Medium,High,Design,22,UI/UX Designer
+19,High,Low,Medium,High,Design,30,UI/UX Designer
+16,Low,High,Low,Medium,Business,11,Psychologist
+20,Medium,Medium,Medium,High,Design,38,UI/UX Designer
+19,Medium,Medium,Medium,High,Tech,11,UI/UX Designer
+16,Low,High,Medium,Medium,Science,37,Data Scientist
+27,Low,High,High,Medium,Business,39,Business Analyst
+28,Medium,High,Low,High,Design,25,UI/UX Designer
+25,High,Low,Low,Medium,Social,32,Business Analyst
+25,Medium,High,High,Low,Science,36,Data Scientist
+30,Medium,High,High,Medium,Business,20,Business Analyst
+25,Medium,Low,Low,Low,Social,14,Business Analyst
+17,High,Medium,Medium,Low,Social,27,Psychologist
+29,Low,Medium,Low,High,Design,19,UI/UX Designer
+23,High,High,Low,Low,Business,10,Data Scientist
+21,Low,Low,Medium,Low,Design,37,Psychologist
+21,Medium,Medium,Low,Medium,Tech,16,Software Engineer
+30,Low,Low,High,Medium,Social,40,Psychologist
+29,Low,High,Medium,Medium,Tech,35,Software Engineer
+25,Medium,Low,Low,Low,Design,14,UI/UX Designer
+20,Low,Low,Low,Low,Science,38,Psychologist
+30,High,Medium,High,Low,Social,14,Psychologist
+22,Low,High,Low,Medium,Science,15,Data Scientist
+18,Medium,Low,Medium,Low,Business,18,Business Analyst
+22,Medium,Low,Medium,High,Social,7,Psychologist
+18,Low,High,Medium,Medium,Tech,37,Software Engineer
+22,Low,Medium,Medium,Low,Science,11,UI/UX Designer
+23,Medium,High,Low,High,Business,8,Psychologist
+17,Medium,Low,Low,Medium,Social,14,UI/UX Designer
+30,Medium,Medium,Low,Medium,Business,19,Software Engineer
+17,Medium,Low,Medium,Low,Tech,20,Data Scientist
+25,Medium,Low,Medium,Medium,Social,8,Psychologist
+27,Low,Medium,Low,High,Business,8,Data Scientist
+30,Medium,Medium,Low,High,Design,40,UI/UX Designer
+16,High,High,Medium,Low,Social,31,Psychologist
+27,Medium,Medium,Medium,Medium,Social,26,Psychologist
+24,Medium,Medium,High,Medium,Social,26,Psychologist
+17,Medium,Medium,Medium,High,Social,21,Psychologist
+17,High,High,Medium,High,Design,38,UI/UX Designer
+19,High,Low,Medium,Low,Tech,36,Software Engineer
+19,Medium,Low,High,Low,Design,10,Psychologist
+16,High,Medium,High,Medium,Design,37,UI/UX Designer
+26,Low,Medium,Medium,Low,Business,12,Business Analyst
+24,Low,Low,Low,Medium,Science,40,Software Engineer
+27,High,High,Low,Low,Science,9,Data Scientist
+20,High,Low,Medium,Medium,Business,9,Data Scientist
+19,Low,High,High,High,Design,14,UI/UX Designer
+20,Low,Low,Medium,High,Business,11,Data Scientist
+15,Low,Medium,Low,Medium,Social,16,UI/UX Designer
+19,Low,High,High,Medium,Business,34,Business Analyst
+23,High,Low,High,High,Business,29,Business Analyst
+26,Medium,High,Low,Low,Social,32,Data Scientist
+24,Medium,Medium,Medium,Medium,Science,17,UI/UX Designer
+28,Medium,High,Medium,Medium,Social,26,Psychologist
+16,Low,Medium,High,Low,Tech,22,Software Engineer
+15,Low,Medium,High,Medium,Business,31,Business Analyst
+28,Medium,Low,Medium,Low,Business,12,UI/UX Designer
+24,High,Medium,Medium,Medium,Science,10,Data Scientist
+27,High,Low,High,Low,Design,15,UI/UX Designer
+25,Low,Low,Medium,Medium,Social,33,Psychologist
+23,High,Low,Medium,Low,Design,9,Data Scientist
+24,High,Medium,High,High,Tech,11,Software Engineer
+23,High,High,Low,Medium,Social,26,Psychologist
+29,Medium,Low,Medium,Medium,Tech,8,Data Scientist
+23,Medium,Low,High,Medium,Tech,36,Data Scientist
+20,Medium,Medium,High,Medium,Tech,23,Data Scientist
+29,Low,Low,Medium,Low,Social,37,Psychologist
+22,Low,Low,Low,High,Social,5,Psychologist
+28,Low,Low,Medium,Low,Science,12,Business Analyst
+25,Medium,High,Low,Low,Business,36,Data Scientist
+29,High,High,Low,High,Design,34,UI/UX Designer
+30,Medium,Medium,High,Low,Design,32,Business Analyst
+27,Low,Medium,Low,Medium,Tech,36,Software Engineer
+15,High,Medium,Medium,Medium,Social,29,Psychologist
+24,High,Medium,Medium,Medium,Social,38,Psychologist
+18,High,Medium,High,High,Tech,37,Software Engineer
+15,High,Medium,Medium,Medium,Business,17,UI/UX Designer
+22,Medium,Low,Low,Medium,Design,29,Business Analyst
+15,High,Low,Low,High,Science,14,Software Engineer
+17,Low,Medium,Medium,Low,Business,35,UI/UX Designer
+27,Medium,High,Medium,Medium,Social,15,Psychologist
+18,Low,Medium,Medium,Medium,Tech,29,Data Scientist
+29,Low,High,Medium,Medium,Design,38,Data Scientist
+29,Low,High,Low,High,Tech,24,Data Scientist
+29,Medium,Low,Medium,High,Social,11,Psychologist
+22,High,Medium,Medium,Low,Tech,37,Software Engineer
+20,Medium,Medium,Low,Low,Design,39,Psychologist
+28,Low,High,Low,Low,Tech,33,Psychologist
+24,High,High,Low,Low,Design,16,Psychologist
+26,Medium,Medium,Low,Low,Tech,9,Psychologist
+21,Medium,Low,Medium,Medium,Tech,16,Software Engineer
+28,Medium,High,Low,High,Design,33,UI/UX Designer
+22,Low,Low,Low,High,Tech,39,Software Engineer
+16,Medium,High,Low,Low,Business,24,Data Scientist
+27,High,High,High,Medium,Science,5,Data Scientist
+24,Low,Medium,High,Medium,Business,20,Business Analyst
+28,Medium,Medium,Low,High,Science,34,UI/UX Designer
+25,High,Medium,Medium,High,Business,13,Psychologist
+22,High,Medium,Low,High,Science,14,UI/UX Designer
+17,Low,Medium,Medium,Medium,Tech,17,Software Engineer
+21,Low,High,Low,Medium,Design,24,Psychologist
+17,Low,High,Medium,Low,Design,33,Software Engineer
+29,Medium,High,Medium,Medium,Social,8,Psychologist
+21,Medium,Low,High,Low,Science,32,Software Engineer
+28,Low,High,Low,Medium,Social,17,Business Analyst
+25,High,High,High,Medium,Social,7,Psychologist
+29,Medium,Low,High,Low,Science,23,Software Engineer
+26,Low,Low,Low,Low,Design,32,Data Scientist
+27,Medium,Low,Medium,Low,Science,23,Software Engineer
+16,Medium,High,Low,Low,Tech,21,Psychologist
+24,Low,Medium,Low,Low,Social,22,Data Scientist
+20,Low,High,Low,Low,Social,22,Software Engineer
+17,High,Low,Medium,Low,Science,27,Data Scientist
+17,Medium,High,Medium,Low,Social,13,Psychologist
+29,Medium,Low,High,High,Design,33,UI/UX Designer
+30,Medium,Medium,Low,Medium,Social,33,Software Engineer
+23,Low,Medium,High,Low,Science,6,Data Scientist
+21,Low,Low,Low,Medium,Design,21,UI/UX Designer
+19,Medium,High,High,High,Design,35,UI/UX Designer
+26,Low,Low,Medium,Medium,Social,32,Psychologist
+24,Low,Medium,Low,Low,Science,34,Business Analyst
+21,High,Medium,High,Medium,Social,39,Psychologist
+23,High,Medium,Medium,High,Tech,24,Software Engineer
+15,High,Low,Medium,High,Tech,20,Software Engineer
+21,High,Low,Medium,Medium,Design,38,Data Scientist
+20,Low,High,Medium,High,Social,18,Psychologist
+24,High,Low,Medium,High,Tech,30,Software Engineer
+28,Low,High,High,Medium,Business,24,Business Analyst
+26,High,High,Low,Medium,Tech,28,Software Engineer
+23,High,Low,Medium,Medium,Social,22,Psychologist
+15,High,Low,High,High,Social,13,Psychologist
+27,High,Medium,Low,Low,Tech,23,Software Engineer
+18,Medium,High,Low,High,Social,24,Psychologist
+23,Low,High,High,Low,Social,34,Psychologist
+18,Medium,Medium,Medium,Medium,Business,30,Business Analyst
+24,Medium,High,Medium,High,Design,35,UI/UX Designer
+17,Low,Low,Low,Low,Social,39,Business Analyst
+23,Medium,High,Medium,Medium,Science,7,Data Scientist
+27,High,High,Low,Low,Design,33,Software Engineer
+16,Low,Low,Medium,Medium,Design,10,Data Scientist
+29,High,Low,High,Low,Science,5,Business Analyst
+18,High,Low,Low,Medium,Tech,28,Software Engineer
+29,High,Low,Medium,Medium,Business,38,Psychologist
+20,High,High,High,High,Social,11,Psychologist
+16,Medium,Medium,Medium,High,Tech,15,Psychologist
+29,High,Low,High,Low,Science,15,Psychologist
+22,High,Medium,Medium,High,Business,40,Software Engineer
+22,Low,High,High,Low,Business,24,Business Analyst
+15,Medium,Medium,Low,Low,Business,20,UI/UX Designer
+26,High,Medium,Low,Low,Science,9,Data Scientist
+17,Low,Low,Low,High,Tech,28,Business Analyst
+24,Medium,High,Medium,High,Social,34,Psychologist
+23,Medium,High,High,Low,Business,34,Business Analyst
+19,Low,Low,Medium,Low,Business,37,Data Scientist
+20,Medium,Low,Medium,Low,Tech,24,Business Analyst
+18,High,Low,High,Medium,Business,26,Business Analyst
+24,Medium,Low,Medium,Medium,Business,25,Software Engineer
+30,Low,Medium,Medium,Low,Science,31,Data Scientist
+16,Low,High,Medium,High,Design,39,UI/UX Designer
+25,Medium,Medium,Medium,Medium,Tech,10,Software Engineer
+22,High,High,Low,High,Tech,36,Software Engineer
+25,Low,Medium,High,Medium,Tech,20,Software Engineer
+27,Medium,High,Low,Medium,Science,32,Data Scientist
+20,Low,High,Low,High,Science,20,Data Scientist
+19,Medium,Low,High,High,Social,31,Psychologist
+23,High,Medium,Medium,Low,Science,7,Data Scientist
+15,High,Medium,Medium,Medium,Tech,25,Software Engineer
+19,Low,Low,Medium,High,Social,34,Psychologist
+20,Medium,Medium,Medium,Low,Design,26,Data Scientist
+19,Low,Medium,Low,Low,Business,23,Business Analyst
+20,Medium,High,Medium,Medium,Business,35,Psychologist
+20,Medium,Medium,Medium,High,Social,24,Psychologist
+21,Low,High,High,High,Design,23,UI/UX Designer
+30,Low,Medium,Medium,High,Business,6,Software Engineer
+18,Medium,High,High,Medium,Social,31,Psychologist
+28,High,Medium,Low,Low,Science,12,UI/UX Designer
+25,High,High,Medium,Medium,Tech,31,Software Engineer
+28,Low,Medium,Medium,High,Design,19,UI/UX Designer
+28,High,Medium,High,Low,Business,16,Business Analyst
+28,Medium,Medium,Low,Low,Tech,18,Business Analyst
+29,Medium,Medium,Medium,Low,Social,11,Psychologist
+22,High,Low,High,Medium,Business,21,Business Analyst
+21,High,Low,Low,High,Tech,30,Software Engineer
+23,High,Low,High,Medium,Science,24,Business Analyst
+21,Medium,High,Low,High,Design,14,UI/UX Designer
+17,Medium,Low,High,Low,Social,23,Psychologist
+17,High,Low,High,High,Business,22,Business Analyst
+29,Low,High,Medium,High,Science,34,Data Scientist
+22,Medium,Medium,Medium,Medium,Design,34,Psychologist
+19,Medium,Medium,Low,High,Design,29,UI/UX Designer
+18,Medium,Low,High,Low,Science,28,Psychologist
+22,Low,High,Medium,High,Business,14,Software Engineer
+29,Low,High,Low,High,Design,6,UI/UX Designer
+20,High,High,Medium,High,Social,36,Psychologist
+16,Low,Medium,Medium,Medium,Tech,39,Business Analyst
+18,Medium,High,Low,Low,Social,11,Business Analyst
+26,Low,Low,Low,Medium,Design,11,UI/UX Designer
+25,Low,Low,Low,Medium,Tech,31,Software Engineer
+18,Low,Low,Medium,High,Science,14,Software Engineer
+29,Low,Medium,Medium,High,Tech,37,Psychologist
+20,High,Medium,Medium,High,Tech,11,Software Engineer
+20,Low,Medium,High,Low,Tech,10,Software Engineer
+15,High,Low,High,High,Design,10,UI/UX Designer
+28,Medium,Medium,Medium,High,Business,17,UI/UX Designer
+22,Medium,High,Low,High,Design,17,UI/UX Designer
+20,Medium,Medium,Medium,Low,Business,6,Software Engineer
+17,Medium,High,Medium,Low,Science,23,Data Scientist
+28,High,Low,Medium,Low,Science,23,Data Scientist
+23,Low,High,Medium,Medium,Science,6,Data Scientist
+16,Medium,Medium,Medium,Medium,Science,30,Data Scientist
+29,High,Low,High,High,Science,10,UI/UX Designer
+25,High,Low,Low,Medium,Social,24,Psychologist
+22,High,Medium,Medium,Medium,Design,27,Business Analyst
+24,Medium,High,Low,Medium,Business,19,Software Engineer
+17,High,Medium,High,High,Science,10,Psychologist
+27,Medium,Low,Low,High,Social,32,Psychologist
+26,Medium,High,Low,High,Social,39,Software Engineer
+19,Low,Medium,Medium,Medium,Social,15,Psychologist
+20,Medium,Medium,Medium,Medium,Design,12,Business Analyst
+24,Low,Medium,Low,High,Science,28,Software Engineer
+20,Medium,Low,Medium,Medium,Social,25,Psychologist
+18,High,Medium,Medium,Low,Social,40,Psychologist
+17,Low,Medium,Low,Low,Science,11,Business Analyst
+18,Low,High,Medium,Low,Design,9,UI/UX Designer
+15,Low,Medium,High,High,Social,33,Psychologist
+18,High,Medium,Medium,Low,Business,20,Business Analyst
+15,Medium,Medium,High,Low,Tech,10,Psychologist
+26,Medium,High,Medium,Low,Tech,18,UI/UX Designer
+29,High,High,Medium,Medium,Tech,6,Software Engineer
+15,High,Medium,Low,Medium,Design,29,Data Scientist
+24,Medium,High,Low,Medium,Social,35,UI/UX Designer
+28,Medium,Medium,High,Low,Tech,17,Business Analyst
+30,High,Medium,High,Low,Tech,22,Software Engineer
+20,Medium,Low,Medium,Medium,Science,21,UI/UX Designer
+19,Low,Medium,Low,Medium,Social,32,UI/UX Designer
+28,High,Low,Low,Low,Social,16,Data Scientist
+25,Medium,High,Medium,Low,Science,39,Data Scientist
+29,Low,Medium,Medium,High,Social,26,Psychologist
+18,Medium,High,Low,Medium,Business,5,Business Analyst
+27,Low,Medium,High,Low,Design,25,Psychologist
+25,Low,Medium,Medium,Low,Science,5,UI/UX Designer
+17,High,Medium,High,High,Tech,8,Software Engineer
+15,Low,Low,High,Medium,Social,36,Psychologist
+20,Medium,Medium,High,Medium,Business,5,Business Analyst
+16,Medium,Low,Medium,High,Business,17,Software Engineer
+22,Low,Medium,Medium,High,Design,21,UI/UX Designer
+24,High,Medium,Medium,High,Business,16,Psychologist
+19,Low,High,Medium,Medium,Social,11,Psychologist
+21,Medium,Low,Medium,Medium,Social,7,Psychologist
+24,Medium,Low,High,Low,Business,30,Business Analyst
+26,Low,Medium,High,High,Social,35,Psychologist
+16,Low,High,High,Medium,Social,40,Psychologist
+27,High,High,High,Low,Tech,30,Software Engineer
+22,High,Medium,Low,High,Science,7,UI/UX Designer
+16,Low,Medium,Low,High,Social,32,Psychologist
+18,Medium,Low,Medium,High,Social,21,Psychologist
+15,High,High,Medium,High,Design,34,UI/UX Designer
+29,High,Medium,High,High,Science,6,Software Engineer
+19,Medium,Low,Medium,Low,Science,12,Psychologist
+23,Medium,Medium,Medium,High,Science,18,Psychologist
+15,Medium,Low,Medium,High,Business,39,Software Engineer
+23,High,High,Low,Low,Tech,15,Software Engineer
+25,High,Low,Medium,Low,Tech,19,Software Engineer
+29,Low,Medium,High,High,Design,6,UI/UX Designer
+22,Medium,Low,Low,Low,Science,36,Software Engineer
+20,High,High,Medium,High,Science,17,Data Scientist
+21,High,High,Medium,Low,Social,21,Psychologist
+17,High,Medium,Low,Low,Business,19,Software Engineer
+28,High,Medium,Low,Medium,Business,37,Data Scientist
+29,Medium,High,High,Low,Design,20,Software Engineer
+15,Medium,Low,Medium,Medium,Tech,17,Psychologist
+19,Medium,Medium,Low,Medium,Science,26,Software Engineer
+28,Low,Low,Low,Low,Design,27,UI/UX Designer
+26,Medium,High,Medium,Low,Business,40,Software Engineer
+26,High,Medium,Medium,Medium,Business,14,Software Engineer
+16,Low,High,Medium,Low,Business,21,Business Analyst
+28,High,Medium,Low,High,Science,34,Psychologist
+19,Medium,Low,High,Medium,Science,17,Psychologist
+22,High,Low,Medium,Low,Science,34,UI/UX Designer
+25,Low,Low,Medium,Medium,Social,34,Psychologist
+23,Low,Medium,Medium,Low,Tech,11,Data Scientist
+16,Medium,Low,Medium,Low,Business,14,Business Analyst
+26,Low,Low,High,Low,Business,39,Business Analyst
+17,High,High,High,High,Social,6,Psychologist
+17,High,High,Medium,High,Business,34,UI/UX Designer
+15,Low,Medium,High,High,Business,23,Business Analyst
+22,Medium,Medium,High,Medium,Science,7,UI/UX Designer
+30,Medium,Low,High,Low,Science,29,Psychologist
+20,Medium,Medium,Low,Medium,Tech,38,Business Analyst
+26,High,High,Medium,High,Business,26,Psychologist
+30,High,Low,Low,High,Design,18,UI/UX Designer
+27,Medium,Low,High,Low,Business,6,Business Analyst
+22,High,High,Low,Low,Business,36,Data Scientist
+25,Medium,Medium,Medium,Medium,Tech,7,Psychologist
+23,High,Low,Medium,High,Design,12,UI/UX Designer
+19,Medium,Medium,Medium,High,Business,30,Software Engineer
+28,High,Medium,Medium,Medium,Design,36,Psychologist
+26,High,Medium,High,High,Science,15,Software Engineer
+28,Low,High,Medium,Medium,Science,5,Data Scientist
+17,High,High,High,High,Design,19,UI/UX Designer
+19,Low,Medium,Low,High,Business,8,UI/UX Designer
+19,Medium,High,Medium,High,Design,8,UI/UX Designer
+19,Medium,Medium,Medium,Medium,Design,32,Data Scientist
+17,High,High,Low,Low,Science,14,Data Scientist
+25,High,Medium,Medium,Medium,Design,15,Software Engineer
+28,High,High,Medium,Medium,Social,27,Psychologist
+24,High,High,Medium,High,Social,7,Psychologist
+28,Medium,Low,High,Low,Science,21,Data Scientist
+18,High,High,Medium,Low,Business,26,Psychologist
+23,Medium,High,Low,High,Business,31,Psychologist
+27,Medium,High,Low,Low,Science,20,Data Scientist
+24,Low,Low,Medium,Medium,Business,20,UI/UX Designer
+23,High,High,Low,Medium,Tech,7,Software Engineer
+16,High,High,Low,Medium,Social,37,Psychologist
+22,Medium,Low,Medium,Low,Tech,6,Software Engineer
+22,Low,High,Medium,High,Tech,31,UI/UX Designer
+21,High,Low,Medium,Medium,Tech,19,Software Engineer
+22,Low,Low,High,High,Science,11,Data Scientist
+28,High,Medium,Medium,Medium,Tech,13,Software Engineer
+30,High,Medium,Medium,Low,Design,10,UI/UX Designer
+17,Medium,Medium,High,Low,Business,16,Business Analyst
+27,Low,Low,Medium,Low,Science,34,Data Scientist
+20,High,High,Medium,Medium,Design,24,Business Analyst
+15,High,Low,Medium,Low,Design,24,Software Engineer
+21,Medium,Low,Low,Medium,Social,31,Software Engineer
+29,High,Low,Medium,Medium,Social,24,Psychologist
+29,Low,Medium,Medium,Low,Design,11,Data Scientist
+15,Medium,High,High,Low,Social,34,Psychologist
+23,High,Medium,High,High,Business,12,Business Analyst
+15,High,High,Medium,High,Business,6,Psychologist
+15,Low,Low,Low,Low,Social,18,Psychologist
+29,High,Medium,Low,Low,Tech,14,Software Engineer
+21,Medium,Medium,Medium,High,Design,22,UI/UX Designer
+16,Medium,Medium,Medium,Low,Business,22,Business Analyst
+28,Low,Low,Low,High,Social,20,Data Scientist
+19,High,Medium,Medium,Low,Social,9,Psychologist
+22,Low,Medium,Low,High,Business,35,Business Analyst
+22,Medium,High,High,Medium,Business,24,Business Analyst
+17,Low,Medium,Low,High,Tech,27,Data Scientist
+21,High,Low,High,Medium,Social,36,Psychologist
+17,Medium,Medium,High,Medium,Social,21,Psychologist
+20,High,Low,Medium,Low,Science,17,Business Analyst
+20,Low,High,High,Low,Tech,17,Data Scientist
+17,Medium,Medium,Medium,High,Business,21,Software Engineer
+21,Medium,Low,Medium,Medium,Business,19,Business Analyst
+17,High,High,Medium,High,Design,30,UI/UX Designer
+22,High,Medium,Medium,Medium,Business,32,Business Analyst
+24,Low,Low,Medium,High,Social,34,Psychologist
+30,Medium,Medium,Medium,Medium,Business,39,Data Scientist
+18,Low,Low,Medium,High,Social,26,Psychologist
+29,Medium,High,Low,High,Social,14,UI/UX Designer
+29,Low,High,Medium,Medium,Tech,15,UI/UX Designer
+27,Medium,High,Low,High,Business,37,Software Engineer
+15,Medium,Medium,Low,High,Tech,10,Psychologist
+18,Medium,Medium,Low,Low,Social,11,Psychologist
+28,Medium,High,Low,Medium,Business,16,Software Engineer
+21,High,Low,Low,Low,Business,11,Psychologist
+25,Medium,Medium,High,High,Tech,6,Data Scientist
+18,Low,Medium,Low,Low,Tech,5,UI/UX Designer
+27,High,Low,Medium,Low,Social,27,Psychologist
+20,Low,Medium,Low,Medium,Social,29,Software Engineer
+23,Medium,High,High,Medium,Business,22,Business Analyst
+15,Medium,High,Medium,High,Business,11,Data Scientist
+27,Medium,Low,Medium,High,Science,7,Software Engineer
+19,Low,Low,Medium,Medium,Science,33,UI/UX Designer
+25,Medium,Low,Medium,Low,Design,14,Psychologist
+21,High,High,Medium,High,Social,9,Psychologist
+15,Medium,Low,Low,Medium,Design,38,Data Scientist
+28,Medium,High,High,Medium,Design,12,UI/UX Designer
+18,Medium,Low,Medium,Medium,Tech,18,Software Engineer
+20,Low,Medium,Medium,Medium,Tech,10,Business Analyst
+16,Medium,Medium,High,Medium,Science,5,Data Scientist
+24,High,High,Medium,High,Design,37,UI/UX Designer
+19,Low,Low,High,Medium,Science,15,Software Engineer
+25,Low,Medium,Medium,High,Social,28,Psychologist
+24,Low,Low,High,Medium,Business,14,Business Analyst
+15,Medium,High,Low,Low,Tech,27,Software Engineer
+20,High,High,High,High,Social,20,Psychologist
+20,Low,Low,High,Medium,Social,20,Psychologist
+27,Medium,High,Low,Low,Tech,35,UI/UX Designer
+29,Low,Medium,Low,Medium,Tech,10,Software Engineer
+29,High,Low,Medium,Medium,Design,34,Data Scientist
+18,Low,Medium,High,High,Science,5,Data Scientist
+27,Medium,Low,Low,Medium,Social,29,Software Engineer
+22,High,High,Medium,High,Design,25,UI/UX Designer
+18,High,High,Low,Low,Design,39,UI/UX Designer
+22,Medium,Low,Medium,Medium,Social,9,Psychologist
+29,Medium,Medium,Medium,High,Social,16,Psychologist
+27,Medium,High,High,High,Business,9,Business Analyst
+22,Low,High,Medium,Low,Science,13,Data Scientist
+19,Low,Medium,High,Low,Social,13,Psychologist
+27,Medium,High,Medium,Medium,Tech,39,Data Scientist
+29,Low,Medium,Low,Medium,Business,5,Business Analyst
+18,Low,Medium,Medium,High,Science,14,Psychologist
+26,Medium,High,Medium,High,Tech,40,UI/UX Designer
+27,High,Medium,High,Medium,Tech,39,Software Engineer
+16,Medium,Medium,High,High,Science,21,UI/UX Designer
+25,Low,Medium,Low,Medium,Business,17,Psychologist
+29,Low,High,Low,Low,Tech,10,Psychologist
+17,High,High,Low,Medium,Design,36,Data Scientist
+17,Low,Medium,High,High,Science,15,Software Engineer
+18,Low,Medium,High,High,Science,21,Software Engineer
+18,Medium,Medium,High,Medium,Social,9,Psychologist
+24,Medium,Medium,Medium,Medium,Business,10,Business Analyst
+25,Medium,Low,Medium,High,Design,14,UI/UX Designer
+25,Low,High,Medium,Medium,Design,37,Software Engineer
+19,Low,Medium,Low,Medium,Social,34,Business Analyst
+18,High,Medium,Medium,High,Tech,25,Software Engineer
+25,Low,Low,Low,High,Tech,21,Business Analyst
+28,Medium,Low,Low,Medium,Design,31,UI/UX Designer
+24,High,High,High,Medium,Business,7,Business Analyst
+22,Medium,Medium,High,Medium,Tech,33,UI/UX Designer
+20,Medium,Low,Medium,Low,Science,6,Data Scientist
+20,Low,Medium,Medium,High,Social,33,Psychologist
+22,Medium,Medium,Medium,Medium,Business,40,Psychologist
+21,High,Low,High,High,Tech,38,Software Engineer
+29,High,Medium,High,Low,Design,5,Psychologist
+24,Low,Medium,High,Medium,Social,30,Psychologist
+28,Low,Medium,High,Low,Tech,5,Business Analyst
+25,High,Medium,Low,High,Design,8,UI/UX Designer
+26,High,Medium,Medium,Medium,Tech,18,Software Engineer
+24,High,High,Medium,Medium,Social,22,Psychologist
+27,Low,Medium,Medium,Low,Science,38,Psychologist
+22,Medium,Low,High,Low,Science,5,Business Analyst
+28,High,Low,Medium,Low,Design,26,Psychologist
+16,Medium,Medium,Low,Low,Science,20,Data Scientist
+23,Medium,High,Medium,Medium,Social,26,Psychologist
+15,Low,Low,High,Medium,Design,20,UI/UX Designer
+29,Medium,High,Low,Medium,Tech,32,UI/UX Designer
+22,Low,Low,Medium,Medium,Business,32,Business Analyst
+26,Medium,Medium,Medium,Low,Tech,26,Psychologist
+25,High,High,Low,Low,Social,10,Software Engineer
+26,Medium,Medium,Medium,Low,Design,29,Data Scientist
+26,High,Medium,High,High,Tech,6,Software Engineer
+18,Low,Low,Medium,Medium,Design,11,Psychologist
+30,Medium,High,High,Low,Science,21,Data Scientist
+18,High,Low,Low,Low,Business,39,Software Engineer
+19,Low,High,Low,High,Social,24,Data Scientist
+22,Low,Low,High,High,Tech,6,Data Scientist
+19,Medium,High,Medium,Medium,Business,11,UI/UX Designer
+22,Low,Medium,Medium,Medium,Social,36,Psychologist
+29,High,High,High,Low,Social,23,Psychologist
+24,High,Medium,Medium,High,Science,16,Business Analyst
+15,Medium,High,High,High,Design,13,UI/UX Designer
+26,Low,Low,Low,Medium,Design,31,Psychologist
+29,Medium,Low,Low,High,Business,18,Data Scientist
+24,High,Medium,Low,High,Science,6,Psychologist
+23,Low,Low,High,Low,Social,25,Psychologist
+20,Medium,Low,Low,Medium,Science,8,Data Scientist
+17,Medium,High,High,Low,Science,25,Data Scientist
+27,Medium,High,High,Low,Business,26,Business Analyst
+28,Low,Medium,Medium,High,Design,6,UI/UX Designer
+22,High,High,Medium,Low,Science,21,Data Scientist
+23,Low,Medium,Medium,High,Science,23,UI/UX Designer
+20,Low,Low,Medium,High,Science,28,Business Analyst
+25,High,High,Medium,Low,Tech,24,Software Engineer
+21,High,Medium,Medium,Medium,Science,16,Software Engineer
+15,Low,High,High,High,Science,29,Data Scientist
+28,Low,Low,High,High,Social,27,Psychologist
+19,Low,Medium,High,High,Tech,38,Software Engineer
+19,Low,Low,High,Medium,Science,36,UI/UX Designer
+24,Low,Low,Medium,Medium,Science,28,Data Scientist
+28,Low,Low,Medium,Medium,Business,29,UI/UX Designer
+18,Medium,High,High,High,Business,7,Business Analyst
+20,High,High,Medium,Medium,Tech,29,Software Engineer
+21,Medium,High,High,High,Social,32,Psychologist
+23,Medium,Medium,Medium,Low,Tech,16,Business Analyst
+15,Low,Medium,Medium,High,Tech,30,Software Engineer
+29,High,Low,High,Medium,Business,12,Business Analyst
+20,High,Low,High,Medium,Business,9,Business Analyst
+21,High,Medium,Low,Medium,Social,15,Psychologist
+17,High,High,High,Low,Science,39,Data Scientist
+22,High,Medium,Medium,Low,Social,31,Psychologist
+29,Medium,Low,Low,Low,Science,23,Software Engineer
+19,Low,Low,High,Low,Design,36,Business Analyst
+29,Medium,Low,Medium,Medium,Business,32,Data Scientist
+23,High,Medium,Medium,High,Design,40,UI/UX Designer
+19,High,High,Medium,Medium,Design,22,UI/UX Designer
+23,Medium,Medium,Medium,Low,Business,14,Software Engineer
+24,Low,High,Medium,High,Design,36,UI/UX Designer
+18,Medium,Medium,Medium,Medium,Tech,22,Software Engineer
+23,High,Medium,Low,High,Science,16,Psychologist
+19,Medium,Low,High,Medium,Social,12,Psychologist
+24,Medium,High,Medium,Low,Business,37,UI/UX Designer
+23,Low,High,High,Medium,Tech,18,Psychologist
+17,Medium,Low,Medium,Medium,Social,6,Psychologist
+29,High,Medium,Medium,Low,Social,13,Psychologist
+18,Medium,Medium,Medium,Low,Social,9,Psychologist
+23,High,Medium,Medium,Low,Design,38,Psychologist
+24,Medium,High,Medium,Low,Design,23,Data Scientist
+25,Medium,Medium,Medium,Medium,Design,11,Software Engineer
+20,Low,Medium,Medium,Medium,Design,21,UI/UX Designer
+16,High,Low,Low,Low,Tech,30,Software Engineer
+21,Medium,Low,Medium,Medium,Design,31,Data Scientist
+16,Medium,Low,Low,Medium,Business,32,Data Scientist
+25,Medium,Low,Low,Low,Social,24,Data Scientist
+16,High,High,High,Low,Tech,10,Software Engineer
+25,Low,High,Medium,Low,Design,12,Business Analyst
+15,High,Low,Medium,Medium,Social,36,Psychologist
+30,Low,High,Medium,Low,Tech,23,Business Analyst
+25,Medium,Low,High,Medium,Social,36,Psychologist
+25,Low,Medium,Medium,Medium,Tech,23,Data Scientist
+26,Medium,Low,High,Medium,Science,28,Business Analyst
+25,Medium,Medium,Medium,Low,Tech,28,UI/UX Designer
+17,Low,Low,High,Medium,Design,21,Software Engineer
+20,Medium,Medium,High,Medium,Social,22,Psychologist
+22,High,Medium,High,High,Social,16,Psychologist
+23,Low,High,Low,High,Social,27,UI/UX Designer
+21,High,Low,Low,Medium,Business,22,Software Engineer
+18,Medium,Low,Low,Medium,Business,20,Business Analyst
+20,Medium,Low,Low,Medium,Design,20,UI/UX Designer
+19,Low,Medium,High,High,Science,40,Psychologist
+22,Low,Low,Low,Low,Business,27,Data Scientist
+15,Low,High,Low,High,Tech,26,Software Engineer
+15,Low,Medium,Low,Medium,Design,37,Software Engineer
+27,Low,Medium,Low,Medium,Science,28,Psychologist
+29,Medium,Medium,Low,Low,Tech,24,Psychologist
+25,High,Low,High,Medium,Social,37,Psychologist
+20,High,Low,Medium,Medium,Business,35,Data Scientist
+24,Medium,Medium,Low,Low,Tech,12,Business Analyst
+26,Low,Medium,Medium,Low,Science,14,UI/UX Designer
+16,Low,Low,Medium,High,Design,5,UI/UX Designer
+19,Medium,Low,Low,Medium,Tech,25,UI/UX Designer
+15,Low,High,Medium,Medium,Design,29,UI/UX Designer
+21,Medium,Low,High,Low,Social,36,Psychologist
+15,Medium,High,High,High,Science,14,Data Scientist
+18,Medium,High,High,High,Science,13,Data Scientist
+23,Medium,Low,Low,Medium,Business,24,Business Analyst
+15,High,Low,High,Medium,Science,24,Data Scientist
+18,High,Low,High,Medium,Tech,11,Software Engineer
+20,Medium,Medium,High,Medium,Tech,15,UI/UX Designer
+20,High,Medium,Low,Low,Tech,25,Software Engineer
+26,High,High,High,High,Social,23,Psychologist
+29,Medium,High,High,Medium,Science,19,Data Scientist
+27,Medium,Medium,High,Medium,Science,10,Software Engineer
+22,Medium,Low,Low,Medium,Tech,14,Software Engineer
+15,High,Low,High,High,Business,20,Business Analyst
+21,High,High,High,Low,Business,15,Business Analyst
+15,Low,Low,Medium,Low,Science,39,Software Engineer
+30,Medium,Low,Medium,Medium,Science,12,Psychologist
+27,Medium,High,High,Medium,Design,32,Psychologist
+28,Medium,Medium,Medium,High,Science,7,Business Analyst
+21,Low,High,Medium,Low,Tech,6,UI/UX Designer
+17,High,Medium,Medium,High,Social,18,Psychologist
+25,Medium,Low,High,Low,Science,33,Psychologist
+22,High,High,Low,Low,Science,7,Data Scientist
+17,High,Low,Medium,High,Tech,5,Software Engineer
+28,High,Medium,Medium,Medium,Design,19,Software Engineer
+30,Medium,Medium,High,Medium,Science,24,Psychologist
+28,Medium,Low,Medium,Low,Business,26,Software Engineer
+27,Low,Medium,High,Medium,Business,38,Business Analyst
+15,Medium,Low,High,Medium,Business,37,Business Analyst
+27,Low,Medium,Low,High,Social,13,UI/UX Designer
+27,Medium,Medium,Medium,High,Social,7,Psychologist
+28,Low,High,Low,Medium,Science,6,Data Scientist
+30,Low,High,Medium,Medium,Science,8,Data Scientist
+22,Low,Low,Medium,Medium,Science,20,Business Analyst
+17,Low,Medium,High,Medium,Social,37,Psychologist
+16,High,Medium,High,Low,Science,13,Data Scientist
+15,High,Low,Low,Medium,Tech,22,Software Engineer
+28,Medium,High,Low,Low,Design,20,Data Scientist
+17,Low,High,Medium,Low,Business,12,Software Engineer
+29,Low,Low,Medium,Low,Business,27,Psychologist
+16,Low,Medium,Low,Medium,Tech,40,Psychologist
+16,Low,Low,High,High,Science,7,Software Engineer
+20,High,Medium,High,Medium,Social,19,Psychologist
+26,Low,Low,Medium,Medium,Science,37,UI/UX Designer
+15,Medium,High,High,Low,Science,22,Data Scientist
+16,Low,High,Medium,Medium,Business,27,Software Engineer
+28,Low,Medium,High,Low,Business,7,Business Analyst
+20,Medium,Medium,Medium,Medium,Social,34,Psychologist
+17,Medium,High,Low,High,Business,21,UI/UX Designer
+29,Low,Medium,High,Low,Science,36,Business Analyst
+18,Low,Low,Medium,Low,Tech,11,Business Analyst
+15,Medium,Medium,High,Medium,Social,18,Psychologist
+22,Low,High,Medium,High,Tech,19,Software Engineer
+27,Low,Medium,Low,High,Science,16,Business Analyst
+21,High,Medium,Low,High,Social,12,Psychologist
+21,Medium,High,Medium,Medium,Tech,20,UI/UX Designer
+17,Medium,High,Medium,High,Social,38,Psychologist
+30,Medium,High,Medium,Low,Science,28,Data Scientist
+24,Medium,Low,Medium,Low,Social,33,Psychologist
+24,Medium,Medium,Medium,High,Science,20,Data Scientist
+17,Medium,High,High,High,Social,9,Psychologist
+28,High,High,Medium,Low,Social,9,Psychologist
+16,Low,Medium,High,Low,Business,34,Business Analyst
+26,Medium,Low,Medium,Low,Science,9,Data Scientist
+15,Medium,High,Medium,Low,Design,17,Business Analyst
+21,High,High,Low,Low,Social,39,UI/UX Designer
+21,Medium,Low,Medium,High,Tech,29,Psychologist
+26,Medium,Medium,Low,Medium,Business,18,Data Scientist
+30,Low,Low,Medium,High,Business,30,Psychologist
+16,Medium,Medium,Low,High,Social,22,Psychologist
+21,Low,Low,Medium,Medium,Design,24,Data Scientist
+27,Medium,Medium,High,High,Business,38,Business Analyst
+22,Low,Medium,Medium,Medium,Science,11,Data Scientist
+15,Medium,Medium,Low,Medium,Social,14,Business Analyst
+23,Low,Medium,Low,Medium,Social,19,UI/UX Designer
+21,Medium,High,High,Medium,Design,21,Software Engineer
+17,High,Low,Low,High,Science,15,UI/UX Designer
+22,Low,Low,Medium,High,Science,38,Software Engineer
+21,Medium,High,Medium,Medium,Design,31,Data Scientist
+25,Medium,Low,Medium,High,Tech,25,Psychologist
+29,Low,High,Medium,Low,Science,35,Data Scientist
+27,High,High,High,High,Tech,8,Software Engineer
+22,Low,Medium,Low,Medium,Tech,21,UI/UX Designer
+20,Medium,High,Low,Low,Social,24,Psychologist
+23,Medium,Low,Low,Medium,Social,29,UI/UX Designer
+29,Medium,Medium,Low,Medium,Business,27,UI/UX Designer
+19,Medium,Medium,Low,Low,Social,19,Psychologist
+17,Low,Medium,Medium,High,Science,37,Business Analyst
+17,Low,High,Medium,Low,Science,23,Data Scientist
+15,High,Low,Medium,High,Tech,19,Software Engineer
+26,Medium,Medium,Medium,High,Science,9,Data Scientist
+29,High,Medium,High,Medium,Social,20,Psychologist
+22,High,Medium,Medium,Medium,Social,36,Psychologist
+16,High,Low,Low,High,Social,26,Business Analyst
+17,Medium,Medium,Medium,Medium,Design,36,Business Analyst
+30,Medium,High,Low,Medium,Science,17,Data Scientist
+22,High,Low,Low,Medium,Business,30,UI/UX Designer
+28,Medium,High,Medium,Medium,Science,21,Data Scientist
+30,Low,Medium,High,High,Science,9,Data Scientist
+22,High,High,High,Low,Design,37,UI/UX Designer
+28,High,High,Low,Medium,Science,31,Data Scientist
+25,Medium,Low,High,Low,Tech,9,Software Engineer
+30,Low,Medium,High,High,Social,11,Psychologist
+18,Medium,High,Medium,High,Social,22,Psychologist
+18,High,Medium,High,Low,Design,35,UI/UX Designer
+19,High,High,Medium,Low,Social,10,Psychologist
+20,Low,Medium,Low,Low,Tech,6,Psychologist
+19,Low,Low,Medium,Medium,Design,17,UI/UX Designer
+28,High,Medium,Medium,Medium,Business,15,Software Engineer
+29,Medium,High,Medium,High,Social,30,Psychologist
+21,Medium,Medium,Medium,Medium,Science,25,UI/UX Designer
+30,High,High,High,Low,Tech,6,Software Engineer
+16,Low,High,High,High,Tech,24,Software Engineer
+21,Medium,Medium,High,Medium,Social,21,Psychologist
+24,Low,Low,High,Medium,Business,20,Business Analyst
+21,Medium,High,High,Low,Science,9,Data Scientist
+15,High,Medium,Low,Medium,Business,18,Data Scientist
+21,Medium,High,Low,High,Business,28,UI/UX Designer
+19,High,Medium,Medium,Medium,Social,8,Psychologist
+17,Medium,Medium,High,Medium,Science,28,Software Engineer
+30,Medium,High,Medium,Medium,Social,13,Psychologist
+27,Low,Medium,High,High,Social,7,Psychologist
+17,Medium,Medium,Low,Low,Tech,13,Data Scientist
+18,Medium,Medium,Low,Medium,Social,22,Psychologist
+27,Low,Medium,High,High,Design,40,UI/UX Designer
+26,Medium,Medium,Low,Low,Science,23,Business Analyst
+16,Medium,High,Medium,High,Tech,28,Software Engineer
+16,High,Medium,Low,Medium,Science,8,Psychologist
+15,Medium,Medium,Medium,Medium,Tech,13,Data Scientist
+29,High,Medium,High,Medium,Design,37,Psychologist
+19,Low,Low,Medium,Medium,Social,5,Psychologist
+18,Low,Low,Medium,Medium,Tech,39,UI/UX Designer
+25,Medium,High,Low,Low,Tech,14,Business Analyst
+24,Medium,High,High,Medium,Tech,16,Software Engineer
+29,Low,Medium,Medium,Low,Design,22,Data Scientist
+16,High,Medium,Medium,Low,Science,18,Business Analyst
+17,High,Low,High,High,Design,14,UI/UX Designer
+21,Medium,Medium,Low,Medium,Tech,14,Data Scientist
+21,Low,Medium,High,High,Tech,22,Psychologist
+26,High,Medium,Medium,Low,Social,28,Psychologist
+18,Medium,Medium,Medium,Medium,Design,5,Data Scientist
+19,High,Low,Low,Low,Design,34,Data Scientist
+19,High,Low,High,High,Business,19,Business Analyst
+20,High,High,High,High,Science,12,Data Scientist
+30,Medium,Medium,Low,Low,Business,39,Psychologist
+28,Low,Medium,Medium,High,Business,22,Psychologist
+23,Medium,Low,High,Low,Science,20,Business Analyst
+16,Medium,Low,Medium,Medium,Social,25,Psychologist
+19,High,High,High,High,Social,19,Psychologist
+26,Low,Medium,Medium,High,Science,9,Software Engineer
+17,Low,Medium,High,High,Science,11,Psychologist
+18,High,Low,Medium,Medium,Design,11,Business Analyst
+24,High,High,Low,Low,Design,31,Data Scientist
+20,High,Low,Medium,Low,Design,29,Data Scientist
+26,High,Low,High,Medium,Design,26,UI/UX Designer
+22,Medium,Medium,Medium,High,Tech,17,Psychologist
+15,Medium,Low,Medium,Low,Tech,21,Business Analyst
+24,High,Low,Medium,Medium,Social,17,Psychologist
+28,Medium,Medium,Medium,Medium,Tech,30,Business Analyst
+22,Medium,Medium,High,Medium,Tech,13,Software Engineer
+25,Low,High,High,Medium,Design,9,Business Analyst
+28,Medium,Medium,Low,Medium,Design,37,Psychologist
+21,High,Low,High,High,Science,8,Business Analyst
+30,Low,Low,High,Low,Design,32,UI/UX Designer
+30,Low,High,High,High,Science,30,Data Scientist
+15,Medium,Medium,Medium,Low,Science,8,Data Scientist
+16,Low,High,High,Low,Tech,20,Data Scientist
+17,Low,Low,Low,Medium,Design,26,Business Analyst
+15,Medium,Medium,Medium,High,Tech,40,Business Analyst
+28,High,Low,High,Low,Design,39,Business Analyst
+23,Medium,Medium,Low,Medium,Tech,29,Business Analyst
+22,Low,High,Low,Medium,Tech,12,UI/UX Designer
+16,Low,High,High,Low,Tech,21,Psychologist
+27,Medium,Medium,High,High,Social,22,Psychologist
+23,Medium,Medium,Low,High,Tech,16,UI/UX Designer
+21,High,High,High,Low,Business,37,Business Analyst
+23,Medium,Medium,Medium,Medium,Business,27,UI/UX Designer
+20,High,Low,Medium,High,Business,16,UI/UX Designer
+20,Low,Medium,High,Medium,Science,15,Data Scientist
+25,Medium,Low,Medium,Medium,Tech,17,UI/UX Designer
+28,Low,Medium,Low,Low,Business,39,Business Analyst
+18,High,Medium,Low,Medium,Science,31,UI/UX Designer
+24,Medium,Medium,Medium,Low,Business,29,Business Analyst
+24,Medium,Medium,Medium,High,Design,7,UI/UX Designer
+27,Low,Low,High,Medium,Social,29,Psychologist
+27,Low,Medium,High,Low,Tech,14,Psychologist
+16,Medium,High,Medium,High,Social,21,Psychologist
+21,Low,Medium,High,Low,Social,7,Psychologist
+19,Medium,Medium,Low,Medium,Design,26,Data Scientist
+25,Low,High,Low,Medium,Design,18,Psychologist
+20,Medium,High,High,Low,Design,31,Psychologist
+16,High,Low,Low,High,Science,24,Data Scientist
+30,High,Low,Low,High,Business,22,Business Analyst
+19,High,High,Medium,Low,Tech,17,Software Engineer
+24,Low,High,Medium,High,Design,10,UI/UX Designer
+18,Low,High,High,Medium,Tech,14,Business Analyst
+23,Medium,High,Low,High,Tech,33,Business Analyst
+20,Medium,Medium,Low,Medium,Tech,10,Data Scientist
+16,Medium,Medium,Medium,Medium,Design,15,UI/UX Designer
+15,Low,Low,Medium,Medium,Design,29,Software Engineer
+19,Low,Low,Medium,Medium,Business,34,UI/UX Designer
+23,Low,Medium,Medium,Medium,Design,24,UI/UX Designer
+20,High,Medium,High,Low,Design,20,Psychologist
+24,Low,Medium,High,High,Tech,35,Software Engineer
+26,Medium,High,Low,Medium,Business,33,Business Analyst
+21,Low,Low,Medium,High,Social,10,Psychologist
+19,Medium,Medium,Medium,Low,Design,33,UI/UX Designer
+24,Medium,Low,High,Medium,Design,36,Data Scientist
+20,High,Medium,High,High,Social,13,Psychologist
+19,High,High,Low,Medium,Tech,27,Software Engineer
+25,Medium,Medium,High,High,Business,20,Business Analyst
+23,High,High,Medium,High,Tech,22,Software Engineer
+29,High,Low,Low,Medium,Science,23,UI/UX Designer
+20,High,Medium,Low,Medium,Design,6,Business Analyst
+25,High,Medium,Medium,Low,Science,14,UI/UX Designer
+22,Low,Medium,Medium,Medium,Design,16,Psychologist
+16,Medium,High,Low,Low,Science,22,Data Scientist
+26,Low,Medium,Medium,High,Social,23,Psychologist
+27,Low,High,Low,Medium,Design,31,Psychologist
+23,High,Low,Medium,Medium,Design,18,UI/UX Designer
+19,Medium,High,Medium,Low,Science,38,Data Scientist
+21,High,Low,Low,High,Business,6,Psychologist
+24,High,High,Medium,Low,Science,37,Data Scientist
+27,High,Medium,Low,Low,Design,23,Data Scientist
+15,High,Medium,Medium,Low,Design,31,Software Engineer
+24,Low,Medium,Low,High,Business,34,UI/UX Designer
+19,Low,High,Medium,High,Tech,11,Data Scientist
+26,Medium,Low,Low,Medium,Business,31,Data Scientist
+28,Low,Medium,Medium,High,Tech,25,Data Scientist
+24,Low,High,High,Low,Design,11,Business Analyst
+28,Medium,Medium,Low,High,Social,29,UI/UX Designer
+30,High,Low,Medium,Low,Social,22,Psychologist
+16,Medium,Medium,Low,Low,Science,37,UI/UX Designer
+26,Medium,Medium,Medium,Low,Business,37,UI/UX Designer
+20,Medium,High,Low,Medium,Business,36,Software Engineer
+25,Low,High,Medium,High,Social,29,Psychologist
+15,Low,Medium,Medium,Medium,Tech,18,Data Scientist
+17,High,High,High,High,Business,8,Business Analyst
+19,Medium,Medium,Medium,Medium,Tech,22,UI/UX Designer
+18,High,Low,Medium,Low,Tech,14,Software Engineer
+17,Low,Low,Medium,Medium,Tech,39,Psychologist
+24,High,Medium,High,Medium,Tech,39,Software Engineer
+27,Medium,Low,High,High,Science,27,Business Analyst
+19,Medium,High,Low,Medium,Science,29,Data Scientist
+25,Medium,High,High,Medium,Social,5,Psychologist
+22,High,Low,Medium,Low,Science,22,Software Engineer
+25,Medium,Medium,High,Medium,Business,19,Business Analyst
+30,Medium,High,High,High,Science,29,Data Scientist
+18,High,High,Low,Low,Business,36,Business Analyst
+15,High,High,High,High,Business,24,Business Analyst
+25,Medium,Medium,Low,Medium,Tech,21,Data Scientist
+21,High,High,Low,Low,Social,15,Psychologist
+22,Medium,Medium,Low,High,Tech,17,Data Scientist
+17,Low,Medium,High,Medium,Tech,29,UI/UX Designer
+20,Medium,Low,Low,Medium,Science,24,Business Analyst
+16,High,Low,Low,Low,Science,29,Psychologist
+21,High,Medium,High,Low,Business,35,Business Analyst
+29,Medium,Low,Low,High,Science,5,Business Analyst
+22,Medium,Low,Low,Medium,Science,20,Software Engineer
+20,Low,High,Low,High,Design,32,UI/UX Designer
+20,High,Low,Medium,Low,Business,25,Psychologist
+19,High,Medium,Medium,Low,Business,34,Software Engineer
+22,Medium,Medium,Low,Low,Design,7,Psychologist
+15,High,High,High,Medium,Business,38,Business Analyst
+24,High,Medium,High,High,Social,10,Psychologist
+18,Medium,Low,Medium,Medium,Social,33,Psychologist
+29,Low,Medium,Medium,Medium,Design,7,UI/UX Designer
+18,Medium,High,Medium,High,Science,37,Data Scientist
+17,Medium,High,Medium,High,Social,15,Psychologist
+17,Medium,Medium,Low,Low,Design,9,Business Analyst
+18,Medium,Medium,Low,High,Social,36,Business Analyst
+25,High,High,High,Medium,Tech,22,Software Engineer
+15,Low,Low,Low,Low,Design,24,Data Scientist
+28,Medium,Medium,Medium,Low,Business,32,Psychologist
+25,Medium,Medium,High,Medium,Social,17,Psychologist
+27,Medium,Low,Medium,Medium,Business,30,Psychologist
+25,Medium,Medium,Medium,Low,Design,20,Software Engineer
+16,Low,Low,Medium,Low,Social,29,Psychologist
+23,Low,Medium,Low,High,Business,14,Psychologist
+24,Medium,High,High,High,Science,33,Data Scientist
+16,Medium,Low,Medium,High,Science,24,Business Analyst
+19,Low,High,High,Low,Tech,30,Psychologist
+23,High,Low,High,Low,Design,36,Data Scientist
+23,Medium,Medium,High,Low,Business,28,Business Analyst
+22,Medium,Low,High,Low,Tech,35,Data Scientist
+15,High,High,Medium,Medium,Design,16,Business Analyst
+15,Low,High,Medium,Medium,Science,40,Data Scientist
+23,Low,Medium,Medium,High,Business,14,Business Analyst
+27,High,High,Medium,Medium,Social,10,Psychologist
+25,Medium,Medium,High,Low,Science,11,Business Analyst
+22,Medium,High,Low,Medium,Social,35,Psychologist
+24,High,High,High,Medium,Social,31,Psychologist
+23,High,High,High,Medium,Business,12,Business Analyst
+21,High,Medium,High,Low,Business,7,Business Analyst
+17,Medium,Low,High,Medium,Social,25,Psychologist
+17,Medium,Medium,Low,Low,Tech,5,Psychologist
+16,Medium,Low,Low,Low,Social,19,UI/UX Designer
+19,Low,Medium,Low,High,Social,11,Software Engineer
+26,Medium,Medium,Low,High,Business,19,Psychologist
+26,Low,Medium,Medium,Low,Design,29,UI/UX Designer
+17,High,Low,High,Low,Science,7,UI/UX Designer
+28,Medium,Low,High,High,Business,34,Business Analyst
+20,Medium,Medium,Medium,Low,Tech,18,Data Scientist
+16,Medium,High,Low,Medium,Science,8,Data Scientist
+26,Low,Medium,Low,Low,Business,40,Psychologist
+17,Low,Medium,Low,Low,Business,7,UI/UX Designer
+19,Medium,High,Medium,High,Design,9,UI/UX Designer
+26,Low,Medium,Medium,High,Tech,29,Data Scientist
+25,Medium,Low,Low,Low,Tech,35,Software Engineer
+25,High,Medium,Medium,Medium,Business,15,Data Scientist
+15,High,Low,Low,Low,Design,12,Software Engineer
+27,Medium,High,Medium,Low,Business,30,Business Analyst
+15,Low,Low,Medium,High,Social,6,Psychologist
+24,High,Medium,Medium,Medium,Social,32,Psychologist
+23,High,Low,Medium,Medium,Design,14,Business Analyst
+21,Low,Low,High,High,Business,25,Business Analyst
+15,High,High,Low,High,Design,32,UI/UX Designer
+29,Low,Low,Medium,High,Business,37,Data Scientist
+26,High,Low,High,Low,Business,15,Business Analyst
+28,High,Medium,Medium,Low,Social,5,Psychologist
+30,Low,Low,High,Medium,Science,37,Business Analyst
+22,High,Low,Medium,Medium,Tech,7,Software Engineer
+17,Medium,High,Medium,High,Tech,30,Psychologist
+22,High,High,Low,Medium,Design,19,Data Scientist
+29,Medium,High,Medium,High,Tech,18,UI/UX Designer
+19,High,High,Low,Low,Social,27,Psychologist
+15,Low,Medium,Low,High,Science,12,Data Scientist
+21,Medium,Low,Medium,Medium,Business,40,Software Engineer
+19,Low,High,Medium,High,Business,24,Business Analyst
+20,High,High,Low,Low,Social,10,Business Analyst
+30,High,High,Medium,Medium,Tech,37,Software Engineer
+20,High,Medium,Medium,High,Business,32,Business Analyst
+22,High,Low,Low,Medium,Tech,34,Software Engineer
+23,Low,High,Medium,Medium,Social,21,Psychologist
+16,Medium,High,High,High,Business,13,Business Analyst
+23,Low,High,Medium,Medium,Design,32,Data Scientist
+26,Low,Low,Medium,Medium,Science,11,Psychologist
+29,Low,Low,Medium,Low,Tech,32,Software Engineer
+25,Medium,Low,Medium,High,Tech,21,Business Analyst
+24,Low,High,High,Medium,Tech,9,Psychologist
+23,Low,Low,Medium,Medium,Tech,9,UI/UX Designer
+27,Low,Low,Low,Low,Social,18,UI/UX Designer
+24,Low,High,Medium,Medium,Social,10,Psychologist
+29,High,Low,High,Low,Social,11,Psychologist
+30,High,High,Low,Low,Social,21,Software Engineer
+24,High,Medium,High,Medium,Business,13,Business Analyst
+30,Medium,High,High,Low,Social,35,Psychologist
+21,Low,Medium,Low,Low,Business,26,Business Analyst
+15,High,High,High,Medium,Design,13,UI/UX Designer
+21,Medium,High,Medium,Low,Social,20,Psychologist
+24,Low,Low,High,Medium,Design,40,Psychologist
+19,Low,Low,Medium,Low,Social,38,Psychologist
+20,Low,Low,Medium,Medium,Design,17,Psychologist
+24,Low,Medium,Medium,Medium,Science,23,UI/UX Designer
+21,Medium,High,High,High,Design,16,UI/UX Designer
+28,Medium,Medium,Low,Low,Business,40,Business Analyst
+29,Low,Medium,Medium,Low,Tech,14,Software Engineer
+19,Low,Low,Low,Low,Design,20,Business Analyst
+21,High,High,Medium,Medium,Tech,32,Software Engineer
+23,Low,High,Medium,High,Science,23,Data Scientist
+17,Medium,Low,Medium,Low,Science,10,Data Scientist
+30,High,Medium,Medium,Low,Business,8,UI/UX Designer
+22,Low,Low,Low,Low,Business,34,Data Scientist
+16,Low,Medium,Low,Medium,Design,35,UI/UX Designer
+25,Medium,Medium,Low,Medium,Social,31,Software Engineer
+21,Medium,Low,Medium,Medium,Science,25,Business Analyst
+27,Medium,Medium,High,High,Tech,13,Business Analyst
+16,High,Medium,Low,Medium,Social,39,UI/UX Designer
+29,Low,Medium,High,Low,Science,25,Psychologist
+28,Medium,Medium,High,Low,Design,21,Data Scientist
+18,Medium,Low,Medium,Medium,Science,28,Business Analyst
+21,Low,High,Medium,Medium,Business,35,Business Analyst
+17,Medium,High,High,Medium,Tech,10,UI/UX Designer
+16,Low,Medium,Low,Medium,Tech,39,Psychologist
+25,Medium,Low,Medium,Medium,Business,17,Data Scientist
+24,Low,High,Medium,High,Social,29,Psychologist
+21,Medium,High,Medium,Medium,Business,36,Psychologist
+15,Medium,Low,High,High,Tech,5,Psychologist
+28,High,Medium,Low,Low,Design,39,UI/UX Designer
+29,Low,Low,Medium,Medium,Social,23,Psychologist
+22,Medium,Medium,Medium,High,Science,16,Psychologist
+17,Medium,Low,Medium,Medium,Design,24,Data Scientist
+26,High,Medium,Medium,High,Social,37,Psychologist
+26,Medium,Medium,Medium,High,Tech,33,Software Engineer
+27,Medium,Medium,High,Low,Tech,20,Software Engineer
+16,High,Medium,Medium,Medium,Design,18,Data Scientist
+17,High,Medium,High,Low,Social,11,Psychologist
+19,Medium,Medium,Medium,High,Science,10,UI/UX Designer
+25,Medium,Low,Low,High,Science,25,Business Analyst
+22,High,Low,Low,Low,Business,40,UI/UX Designer
+24,High,High,Low,Low,Design,26,Data Scientist
+21,High,Low,Medium,Medium,Social,23,Psychologist
+21,Medium,High,Medium,Medium,Design,29,Psychologist
+26,Low,High,High,Low,Science,7,Data Scientist
+21,Medium,Low,High,Medium,Social,40,Psychologist
+29,High,Medium,Low,Medium,Tech,38,Software Engineer
+22,Medium,Medium,Low,Low,Tech,15,Software Engineer
+15,Medium,High,Low,High,Social,31,Psychologist
+18,High,High,Medium,High,Design,6,UI/UX Designer
+27,Medium,High,Low,High,Design,10,UI/UX Designer
+20,High,Low,Low,High,Tech,6,Software Engineer
+23,Medium,Medium,High,Low,Tech,21,UI/UX Designer
+27,Medium,Medium,High,Low,Science,18,Data Scientist
+16,Medium,Medium,Low,Low,Social,14,Software Engineer
+15,High,Low,Medium,High,Design,37,UI/UX Designer
+30,Low,Low,Medium,High,Science,16,Data Scientist
+27,Low,High,High,High,Design,36,UI/UX Designer
+24,High,Medium,Medium,High,Tech,28,Software Engineer
+26,Low,Medium,Low,Medium,Social,18,Software Engineer
+28,Medium,Medium,High,Medium,Business,9,Business Analyst
+16,Medium,High,Medium,Medium,Social,9,Psychologist
+21,Medium,High,Low,Low,Business,36,Software Engineer
+17,Medium,Low,Medium,Low,Science,37,Software Engineer
+24,Low,Low,Medium,Medium,Business,8,UI/UX Designer
+16,Medium,Low,Medium,Medium,Business,34,Data Scientist
+28,Medium,High,Low,Medium,Science,21,Data Scientist
+25,Medium,Medium,Medium,Medium,Social,7,Psychologist
+21,Low,Medium,Low,Low,Science,17,Business Analyst
+27,Medium,Medium,High,Medium,Tech,40,Business Analyst
+27,Low,Medium,Low,Medium,Tech,22,Business Analyst
+16,Low,High,Low,Medium,Business,27,Data Scientist
+30,Low,Medium,Medium,High,Science,39,Psychologist
+30,Low,Low,High,Medium,Science,37,Data Scientist
+17,High,Low,High,Medium,Science,40,Software Engineer
+25,Low,Medium,Medium,High,Social,21,Psychologist
+21,High,High,Low,High,Design,38,UI/UX Designer
+28,High,Medium,High,High,Design,16,UI/UX Designer
+18,Medium,High,Medium,Low,Design,9,Psychologist
+27,Low,High,Low,Low,Social,31,Software Engineer
+28,Medium,Low,High,Low,Science,17,Software Engineer
+15,High,Low,Low,Low,Design,30,Data Scientist
+27,Medium,Low,High,High,Science,18,Business Analyst
+28,Low,High,High,Medium,Business,36,Business Analyst
+19,Medium,Low,Medium,Low,Design,15,Psychologist
+26,High,Medium,High,Low,Business,20,Business Analyst
+23,High,Medium,High,Low,Social,26,Psychologist
+30,Low,High,Low,Medium,Tech,20,UI/UX Designer
+22,Medium,Low,Medium,High,Social,17,Psychologist
+26,Low,Medium,Low,High,Social,16,Business Analyst
+29,Low,Medium,Medium,High,Social,22,Psychologist
+23,High,Medium,High,Low,Design,33,UI/UX Designer
+24,Low,High,Medium,Medium,Business,22,Data Scientist
+28,Low,Low,Medium,Low,Design,6,Psychologist
+23,Low,High,Medium,Medium,Tech,6,Data Scientist
+29,High,Medium,High,High,Social,7,Psychologist
+21,High,Medium,Low,Medium,Science,33,UI/UX Designer
+18,Medium,Medium,Medium,High,Tech,12,Software Engineer
+19,High,Medium,Low,Medium,Business,15,Data Scientist
+15,Low,Low,Medium,Low,Tech,16,Psychologist
+28,Medium,Medium,Low,Low,Design,36,Data Scientist
+15,Medium,Medium,Medium,Medium,Science,8,Business Analyst
+17,Low,Medium,Low,High,Design,13,UI/UX Designer
+27,Medium,Medium,Low,Low,Social,28,Data Scientist
+28,High,High,High,High,Social,20,Psychologist
+22,Low,Medium,Low,High,Tech,21,UI/UX Designer
+28,Low,Low,Medium,Medium,Social,26,Psychologist
+16,Low,Medium,Low,High,Social,11,Data Scientist
+18,Low,High,Medium,Medium,Business,14,Psychologist
+16,High,High,Medium,Medium,Business,33,Data Scientist
+28,Medium,Medium,Medium,High,Design,40,UI/UX Designer
+19,Medium,High,Low,High,Design,28,UI/UX Designer
+23,High,Low,Medium,Medium,Business,18,Data Scientist
+30,Low,Medium,Medium,Medium,Tech,18,Psychologist
+15,Medium,High,High,Low,Business,29,Business Analyst
+19,Medium,High,Medium,Low,Design,26,Data Scientist
+28,Medium,Medium,Medium,Medium,Science,27,Psychologist
+29,High,High,Low,High,Social,36,UI/UX Designer
+23,High,Low,Low,Medium,Science,30,Psychologist
+29,Medium,High,Low,Low,Science,31,Data Scientist
+15,High,Medium,Low,Low,Social,16,UI/UX Designer
+23,Low,Low,Low,Medium,Business,23,UI/UX Designer
+22,Low,Low,Medium,Low,Tech,23,Psychologist
+18,Low,Medium,Medium,Low,Science,38,Data Scientist
+26,Medium,Low,High,High,Tech,36,Business Analyst
+25,Medium,Medium,Low,Low,Design,33,Psychologist
+24,Medium,Low,Medium,Medium,Science,25,Data Scientist
+19,High,Low,High,High,Design,39,UI/UX Designer
+27,Medium,Medium,Medium,Low,Business,9,UI/UX Designer
+19,Medium,Medium,Low,Medium,Science,16,Software Engineer
+25,Low,Medium,Low,Medium,Design,11,Business Analyst
+26,Low,High,Low,Medium,Design,6,Data Scientist
+20,Medium,High,Medium,Medium,Business,29,Business Analyst
+21,Medium,High,High,Medium,Tech,14,Software Engineer
+22,High,Medium,Low,High,Tech,10,Software Engineer
+29,Low,High,Low,High,Science,31,Data Scientist
+28,Low,Low,High,Medium,Business,39,Business Analyst
+22,Medium,Low,High,Low,Science,14,Software Engineer
+25,Low,Medium,Medium,Low,Tech,13,Software Engineer
+28,Low,High,Medium,Low,Business,24,Psychologist
+27,High,Low,Medium,Medium,Social,39,Psychologist
+16,Low,Low,Low,Low,Business,12,Business Analyst
+23,Medium,Low,Medium,Medium,Business,35,Psychologist
+21,Low,High,Medium,High,Social,20,Psychologist
+18,Low,Medium,High,Low,Design,32,Software Engineer
+18,Medium,Low,Low,High,Design,10,UI/UX Designer
+25,High,Medium,Medium,High,Design,36,UI/UX Designer
+22,Medium,Medium,Medium,Low,Tech,32,Data Scientist
+18,High,Medium,Medium,High,Business,15,Software Engineer
+27,Low,Low,Low,High,Social,27,Psychologist
+29,High,High,Medium,Medium,Tech,34,Software Engineer
+20,Low,Medium,High,Low,Social,13,Psychologist
+19,Medium,Medium,Medium,Medium,Tech,32,Software Engineer
+17,Medium,Low,Medium,High,Tech,28,Software Engineer
+27,High,Medium,Low,Medium,Tech,32,Software Engineer
+28,Medium,Medium,Low,Low,Social,28,Psychologist
+24,Low,Medium,Medium,Medium,Science,19,Psychologist
+25,Low,Low,High,Medium,Tech,37,Data Scientist
+16,High,High,High,Medium,Design,38,Psychologist
+23,Medium,Low,Medium,High,Business,26,Data Scientist
+24,High,Medium,Medium,Medium,Science,33,UI/UX Designer
+23,Low,High,High,High,Science,38,Data Scientist
+15,Medium,Medium,Medium,High,Social,14,Psychologist
+24,Low,High,Medium,Medium,Science,34,Data Scientist
+17,High,Medium,Low,Low,Social,15,UI/UX Designer
+22,Medium,Medium,High,High,Social,38,Psychologist
+20,High,High,Medium,High,Design,25,UI/UX Designer
+19,Low,Low,High,Low,Tech,17,Psychologist
+19,Medium,Medium,High,Medium,Science,29,Software Engineer
+20,Medium,High,Low,Low,Tech,25,Business Analyst
+29,Medium,Medium,High,High,Tech,5,Software Engineer
+21,High,Medium,High,High,Tech,9,Software Engineer
+15,High,Medium,Medium,Low,Social,26,Psychologist
+23,High,High,Low,High,Tech,11,Software Engineer
+17,High,High,Low,Low,Science,17,Data Scientist
+18,Low,Medium,Medium,High,Social,27,Psychologist
+24,Low,Medium,Medium,Medium,Science,25,Psychologist
+15,High,High,Medium,Medium,Social,10,Psychologist
+27,Low,Low,Low,Low,Business,24,Data Scientist
+25,High,Low,High,Low,Business,16,Business Analyst
+24,High,High,Low,Medium,Business,13,Software Engineer
+17,Medium,High,Low,Medium,Business,32,UI/UX Designer
+16,High,High,Medium,Low,Social,15,Psychologist
+16,Medium,Medium,Medium,Low,Tech,36,Psychologist
+28,Medium,Low,Low,Low,Design,15,Software Engineer
+15,Low,Medium,Low,High,Design,28,UI/UX Designer
+22,Medium,Low,Low,High,Business,19,Software Engineer
+17,Low,Low,High,Low,Tech,39,Data Scientist
+30,Medium,High,High,Medium,Science,21,Data Scientist
+17,High,Low,Medium,Low,Tech,29,Software Engineer
+20,High,High,High,High,Science,39,Data Scientist
+27,Low,Medium,High,High,Design,23,UI/UX Designer
+22,Medium,Medium,Low,Medium,Tech,35,Data Scientist
+27,High,Low,High,High,Tech,21,Software Engineer
+29,Low,Medium,High,High,Design,27,UI/UX Designer
+23,Low,Low,Low,High,Tech,5,Data Scientist
+23,Low,High,Low,Medium,Science,14,Data Scientist
+18,Medium,High,Low,Medium,Tech,12,Business Analyst
+28,Low,Medium,Low,Low,Science,30,Psychologist
+19,High,Low,High,Medium,Business,38,Business Analyst
+16,Medium,High,Medium,Medium,Tech,23,Psychologist
+25,Medium,Medium,High,Low,Science,18,UI/UX Designer
+23,Low,Low,High,Low,Design,12,UI/UX Designer
+22,Medium,Medium,Medium,Medium,Business,5,Psychologist
+17,Medium,High,Medium,Low,Tech,29,Software Engineer
+25,High,Low,Low,Medium,Science,28,Psychologist
+26,High,Low,Medium,High,Tech,24,Software Engineer
+27,Medium,High,Medium,High,Science,34,Data Scientist
+23,High,Low,Low,Medium,Tech,9,Software Engineer
+17,High,Low,Low,Medium,Business,7,Business Analyst
+23,High,Medium,High,Medium,Business,36,Business Analyst
+16,Low,High,Medium,Low,Tech,21,UI/UX Designer
+26,Low,Medium,Low,High,Tech,9,UI/UX Designer
+24,Low,High,Medium,Low,Social,15,Psychologist
+23,Medium,Medium,High,Low,Tech,8,UI/UX Designer
+29,Medium,Low,Medium,High,Tech,23,Psychologist
+22,Medium,High,Low,Low,Business,27,UI/UX Designer
+23,High,Medium,High,Medium,Tech,21,Software Engineer
+19,High,Low,Medium,Low,Design,17,UI/UX Designer
+25,High,Medium,Low,Low,Tech,31,Software Engineer
+25,Medium,Medium,Medium,Low,Social,5,Psychologist
+16,Medium,Low,High,Low,Science,6,Psychologist
+22,Low,Low,Low,Medium,Business,22,Software Engineer
+26,Low,Medium,Low,High,Design,40,UI/UX Designer
+29,Low,High,Low,Medium,Science,37,Data Scientist
+20,Medium,Medium,High,High,Design,40,UI/UX Designer
+22,Medium,High,Low,Low,Business,6,UI/UX Designer
+25,High,Low,Medium,Medium,Social,8,Psychologist
+19,Low,Low,High,Low,Business,20,Business Analyst
+30,High,Low,Low,Medium,Design,8,UI/UX Designer
+24,Medium,Low,High,Medium,Design,13,UI/UX Designer
+16,Low,Low,High,Medium,Business,25,Business Analyst
+20,Medium,High,High,High,Tech,27,Business Analyst
+19,Low,High,Low,Medium,Business,6,Psychologist
+26,Medium,High,Medium,Medium,Social,7,Psychologist
+30,Medium,Low,High,High,Business,27,Business Analyst
+27,Low,High,High,Low,Science,30,Data Scientist
+26,Low,Medium,Low,Medium,Tech,11,UI/UX Designer
+19,Medium,Low,High,High,Science,40,Business Analyst
+27,High,High,Medium,Medium,Business,37,Software Engineer
+15,Medium,Medium,Low,Low,Tech,40,Software Engineer
+16,High,Low,Medium,Medium,Science,8,Business Analyst
+22,Medium,Medium,High,Medium,Science,27,Software Engineer
+27,High,Low,Medium,Medium,Tech,29,Software Engineer
+30,High,High,Medium,Low,Tech,30,Software Engineer
+28,Medium,Medium,High,High,Design,32,UI/UX Designer
+27,Medium,High,Medium,High,Tech,32,Data Scientist
+17,High,Low,Medium,Medium,Business,25,Software Engineer
+24,Medium,Medium,Medium,Medium,Social,14,Psychologist
+17,Medium,Medium,Medium,High,Design,31,UI/UX Designer
+22,Low,Medium,Medium,Low,Tech,19,Data Scientist
+22,High,Medium,High,Low,Social,21,Psychologist
+16,High,High,Medium,Medium,Design,39,Business Analyst
+22,Low,High,High,High,Business,9,Business Analyst
+25,Medium,High,Low,Low,Social,20,Data Scientist
+27,Medium,High,Low,High,Tech,27,Software Engineer
+27,Low,High,Medium,Medium,Tech,13,UI/UX Designer
+15,High,Medium,Low,Medium,Business,37,Data Scientist
+20,Low,High,Low,Low,Design,39,Software Engineer
+22,Low,Medium,Medium,Low,Social,28,Psychologist
+17,Medium,Medium,Low,High,Business,28,UI/UX Designer
+30,High,Medium,Low,High,Design,28,UI/UX Designer
+22,Low,Medium,Medium,Medium,Science,23,Business Analyst
+26,Medium,Low,Medium,High,Science,29,Business Analyst
+15,Medium,High,High,High,Design,35,UI/UX Designer
+25,Low,Medium,Medium,Medium,Tech,29,Psychologist
+25,Low,Low,Medium,Medium,Tech,31,Business Analyst
+30,Medium,Medium,High,Medium,Science,36,Psychologist
+23,Low,Low,High,Medium,Tech,15,Business Analyst
+27,High,Low,Low,Low,Tech,9,Software Engineer
+25,High,Low,Low,Medium,Design,37,Business Analyst
+27,High,Medium,Medium,Low,Design,23,Business Analyst
+23,Low,Medium,Medium,High,Tech,20,Psychologist
+19,High,High,High,High,Design,39,UI/UX Designer
+24,Medium,High,High,Low,Social,15,Psychologist
+18,Medium,Medium,Medium,Medium,Science,15,Psychologist
+29,Low,Medium,High,Medium,Social,14,Psychologist
+25,Low,Medium,Medium,Medium,Social,38,Psychologist
+20,Medium,High,Low,Low,Tech,9,Data Scientist
+26,Medium,Low,High,Medium,Tech,27,Software Engineer
+21,Low,Low,Low,Low,Social,29,Software Engineer
+19,Medium,High,High,Low,Social,33,Psychologist
+25,Low,Medium,High,Low,Business,17,Business Analyst
+27,Medium,Low,Medium,Low,Business,36,Software Engineer
+24,Medium,Low,Medium,High,Science,38,Business Analyst
+23,High,High,Medium,High,Social,16,Psychologist
+17,High,High,Medium,Medium,Design,28,Software Engineer
+29,Medium,High,Medium,Medium,Business,25,Psychologist
+21,Medium,Medium,Medium,Low,Tech,33,Data Scientist
+24,Medium,Medium,High,Medium,Social,27,Psychologist
+24,High,High,Medium,Low,Design,37,UI/UX Designer
+30,Medium,High,Low,Medium,Design,12,Data Scientist
+25,Low,Low,Medium,High,Design,17,UI/UX Designer
+19,Low,High,High,Low,Tech,9,Software Engineer
+28,Medium,Low,Medium,High,Business,14,Software Engineer
+21,Medium,Low,Medium,Low,Design,18,Psychologist
+29,High,Medium,High,Medium,Business,28,Business Analyst
+16,Low,Medium,Medium,Low,Science,15,Data Scientist
+18,Medium,High,Medium,Medium,Tech,7,Psychologist
+16,High,Low,High,Low,Business,33,Business Analyst
+28,High,Medium,Low,Medium,Business,34,Psychologist
+27,Medium,High,High,Medium,Design,11,UI/UX Designer
+27,Medium,High,Low,Medium,Design,21,Psychologist
+26,Medium,Low,Low,Medium,Tech,24,Psychologist
+21,High,Medium,High,High,Business,15,Business Analyst
+16,Low,Medium,Low,Medium,Social,29,UI/UX Designer
+30,High,Low,High,Low,Design,28,Business Analyst
+27,Medium,High,High,Low,Design,6,Business Analyst
+28,Medium,High,High,High,Science,31,Data Scientist
+25,Low,Low,High,Medium,Tech,23,UI/UX Designer
+15,Medium,Low,Low,Medium,Business,33,Psychologist
+23,Medium,Low,High,Low,Business,15,Business Analyst
+15,Low,High,Low,Medium,Business,23,Software Engineer
+22,Medium,Low,Medium,Low,Design,32,Data Scientist
+29,High,Medium,High,High,Tech,25,Software Engineer
+16,Medium,Medium,Medium,High,Business,30,Software Engineer
+26,High,Medium,Medium,Low,Social,26,Psychologist
+30,Low,Low,Medium,Medium,Science,10,Software Engineer
+22,Medium,Low,Medium,Low,Science,15,Psychologist
+27,Low,High,High,Medium,Business,18,Business Analyst
+17,Medium,High,Low,High,Design,40,UI/UX Designer
+30,High,High,Medium,Medium,Science,6,Data Scientist
+20,Medium,Low,High,Medium,Science,24,Data Scientist
+17,Low,Medium,Medium,Low,Science,26,Data Scientist
+28,Medium,Medium,Low,High,Science,8,Business Analyst
+21,Medium,Low,Medium,Medium,Business,33,UI/UX Designer
+24,Medium,High,Medium,Medium,Tech,28,Psychologist
+23,High,Medium,Low,Low,Tech,5,Software Engineer
+30,High,Low,High,Medium,Design,28,Data Scientist
+16,Medium,High,Medium,High,Social,34,Psychologist
+29,Medium,High,High,Medium,Tech,16,Psychologist
+26,Low,Low,High,Medium,Social,23,Psychologist
+26,Low,Medium,Medium,Medium,Tech,8,Business Analyst
+29,Medium,Medium,Low,High,Tech,19,Software Engineer
+28,Medium,Medium,Medium,Medium,Design,24,Data Scientist
+19,Medium,Low,Low,Low,Science,24,Business Analyst
+27,Medium,Medium,High,Medium,Design,25,Psychologist
+20,Low,High,Low,Medium,Tech,14,Business Analyst
+18,Medium,Medium,Low,High,Science,34,Business Analyst
+18,Low,Low,Medium,High,Science,28,Business Analyst
+30,Low,Medium,Low,Medium,Science,7,Business Analyst
+18,High,Medium,Low,Low,Social,33,Business Analyst
+16,Low,High,Medium,High,Tech,12,Business Analyst
+18,Medium,Medium,Low,Medium,Business,33,UI/UX Designer
+25,Low,Low,Low,Medium,Design,14,Psychologist
+30,High,Low,Medium,Medium,Social,9,Psychologist
+15,Medium,High,High,Medium,Design,15,Software Engineer
+26,Low,Low,Medium,Low,Business,8,Psychologist
+20,Medium,High,Medium,High,Science,39,Data Scientist
+15,High,Low,Medium,High,Business,16,Data Scientist
+24,High,Medium,Medium,Medium,Design,25,Data Scientist
+20,Low,Medium,High,Medium,Business,20,Business Analyst
+15,High,High,Low,Low,Tech,18,Software Engineer
+20,High,High,Medium,Low,Business,25,Psychologist
+24,High,Low,High,Medium,Tech,31,Software Engineer
+22,Medium,Medium,High,Medium,Business,40,Business Analyst
+25,Medium,Low,Low,High,Tech,5,Business Analyst
+16,Medium,Medium,Low,High,Tech,5,UI/UX Designer
+16,High,Medium,High,Medium,Business,26,Business Analyst
+28,Medium,High,Low,Medium,Social,19,Software Engineer
+30,Medium,High,High,Low,Science,24,Data Scientist
+29,Medium,Medium,High,High,Science,7,Business Analyst
+27,High,Medium,High,Medium,Science,18,Psychologist
+26,High,High,Low,Low,Tech,13,Software Engineer
+18,Low,High,High,Medium,Science,23,Data Scientist
+25,High,Low,Medium,High,Tech,38,Software Engineer
+17,Medium,Medium,High,High,Social,8,Psychologist
+18,High,Medium,Low,Low,Business,37,Psychologist
+27,Medium,Low,Low,High,Business,6,UI/UX Designer
+26,Medium,Low,Medium,Low,Tech,31,UI/UX Designer
+21,High,Low,Low,Low,Tech,21,Software Engineer
+27,Low,Medium,Medium,High,Social,35,Psychologist
+25,High,Low,High,High,Science,10,Psychologist
+15,Medium,Low,Medium,Medium,Social,35,Psychologist
+20,Medium,Low,High,Medium,Business,7,Business Analyst
+29,Medium,High,Low,High,Business,7,Business Analyst
+29,Medium,High,Low,High,Science,37,Data Scientist
+30,Medium,Medium,Low,High,Business,17,Business Analyst
+17,Low,Medium,Medium,Medium,Tech,25,Business Analyst
+25,Low,High,High,High,Business,20,Business Analyst
+24,Low,Low,Low,High,Design,25,UI/UX Designer
+21,High,Low,Medium,Low,Science,17,Software Engineer
+24,High,Low,Medium,High,Science,8,Software Engineer
+16,Medium,Low,High,Medium,Science,35,Business Analyst
+28,High,Medium,Low,Medium,Design,13,Psychologist
+16,Medium,High,Low,Medium,Social,37,UI/UX Designer
+27,Medium,Medium,Low,Low,Tech,28,Data Scientist
+18,High,Medium,Medium,Medium,Science,29,UI/UX Designer
+15,High,High,Low,High,Business,33,UI/UX Designer
+17,Medium,Low,High,Low,Tech,40,Data Scientist
+27,High,Low,Medium,Medium,Business,19,Business Analyst
+23,Low,Medium,Medium,High,Tech,22,UI/UX Designer
+21,High,Medium,Medium,Medium,Tech,24,Software Engineer
+29,Low,Low,Low,Medium,Business,9,Data Scientist
+21,Medium,Medium,Medium,Medium,Business,22,Psychologist
+27,Medium,Medium,High,Medium,Tech,5,Psychologist
+27,Medium,Medium,High,Medium,Science,23,Psychologist
+25,Low,Medium,High,High,Business,27,Business Analyst
+18,High,Medium,High,Medium,Design,30,Business Analyst
+30,Low,Low,Low,High,Design,33,UI/UX Designer
+16,Medium,Medium,Low,Medium,Tech,38,UI/UX Designer
+29,Low,Low,Low,Medium,Social,23,UI/UX Designer
+28,Medium,High,Medium,Medium,Tech,22,Software Engineer
+18,Medium,Medium,Low,High,Tech,6,Psychologist
+20,Medium,Medium,Medium,Medium,Science,31,Business Analyst
+25,Low,High,Medium,Low,Science,10,Data Scientist
+25,Low,Medium,High,Low,Social,10,Psychologist
+17,Medium,Medium,High,Low,Social,10,Psychologist
+15,High,High,High,Low,Social,35,Psychologist
+28,High,High,Low,Medium,Social,34,Data Scientist
+26,Low,Medium,Low,Low,Social,25,Business Analyst
+22,Medium,Low,Medium,High,Tech,22,UI/UX Designer
+26,Low,Medium,Low,Low,Tech,27,Psychologist
+27,Low,High,Low,Medium,Design,27,Software Engineer
+19,Medium,Low,Medium,Medium,Design,32,Business Analyst
+29,Medium,Low,Low,Low,Business,40,Software Engineer
+30,Low,High,Medium,High,Tech,29,UI/UX Designer
+19,Low,Low,Medium,Low,Social,11,Psychologist
+25,Low,High,Medium,Medium,Business,22,Data Scientist
+18,High,Medium,Medium,High,Science,24,Business Analyst
+20,High,Medium,Medium,Medium,Tech,9,Software Engineer
+17,Low,Low,Low,Low,Design,22,UI/UX Designer
+23,Low,High,Low,Medium,Tech,37,Psychologist
+19,High,Medium,Medium,High,Tech,19,Software Engineer
+17,High,Medium,High,High,Tech,39,Software Engineer
+25,Medium,Medium,High,High,Tech,5,Business Analyst
+15,Low,High,Medium,Medium,Science,25,Data Scientist
+24,Low,High,Low,High,Design,12,UI/UX Designer
+26,Medium,Medium,Medium,Low,Tech,11,Software Engineer
+20,Medium,Medium,Medium,Low,Science,34,Business Analyst
+29,Low,High,Medium,High,Business,39,UI/UX Designer
+16,Medium,Medium,Medium,Low,Tech,6,UI/UX Designer
+27,Low,Low,Medium,Low,Science,12,Software Engineer
+17,High,Low,Medium,Low,Social,8,Psychologist
+30,Medium,High,High,Medium,Business,25,Business Analyst
+15,Low,Medium,Low,High,Design,17,UI/UX Designer
+23,Medium,Medium,High,Medium,Tech,13,UI/UX Designer
+22,Medium,Medium,Low,Low,Tech,33,Business Analyst
+26,High,Low,Low,Medium,Science,28,Software Engineer
+16,Medium,Medium,High,High,Design,20,UI/UX Designer
+29,Low,Low,High,High,Social,16,Psychologist
+26,High,Medium,Low,Medium,Business,6,UI/UX Designer
+30,Low,Medium,Medium,High,Design,23,UI/UX Designer
+25,High,Medium,Low,High,Tech,34,Software Engineer
+22,Medium,High,Medium,Low,Science,20,Data Scientist
+26,Medium,High,High,Low,Social,28,Psychologist
+28,Low,High,High,Low,Science,17,Data Scientist
+23,Medium,Low,Medium,High,Business,9,UI/UX Designer
+15,High,Low,Medium,Low,Design,27,Business Analyst
+27,High,Medium,Medium,Medium,Science,35,UI/UX Designer
+19,Low,High,Medium,Low,Science,21,Data Scientist
+22,Low,High,High,High,Tech,7,Business Analyst
+29,High,High,High,Medium,Science,30,Data Scientist
+25,High,Medium,Medium,High,Social,17,Psychologist
+28,Low,Medium,Medium,High,Design,26,UI/UX Designer
+16,Medium,Medium,Low,Low,Business,25,Psychologist
+18,Medium,Low,Low,Medium,Science,33,Business Analyst
+21,High,Low,High,Low,Social,9,Psychologist
+17,Low,High,Medium,High,Business,18,Data Scientist
+27,Low,Low,Medium,Medium,Social,22,Psychologist
+30,High,Low,Medium,Low,Science,8,UI/UX Designer
+26,Low,Low,High,Low,Science,37,Psychologist
+19,Medium,High,Low,Medium,Design,24,Software Engineer
+22,Medium,Medium,High,High,Tech,17,Data Scientist
+26,Medium,Medium,High,Medium,Social,40,Psychologist
+24,Medium,High,High,High,Tech,8,Software Engineer
+17,Medium,Medium,Medium,Medium,Tech,39,Data Scientist
+18,Low,Medium,Low,Low,Business,12,Psychologist
+28,Medium,Low,Medium,High,Business,40,Psychologist
+29,High,Low,Medium,Low,Social,10,Psychologist
+23,High,High,Low,High,Tech,26,Software Engineer
+28,Low,High,Medium,Medium,Design,10,Psychologist
+28,Low,Medium,Medium,Low,Tech,40,Data Scientist
+21,Low,Medium,High,Medium,Business,13,Business Analyst
+15,Medium,Medium,Low,High,Tech,20,Business Analyst
+28,Medium,Low,Medium,High,Science,37,Software Engineer
+26,Medium,Low,High,Low,Science,22,Business Analyst
+18,Low,Low,High,Low,Design,16,Business Analyst
+18,Low,Low,High,Medium,Social,31,Psychologist
+23,Medium,High,High,Medium,Tech,5,UI/UX Designer
+20,Medium,Low,High,High,Science,19,Software Engineer
+30,Low,Low,Medium,Low,Social,31,Psychologist
+23,Medium,Medium,Medium,High,Science,20,Data Scientist
+26,Low,High,Low,Medium,Social,25,UI/UX Designer
+29,High,Low,Low,High,Social,5,UI/UX Designer
+20,High,Low,Low,Medium,Science,33,Psychologist
+20,Low,Medium,Low,Medium,Business,7,Data Scientist
+19,Low,High,Low,High,Social,16,Business Analyst
+19,Medium,Medium,Low,Medium,Tech,32,Business Analyst
+16,Low,High,Low,High,Science,35,Data Scientist
+22,Medium,High,High,High,Business,35,Business Analyst
+22,High,High,Low,Medium,Science,37,Data Scientist
+25,Medium,Medium,High,Medium,Design,37,Business Analyst
+30,High,Medium,Low,Low,Tech,15,Software Engineer
+27,Medium,Low,High,Low,Design,33,Psychologist
+15,Low,High,High,Low,Social,29,Psychologist
+22,High,Medium,Medium,Low,Social,17,Psychologist
+19,Medium,Low,Medium,Low,Design,23,Business Analyst
+16,Medium,Medium,Low,Medium,Design,40,Software Engineer
+28,Low,Low,High,Medium,Social,32,Psychologist
+30,Low,Medium,High,Medium,Business,8,Business Analyst
+16,High,Medium,High,Low,Tech,7,Software Engineer
+28,Low,Medium,Medium,Low,Science,29,Business Analyst
+29,High,High,Medium,Medium,Design,39,Business Analyst
+29,High,Low,High,Medium,Tech,33,Software Engineer
+20,High,Medium,Low,Medium,Science,33,Software Engineer
+30,Medium,Medium,Medium,Medium,Science,16,Psychologist
+25,Medium,Medium,Low,High,Design,39,UI/UX Designer
+27,High,High,High,Medium,Business,24,Business Analyst
+23,Low,Medium,Low,Medium,Business,21,UI/UX Designer
+15,Medium,Medium,Low,High,Tech,16,Data Scientist
+26,Medium,Low,Medium,High,Tech,40,Psychologist
+20,Medium,High,High,Medium,Social,14,Psychologist
+23,Medium,Medium,Medium,Medium,Business,22,Business Analyst
+22,Medium,High,Low,Low,Tech,34,UI/UX Designer
+25,Medium,Low,Low,Medium,Social,12,Data Scientist
+20,High,Low,High,High,Science,17,Data Scientist
+17,Low,Medium,High,Medium,Tech,35,Data Scientist
+22,High,High,High,High,Social,10,Psychologist
+23,Medium,Medium,Medium,Medium,Business,11,Software Engineer
+15,High,High,High,High,Science,25,Data Scientist
+26,Medium,Medium,Medium,Medium,Tech,32,Software Engineer
+23,High,Medium,Medium,Low,Business,25,UI/UX Designer
+28,Low,Low,Medium,Medium,Science,25,Business Analyst
+30,High,High,Medium,Low,Design,28,UI/UX Designer
+29,Low,Low,High,Low,Business,31,Business Analyst
+30,High,High,Medium,High,Design,31,UI/UX Designer
+20,High,High,Medium,Low,Tech,17,Software Engineer
+20,Low,High,Low,High,Social,33,Business Analyst
+26,Low,Medium,Low,Low,Tech,32,Psychologist
+18,High,Medium,Medium,Low,Business,33,Data Scientist
+15,Low,High,Low,High,Design,26,UI/UX Designer
+24,High,Low,Low,Medium,Design,40,Data Scientist
+22,Low,Medium,Medium,Medium,Science,34,Software Engineer
+30,Low,Low,Medium,Medium,Tech,32,Psychologist
+16,High,Medium,High,Medium,Tech,27,Software Engineer
+26,Medium,Low,Medium,High,Business,37,Psychologist
+15,High,Low,High,Medium,Design,8,Business Analyst
+16,Medium,Medium,High,Medium,Business,7,Business Analyst
+15,Medium,Medium,High,High,Business,36,Business Analyst
+15,Medium,Medium,Medium,Low,Design,8,Psychologist
+23,Medium,Low,Medium,Medium,Business,5,Software Engineer
+27,Medium,Medium,High,High,Design,16,UI/UX Designer
+28,Medium,Low,Low,Medium,Business,17,Business Analyst
+15,Medium,Medium,Low,High,Social,38,UI/UX Designer
+27,Low,Medium,Medium,Medium,Business,33,Business Analyst
+18,High,Medium,Low,High,Business,13,UI/UX Designer
+24,Low,High,High,High,Social,35,Psychologist
+20,Medium,Medium,Medium,Low,Tech,11,Business Analyst
+21,Low,High,Medium,Low,Design,17,Data Scientist
+16,Medium,Medium,Medium,Medium,Science,6,UI/UX Designer
+20,High,Medium,Medium,High,Social,37,Psychologist
+21,Low,Medium,Low,Low,Tech,11,Software Engineer
+24,Low,Low,Medium,Low,Business,22,UI/UX Designer
+28,Low,Medium,High,Medium,Tech,12,UI/UX Designer
+24,Medium,Medium,Medium,High,Social,16,Psychologist
+16,High,Medium,High,Medium,Business,34,Business Analyst
+29,Low,Low,Low,Medium,Tech,13,Business Analyst
+16,High,Low,Low,Low,Science,32,Data Scientist
+24,Medium,High,Low,Medium,Design,8,Business Analyst
+21,Medium,Medium,Medium,Low,Design,21,Business Analyst
+26,High,Low,High,Low,Social,15,Psychologist
+15,Medium,Medium,High,High,Business,6,Business Analyst
+22,Medium,Medium,Medium,High,Business,27,Data Scientist
+25,Low,High,Medium,Low,Design,26,Business Analyst
+27,Low,Low,High,Low,Tech,30,Data Scientist
+17,Low,Low,Low,Medium,Business,16,Software Engineer
+25,Low,High,Low,Medium,Science,36,Data Scientist
+20,Medium,Low,High,Low,Science,13,Data Scientist
+23,Medium,Low,Medium,Medium,Business,9,Psychologist
+20,Medium,High,High,Low,Business,30,Business Analyst
+23,Low,Medium,Medium,High,Design,11,UI/UX Designer
+21,Low,Low,High,High,Social,33,Psychologist
+29,Medium,Low,Low,Medium,Design,37,Data Scientist
+30,High,Low,Low,Medium,Social,28,Data Scientist
+23,Low,Low,Medium,High,Science,29,Psychologist
+16,High,High,Medium,High,Social,35,Psychologist
+26,Medium,Medium,Low,Low,Design,33,Data Scientist
+22,Medium,High,Low,Low,Business,9,UI/UX Designer
+22,Medium,High,Low,Medium,Social,15,Business Analyst
+16,Low,Medium,High,Low,Design,36,Business Analyst
+26,Low,Low,Medium,Medium,Science,12,Software Engineer
+28,Medium,Medium,Low,Medium,Social,24,Software Engineer
+18,Medium,High,Low,Medium,Science,38,Data Scientist
+28,High,High,Low,Medium,Science,12,Data Scientist
+29,Medium,Low,Medium,Medium,Tech,6,Psychologist
+25,Low,Medium,Low,High,Social,25,UI/UX Designer
+29,High,Medium,High,Low,Design,19,Software Engineer
+21,Low,High,Low,Medium,Social,10,Business Analyst
+25,Medium,Low,Low,Low,Social,9,Software Engineer
+18,Medium,Medium,High,Low,Science,7,Software Engineer
+30,High,High,High,Medium,Science,20,Data Scientist
+18,High,Medium,Low,Low,Science,39,Data Scientist
+20,Medium,Medium,High,Low,Science,13,Software Engineer
+24,Medium,Low,Medium,Low,Design,39,Psychologist
+20,High,Low,High,Medium,Business,23,Business Analyst
+24,Low,Medium,Medium,High,Tech,38,Business Analyst
+29,Low,High,Medium,Low,Science,14,Data Scientist
+17,Low,Low,High,Medium,Science,14,Psychologist
+29,Low,Medium,Low,Low,Tech,24,Psychologist
+23,Medium,Medium,Medium,Medium,Science,5,UI/UX Designer
+26,Medium,Low,Medium,Medium,Business,10,Data Scientist
+24,Medium,Medium,Low,Medium,Social,6,Psychologist
+28,Low,High,Low,High,Tech,37,UI/UX Designer
+25,High,High,Low,High,Design,7,UI/UX Designer
+16,Medium,Medium,Medium,Low,Tech,40,Business Analyst
+20,Medium,Medium,Medium,High,Business,17,Business Analyst
+26,Medium,Low,Medium,Low,Design,39,UI/UX Designer
+21,Medium,High,Low,High,Social,19,Psychologist
+26,Low,Low,Medium,Low,Science,26,Psychologist
+27,Low,High,High,Medium,Tech,8,Data Scientist
+23,High,Low,Medium,Low,Design,21,Data Scientist
+27,High,High,Medium,Low,Tech,9,Software Engineer
+17,Medium,High,High,High,Social,25,Psychologist
+24,Low,High,High,High,Tech,28,Business Analyst
+17,Medium,Low,Medium,Medium,Design,35,Data Scientist
+21,High,Medium,High,High,Business,34,Business Analyst
+28,High,Medium,Medium,High,Design,11,UI/UX Designer
+18,Low,High,High,Low,Tech,11,UI/UX Designer
+27,Low,Low,Low,Low,Social,31,Business Analyst
+22,High,High,Low,Low,Science,28,Data Scientist
+27,Medium,High,Low,Medium,Science,23,Data Scientist
+21,Low,Low,High,Low,Social,38,Psychologist
+19,Low,High,Medium,Low,Tech,26,Psychologist
+21,Medium,Medium,Low,Low,Social,31,Business Analyst
+30,High,Medium,Low,Low,Tech,10,Software Engineer
+17,High,Medium,High,High,Design,14,UI/UX Designer
+26,Medium,Medium,High,Low,Business,35,Business Analyst
+16,Medium,High,Medium,Medium,Tech,29,Software Engineer
+20,Low,Medium,Medium,Medium,Science,6,Business Analyst
+16,Medium,Medium,Medium,Medium,Science,14,Data Scientist
+17,Medium,Medium,Medium,Low,Business,14,UI/UX Designer
+20,Medium,High,High,Medium,Tech,30,Psychologist
+19,Medium,Low,Low,Low,Business,9,Psychologist
+30,Low,High,Medium,Medium,Design,26,Data Scientist
+22,Low,Medium,Medium,Low,Business,8,Data Scientist
+23,Medium,Low,Medium,Medium,Design,38,Data Scientist
+25,Low,Low,Medium,Medium,Science,11,Software Engineer
+17,Low,Medium,Medium,Medium,Design,21,UI/UX Designer
+26,High,High,Low,Medium,Tech,15,Software Engineer
+24,Medium,Medium,Medium,Medium,Tech,12,Software Engineer
+17,Medium,High,Low,High,Tech,32,Data Scientist
+17,High,Low,Low,Low,Tech,37,Software Engineer
+27,High,Medium,Low,High,Social,29,UI/UX Designer
+27,Medium,High,High,High,Design,25,UI/UX Designer
+20,High,High,Medium,Medium,Tech,16,Software Engineer
+29,Medium,Low,Medium,Low,Business,30,Data Scientist
+29,Medium,Medium,High,Medium,Business,33,Business Analyst
+15,Medium,Low,Medium,Low,Social,39,Psychologist
+21,Medium,Medium,Medium,Low,Design,33,UI/UX Designer
+26,Medium,High,Medium,Low,Design,28,Psychologist
+15,Medium,High,Medium,Low,Design,19,Software Engineer
+28,Low,Low,Medium,Medium,Social,10,Psychologist
+19,Medium,High,Medium,High,Design,36,UI/UX Designer
+29,Low,Medium,High,Low,Design,38,Data Scientist
+24,Medium,Medium,High,High,Tech,40,Data Scientist
+27,Medium,Medium,Low,High,Design,24,UI/UX Designer
+22,High,Medium,Low,High,Tech,16,Software Engineer
+18,High,Medium,Medium,High,Tech,39,Software Engineer
+19,High,Medium,Medium,Medium,Design,21,Business Analyst
+18,Medium,Medium,Low,Low,Business,31,Psychologist
+26,High,Low,High,Medium,Science,21,Data Scientist
+26,Medium,High,Low,Medium,Business,15,Software Engineer
+28,Low,Medium,High,High,Design,6,UI/UX Designer
+18,Low,Low,High,High,Design,6,UI/UX Designer
+26,Low,High,High,Medium,Business,33,Business Analyst
+22,Medium,High,Low,Medium,Design,28,Psychologist
+16,Medium,High,Low,Low,Tech,28,Data Scientist
+15,High,Medium,Medium,Low,Social,20,Psychologist
+17,Low,Low,Low,Medium,Design,35,Software Engineer
+30,Low,Medium,Medium,Medium,Design,13,Business Analyst
+23,High,Low,Medium,High,Business,31,Business Analyst
+18,Low,High,Low,Medium,Tech,18,Software Engineer
+24,Medium,Low,Low,High,Business,29,Psychologist
+19,Medium,Low,High,Medium,Business,26,Business Analyst
+16,Medium,Medium,Low,High,Design,39,UI/UX Designer
+30,Low,Medium,Low,Low,Tech,37,Software Engineer
+18,Low,High,Medium,High,Design,31,UI/UX Designer
+16,Low,Medium,High,Medium,Design,30,Software Engineer
+29,Medium,Low,Medium,Low,Design,23,Business Analyst
+16,Medium,Low,Low,Low,Design,30,Business Analyst
+18,Low,Medium,Medium,High,Social,10,Psychologist
+20,Medium,Low,High,Low,Science,7,Business Analyst
+21,High,Medium,High,Medium,Tech,10,Software Engineer
+24,Low,Medium,Medium,Medium,Social,32,Psychologist
+17,Medium,High,Medium,Medium,Science,7,Data Scientist
+17,Medium,High,Medium,High,Science,17,Data Scientist
+24,Low,High,Low,Medium,Science,17,Data Scientist
+20,Medium,High,Medium,Medium,Social,17,Psychologist
+27,Medium,Low,High,High,Tech,5,Data Scientist
+26,High,Low,High,High,Business,35,Business Analyst
+17,High,Medium,Low,High,Science,21,Data Scientist
+27,Medium,High,Low,Medium,Business,13,UI/UX Designer
+16,High,High,Medium,Low,Business,17,Data Scientist
+22,Medium,High,High,Medium,Design,18,Psychologist
+19,Medium,Low,High,High,Business,15,Business Analyst
+29,Medium,High,Low,Low,Design,29,Psychologist
+15,Low,Medium,Low,Low,Tech,35,Business Analyst
+17,High,Low,Medium,Low,Tech,18,Software Engineer
+24,Medium,Medium,Medium,Medium,Design,11,Software Engineer
+22,Medium,Low,High,High,Tech,28,Business Analyst
+18,High,Medium,Medium,Low,Science,40,Software Engineer
+30,Low,Medium,High,Medium,Tech,7,Business Analyst
+28,Medium,Medium,Medium,High,Design,30,UI/UX Designer
+21,Low,Medium,High,Low,Science,30,Business Analyst
+24,High,High,Medium,Medium,Business,5,Psychologist
+26,High,Medium,High,High,Business,19,Business Analyst
+28,Medium,Medium,Low,High,Business,15,Software Engineer
+28,Medium,High,Medium,Low,Design,11,UI/UX Designer
+16,Medium,High,Low,Low,Business,16,UI/UX Designer
+21,High,Low,Medium,Low,Tech,7,Software Engineer
+19,Medium,Medium,Medium,High,Business,30,Business Analyst
+19,Medium,Low,Low,High,Social,34,Business Analyst
+20,High,Low,High,Medium,Social,36,Psychologist
+27,Low,Medium,Low,Medium,Business,40,Psychologist
+23,Low,High,High,Low,Business,22,Business Analyst
+28,Medium,Low,High,Medium,Social,5,Psychologist
+20,High,High,Low,Medium,Business,25,Software Engineer
+26,Medium,High,Medium,High,Science,32,Data Scientist
+27,Low,High,Low,Medium,Social,20,Business Analyst
+29,Medium,Low,Low,Medium,Design,32,UI/UX Designer
+28,Medium,High,Medium,Low,Social,26,Psychologist
+22,Low,Medium,High,Low,Tech,23,Software Engineer
+21,Medium,Medium,Low,Low,Science,5,Business Analyst
+23,High,Low,Medium,Low,Design,35,Software Engineer
+18,Medium,Low,Medium,Medium,Business,38,Psychologist
+16,Medium,High,High,Low,Tech,10,UI/UX Designer
+21,Medium,Medium,Low,Low,Tech,32,Software Engineer
+20,Low,Low,Medium,High,Science,7,UI/UX Designer
+15,High,Low,Medium,Medium,Design,35,Business Analyst
+25,Medium,Medium,Medium,Medium,Tech,20,Data Scientist
+23,Medium,Low,High,High,Design,21,UI/UX Designer
+23,Medium,High,High,Medium,Design,31,Software Engineer
+26,Medium,Low,Low,High,Tech,28,UI/UX Designer
+16,Medium,Low,Medium,Low,Design,24,Software Engineer
+17,Low,Medium,Medium,High,Science,36,Business Analyst
+19,High,Medium,Medium,High,Tech,39,Software Engineer
+19,High,Medium,Medium,High,Science,17,Business Analyst
+29,Medium,Medium,Medium,Low,Science,24,UI/UX Designer
+15,High,High,Medium,Medium,Design,6,Psychologist
+22,Low,Medium,High,Low,Design,8,Software Engineer
+26,Medium,Low,Low,Medium,Tech,31,Software Engineer
+22,Medium,Medium,High,High,Business,29,Business Analyst
+18,Medium,High,Medium,Medium,Tech,8,Business Analyst
+27,Medium,Medium,Medium,Medium,Science,36,Software Engineer
+21,Medium,Low,High,Medium,Design,21,UI/UX Designer
+29,Low,High,Medium,Medium,Science,5,Data Scientist
+29,Medium,Medium,Medium,High,Social,37,Psychologist
+25,Low,Medium,Medium,High,Social,34,Psychologist
+24,High,Low,Medium,Low,Science,9,Data Scientist
+17,Low,Low,High,Medium,Business,16,Business Analyst
+20,Low,Medium,High,Low,Business,36,Business Analyst
+28,Medium,Low,Low,Medium,Tech,21,Business Analyst
+30,Medium,Medium,Low,High,Tech,36,Data Scientist
+24,High,Medium,Medium,High,Tech,28,Software Engineer
+27,Medium,Low,Low,Medium,Design,16,Software Engineer
+24,Medium,High,Medium,Low,Business,35,Psychologist
+26,High,High,Low,Low,Science,23,Data Scientist
+28,Medium,High,Medium,Medium,Social,33,Psychologist
+23,Low,Low,Low,Low,Business,25,UI/UX Designer
+15,Medium,Low,Medium,Medium,Business,30,Software Engineer
+19,High,Medium,Medium,Low,Business,32,UI/UX Designer
+18,Medium,Low,Medium,Medium,Tech,21,Software Engineer
+22,Low,High,High,Low,Design,13,Software Engineer
+25,Low,Low,High,High,Science,25,Software Engineer
+26,Low,Medium,Medium,High,Tech,38,Business Analyst
+15,Medium,Medium,Low,Medium,Design,15,Data Scientist
+23,Medium,Medium,High,Low,Business,24,Business Analyst
+30,Low,Low,High,Medium,Design,20,Psychologist
+20,High,Medium,High,Low,Tech,33,Software Engineer
+18,High,Low,Low,Medium,Business,5,Data Scientist
+26,Medium,High,High,High,Tech,22,Data Scientist
+23,High,Low,Low,Medium,Science,26,UI/UX Designer
+25,Low,High,High,Medium,Business,12,Business Analyst
+19,Medium,High,High,Medium,Design,11,Business Analyst
+29,Medium,Low,Low,High,Tech,29,Business Analyst
+19,High,High,High,High,Social,34,Psychologist
+26,High,Low,Medium,Medium,Design,38,Software Engineer
+19,Low,High,High,Medium,Design,15,Data Scientist
+15,High,Medium,Low,Medium,Business,19,Psychologist
+15,Low,Medium,High,Low,Design,39,UI/UX Designer
+22,High,Medium,Low,Medium,Tech,27,Software Engineer
+26,High,Low,High,Medium,Social,25,Psychologist
+22,Low,High,Medium,Low,Science,32,Data Scientist
+26,High,Low,Medium,Low,Social,17,Psychologist
+29,Low,Medium,Low,Medium,Tech,38,Business Analyst
+29,Medium,Medium,High,High,Business,10,Business Analyst
+20,Medium,High,Low,Medium,Tech,8,Software Engineer
+26,Medium,Low,Medium,Medium,Design,9,Psychologist
+25,High,Medium,Low,Medium,Business,10,Data Scientist
+27,Medium,Medium,High,Medium,Science,25,Psychologist
+18,Medium,High,Low,Medium,Science,32,Data Scientist
+16,High,Low,Low,Medium,Tech,7,Software Engineer
+28,High,Low,Low,Low,Design,27,Business Analyst
+16,Low,Low,Medium,Medium,Science,12,UI/UX Designer
+23,High,High,Low,Low,Social,23,Data Scientist
+29,Low,Low,Medium,Medium,Business,15,UI/UX Designer
+19,High,Medium,High,High,Social,14,Psychologist
+18,Low,Low,High,Low,Science,32,Psychologist
+24,Low,High,Medium,Medium,Science,24,Data Scientist
+27,Medium,High,Low,Medium,Tech,32,Psychologist
+15,Medium,Medium,Medium,High,Tech,33,Software Engineer
+21,Medium,Medium,Low,Medium,Business,12,Data Scientist
+17,Low,Low,High,High,Tech,23,Psychologist
+20,Medium,Low,Low,High,Design,25,UI/UX Designer
+19,High,Low,Medium,Medium,Business,22,Business Analyst
+19,Medium,Medium,Medium,Medium,Design,13,Business Analyst
+25,Low,Medium,High,Medium,Tech,8,UI/UX Designer
+19,Medium,High,Low,High,Business,29,Business Analyst
+15,Low,Medium,Medium,Low,Science,38,Psychologist
+15,High,Medium,Low,Medium,Social,13,Business Analyst
+17,High,Medium,High,Medium,Science,13,Data Scientist
+28,Medium,Medium,High,Medium,Design,22,UI/UX Designer
+26,Medium,Low,Medium,Medium,Science,15,Data Scientist
+24,High,Medium,Medium,Medium,Science,17,Psychologist
+18,Medium,Medium,High,Low,Social,13,Psychologist
+19,High,High,Medium,Medium,Social,20,Psychologist
+16,Medium,High,Medium,Medium,Science,8,Data Scientist
+22,High,Medium,Medium,High,Social,38,Psychologist
+25,Medium,Low,Medium,Low,Science,11,Psychologist
+25,Medium,Medium,Low,High,Business,19,Business Analyst
+28,High,Medium,High,Medium,Science,15,Software Engineer
+16,Medium,Low,Medium,Low,Tech,36,Software Engineer
+23,Medium,High,Low,High,Social,31,Psychologist
+16,Low,High,High,Low,Social,34,Psychologist
+27,Medium,High,Medium,High,Design,21,UI/UX Designer
+23,Medium,Low,Low,High,Design,40,UI/UX Designer
+21,Low,High,Medium,Low,Tech,23,Psychologist
+29,Low,High,High,Low,Social,11,Psychologist
+22,Medium,Medium,High,Medium,Social,25,Psychologist
+29,High,Medium,High,Medium,Design,32,UI/UX Designer
+25,Medium,High,High,Medium,Design,7,Psychologist
+16,Low,Medium,Low,Medium,Science,18,Psychologist
+21,Medium,Medium,Medium,Medium,Social,6,Psychologist
+26,Low,Medium,High,Low,Social,33,Psychologist
+20,Medium,Medium,Medium,High,Science,22,UI/UX Designer
+18,Low,Low,Medium,High,Social,28,Psychologist
+21,Low,High,Medium,Medium,Tech,16,Data Scientist
+30,Low,Medium,Medium,High,Design,36,UI/UX Designer
+28,Medium,Medium,High,Low,Design,22,Data Scientist
+27,Low,Low,Medium,Low,Design,17,UI/UX Designer
+18,Medium,Medium,Medium,Medium,Business,8,UI/UX Designer
+30,Medium,Low,High,Medium,Tech,27,Data Scientist
+16,Medium,Low,Medium,Medium,Tech,14,Data Scientist
+24,Medium,Medium,Low,High,Science,9,Data Scientist
+26,High,Medium,Medium,High,Business,18,Data Scientist
+21,Low,Medium,High,Medium,Social,38,Psychologist
+22,Medium,Low,High,High,Tech,32,Business Analyst
+16,Low,Medium,High,Low,Business,12,Business Analyst
+19,Low,Low,High,Low,Business,20,Business Analyst
+15,Medium,High,Low,High,Tech,35,UI/UX Designer
+21,Medium,Medium,High,Medium,Science,11,Software Engineer
+22,High,Medium,High,Medium,Business,7,Business Analyst
+27,Medium,Medium,Low,Medium,Design,33,Business Analyst
+30,High,Low,Low,Medium,Business,40,Software Engineer
+20,Low,High,High,Low,Social,8,Psychologist
+19,Low,Low,High,Medium,Tech,13,Software Engineer
+29,Low,Medium,High,Low,Social,21,Psychologist
+20,Low,Medium,High,Low,Science,24,Psychologist
+29,Medium,Low,Medium,Medium,Design,18,UI/UX Designer
+16,Medium,High,Medium,Low,Tech,33,Business Analyst
+15,Low,Medium,Medium,High,Business,17,UI/UX Designer
+21,High,Low,Low,Low,Design,40,Data Scientist
+21,High,Low,High,Low,Business,21,Business Analyst
+24,Low,Low,Medium,Medium,Science,8,UI/UX Designer
+25,Low,High,Medium,Medium,Tech,24,Software Engineer
+24,Low,Medium,Medium,Low,Science,15,Data Scientist
+28,Low,Low,Medium,Low,Science,26,UI/UX Designer
+16,Low,Low,Low,High,Science,12,UI/UX Designer
+16,Medium,Medium,Low,Medium,Science,32,Software Engineer
+15,Low,Medium,Low,Medium,Business,34,Data Scientist
+24,Medium,Medium,Low,Medium,Social,37,Software Engineer
+22,High,Medium,High,Low,Business,37,Business Analyst
+29,Medium,Low,Low,Medium,Design,40,UI/UX Designer
+22,High,Medium,Low,Medium,Science,31,Business Analyst
+15,Low,High,Medium,High,Design,24,UI/UX Designer
+26,Medium,Low,Medium,Low,Business,37,Business Analyst
+25,Medium,Medium,Low,High,Science,29,Psychologist
+22,Low,Medium,High,Low,Business,23,Business Analyst
+23,Low,Medium,High,Low,Science,25,Business Analyst
+28,Medium,Low,Low,Low,Business,37,Data Scientist
+18,Medium,High,Low,Low,Tech,7,Psychologist
+15,Medium,Medium,High,High,Social,18,Psychologist
+15,Medium,Medium,High,Medium,Social,19,Psychologist
+17,Medium,Medium,Medium,Low,Science,37,Data Scientist
+29,Low,Low,Low,High,Tech,26,Business Analyst
+30,Medium,Low,Medium,High,Design,5,UI/UX Designer
+28,Low,High,Medium,High,Tech,35,Business Analyst
+19,Low,Low,Low,High,Science,39,UI/UX Designer
+30,High,Medium,Medium,Low,Tech,24,Software Engineer
+19,Medium,Medium,Medium,High,Design,36,UI/UX Designer
+23,High,Medium,Medium,Medium,Science,16,Data Scientist
+24,Medium,Medium,High,High,Social,20,Psychologist
+28,Medium,Medium,High,High,Tech,12,Software Engineer
+26,Low,Low,Medium,Medium,Social,18,Psychologist
+16,Low,Medium,High,High,Social,22,Psychologist
+16,Low,Medium,Low,Low,Business,34,UI/UX Designer
+30,High,Medium,High,Medium,Design,37,Data Scientist
+20,Medium,Low,Low,Low,Tech,38,Psychologist
+29,Medium,Medium,Low,High,Social,38,Data Scientist
+23,Medium,Low,Medium,Low,Social,11,Psychologist
+15,High,Low,Medium,Medium,Design,10,Psychologist
+23,Low,Low,High,Medium,Social,10,Psychologist
+23,Low,High,Medium,High,Social,26,Psychologist
+30,Medium,Low,Low,Medium,Social,12,Psychologist
+27,High,Low,Medium,High,Social,19,Psychologist
+23,High,Low,Medium,High,Business,30,Business Analyst
+19,Low,Low,Medium,Medium,Business,7,Software Engineer
+27,High,Medium,Medium,Medium,Science,14,Data Scientist
+29,High,Low,High,High,Tech,7,Software Engineer
+23,Low,Low,High,High,Design,34,UI/UX Designer
+25,Medium,Medium,High,High,Science,26,Software Engineer
+18,Medium,Medium,Low,Low,Business,7,Psychologist
+16,High,High,High,High,Business,5,Business Analyst
+27,Low,Medium,Medium,Medium,Business,37,Business Analyst
+20,High,Low,Medium,Medium,Science,23,Software Engineer
+28,Medium,Medium,Medium,High,Business,40,UI/UX Designer
+18,High,Low,High,Low,Science,38,Psychologist
+20,Medium,Medium,High,High,Business,35,Business Analyst
+17,Medium,Medium,High,Medium,Social,28,Psychologist
+20,High,Low,High,High,Social,16,Psychologist
+16,High,Medium,High,Low,Tech,17,Software Engineer
+16,High,High,High,Medium,Business,20,Business Analyst
+27,Low,High,Medium,High,Tech,20,UI/UX Designer
+23,Medium,Medium,Low,Low,Science,24,Software Engineer
+21,Low,Medium,Medium,Low,Tech,31,Software Engineer
+17,Medium,Low,Low,High,Business,17,Software Engineer
+27,Medium,Low,Medium,Low,Science,8,Data Scientist
+25,Medium,Medium,Medium,High,Science,36,Psychologist
+15,Medium,Medium,Medium,Low,Social,38,Psychologist
+22,High,High,High,Medium,Science,21,Data Scientist
+28,Low,Medium,High,High,Science,28,Psychologist
+20,Medium,Medium,Low,Medium,Tech,33,Psychologist
+21,Medium,Medium,Medium,Medium,Science,32,Data Scientist
+23,Low,High,Medium,Medium,Design,26,Software Engineer
+19,Low,Medium,Medium,High,Social,32,Psychologist
+29,High,Medium,High,Low,Social,29,Psychologist
+15,High,Medium,Medium,Medium,Science,7,Software Engineer
+26,High,High,Medium,Low,Tech,17,Software Engineer
+24,High,Low,High,Medium,Social,35,Psychologist
+21,Low,High,High,Low,Social,17,Psychologist
+29,Medium,Medium,Low,Medium,Design,22,UI/UX Designer
+19,Medium,Medium,High,Medium,Science,38,Data Scientist
+17,Medium,Medium,Medium,Low,Social,21,Psychologist
+26,Medium,Medium,Low,Low,Social,25,Business Analyst
+27,Medium,Low,Low,Medium,Social,40,Data Scientist
+23,Medium,High,Medium,Medium,Social,23,Psychologist
+15,Medium,Medium,Medium,High,Tech,16,UI/UX Designer
+15,Low,Medium,Low,Medium,Business,32,UI/UX Designer
+30,Medium,Low,Medium,Low,Design,15,UI/UX Designer
+15,Medium,Medium,High,Medium,Tech,32,Software Engineer
+17,Medium,Medium,Low,Low,Design,39,Business Analyst
+26,Low,Medium,Low,High,Social,19,UI/UX Designer
+20,High,Medium,High,High,Design,20,UI/UX Designer
+24,Low,Medium,Low,Medium,Science,11,Psychologist
+25,Medium,High,High,Medium,Science,7,Data Scientist
+17,High,Medium,Medium,Low,Business,35,Software Engineer
+22,Medium,High,Medium,Medium,Business,16,Business Analyst
+28,Low,Low,Low,High,Design,12,UI/UX Designer
+28,Medium,Medium,Low,Low,Tech,29,Psychologist
+24,Medium,Medium,Low,Low,Tech,39,Business Analyst
+16,High,Medium,Low,Medium,Social,16,Business Analyst
+28,High,High,Medium,High,Tech,25,Software Engineer
+23,Medium,Low,Low,Medium,Business,30,Psychologist
+17,Medium,Low,Medium,High,Tech,6,Data Scientist
+19,Low,High,Medium,Low,Social,18,Psychologist
+24,Low,Low,Low,Medium,Science,8,Business Analyst
+22,Medium,Medium,Low,High,Tech,21,Data Scientist
