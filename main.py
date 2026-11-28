@@ -29,7 +29,7 @@ model = joblib.load(model_path)
 
 @app.get("/", response_class=HTMLResponse)
 async def form_page(request: Request):
-    return templates.TemplateResponse("form.html", {"request": request})
+    return templates.TemplateResponse(request=request, name="form.html")
 
 @app.post("/predict", response_class=HTMLResponse)
 async def predict_form(
@@ -60,30 +60,29 @@ async def predict_form(
         probability_dict = {label: float(prob * 100) for label, prob in zip(labels, proba)}
 
         # SAVE TO DB
-        db = SessionLocal()
-        new_record = UserRecord(
-            age=age,
-            programming=programming,
-            math=math,
-            communication=communication,
-            creativity=creativity,
-            interests=interests,
-            study_hours=study_hours,
-            predicted_career=prediction,
-            probability_json=str(probability_dict)
-        )
-        db.add(new_record)
-        db.commit()
-        db.close()
+        with SessionLocal() as db:
+            new_record = UserRecord(
+                age=age,
+                programming=programming,
+                math=math,
+                communication=communication,
+                creativity=creativity,
+                interests=interests,
+                study_hours=study_hours,
+                predicted_career=prediction,
+                probability_json=str(probability_dict)
+            )
+            db.add(new_record)
+            db.commit()
 
     except Exception as e:
         prediction = f"Error: {str(e)}"
         probability_dict = {}
 
     return templates.TemplateResponse(
-        "result.html",
-        {
-            "request": request,
+        request=request,
+        name="result.html",
+        context={
             "result": prediction,
             "age": age,
             "programming": programming,
@@ -119,9 +118,11 @@ async def predict_api(payload: dict):
             "probabilities": probability_dict
         })
 
+    except HTTPException:
+        raise
     except Exception as e:
         raise HTTPException(status_code=400, detail=str(e))
 
 
 if __name__ == "__main__":
-    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True)
+    uvicorn.run("main:app", host="127.0.0.1", port=int(os.environ.get("PORT", 8000)), reload=True)

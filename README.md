@@ -53,17 +53,18 @@ The system:
 
 ### 🔹 Backend
 
-* Python (Flask)
+* Python (FastAPI & Uvicorn)
+* SQLite (SQLAlchemy)
 
 ### 🔹 Machine Learning
 
 * Scikit-learn
 * Pandas
-* NumPy
+* Joblib
 
 ### 🔹 Model Used
 
-* Decision Tree / Random Forest (based on training)
+* Random Forest Classifier (Scikit-learn Pipeline)
 
 ---
 
@@ -72,8 +73,8 @@ The system:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/career-prediction.git
-cd career-prediction
+git clone https://github.com/Meet292005/Career-Prediction-AI-ML-.git
+cd Career-Prediction-AI-ML-
 ```
 
 ### 2️⃣ Create Virtual Environment
@@ -92,14 +93,22 @@ pip install -r requirements.txt
 ### 4️⃣ Train Model (Optional)
 
 ```bash
-python train_model.py
+python model.py
 ```
 
 ### 5️⃣ Run Application
 
 ```bash
-python app.py
+python main.py
 ```
+
+Or using Uvicorn directly:
+
+```bash
+uvicorn main:app --reload
+```
+
+Then open `http://127.0.0.1:8000` in your browser.
 
 ---
 
