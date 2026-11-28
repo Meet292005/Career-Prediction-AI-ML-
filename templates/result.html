@@ -1,195 +1,492 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Prediction Result</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-
-<style>
-    body {
-        background: linear-gradient(135deg, #9cc7ff, #d4e7ff);
-        min-height: 100vh;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        font-family: "Poppins", sans-serif;
-        padding: 20px;
-    }
-
-    .dashboard-card {
-        background: #ffffff;
-        border-radius: 18px;
-        width: 100%;
-        max-width: 1100px;
-        box-shadow: 0 10px 35px rgba(0,0,0,0.15);
-        overflow: hidden;
-        animation: fadeUp .6s ease;
-        padding: 0;
-    }
-
-    @keyframes fadeUp {
-        from { opacity: 0; transform: translateY(18px); }
-        to { opacity: 1; transform: translateY(0); }
-    }
-
-    .header {
-        background: linear-gradient(135deg, #4f8bff, #7fa9ff);
-        color: white;
-        padding: 20px 30px;
-        font-size: 22px;
-        font-weight: 600;
-        display: flex;
-        align-items: center;
-        gap: 10px;
-    }
-
-    .content {
-        padding: 30px;
-    }
-
-    .title {
-        font-weight: 600;
-        margin-bottom: 15px;
-        font-size: 18px;
-    }
-
-    .data-box {
-        background: #f7faff;
-        border-radius: 12px;
-        padding: 18px;
-        border-left: 4px solid #4f8bff;
-        margin-bottom: 20px;
-    }
-
-    .data-item {
-        font-size: 15px;
-        padding: 3px 0;
-    }
-
-    .data-item span {
-        font-weight: 600;
-    }
-
-    .career-box {
-        background: #eef4ff;
-        border-radius: 10px;
-        padding: 16px;
-        font-weight: 600;
-        border-left: 6px solid #4478ff;
-        margin-bottom: 25px;
-    }
-
-    .btn-custom {
-        background: #4b6bff;
-        border-radius: 8px;
-        padding: 10px 26px;
-        font-weight: 600;
-        color: white;
-        border: none;
-        transition: .3s;
-    }
-
-    .btn-custom:hover {
-        background: #2e49d5;
-    }
-
-    /* Responsive stacking */
-    @media(max-width: 992px) {
-        .row-flex {
-            flex-direction: column;
+    <meta charset="UTF-8">
+    <title>Career Fit Analysis — Career Path Predictor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-page: #f7f4ee;
+            --bg-card: #fdfbf7;
+            --bg-raised: #efe9df;
+            --border-hairline: rgba(31, 27, 22, 0.10);
+            --border-strong: rgba(31, 27, 22, 0.22);
+            --text-primary: #1f1b16;
+            --text-secondary: #5e554a;
+            --text-muted: #7b7266;
+            --accent: #1d4ed8;
+            --accent-soft: rgba(29, 78, 216, 0.08);
+            --bar-muted: #d6cfc3;
+            --ease: cubic-bezier(0.22, 1, 0.36, 1);
         }
-    }
-</style>
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--bg-page);
+            color: var(--text-primary);
+            font-family: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 15px;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .topbar {
+            height: 56px;
+            border-bottom: 1px solid var(--border-hairline);
+            background-color: var(--bg-card);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 24px;
+        }
+
+        .topbar-inner {
+            width: 100%;
+            max-width: 1080px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text-primary);
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+
+        .brand-mark {
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            background-color: var(--text-primary);
+            color: var(--bg-card);
+            display: grid;
+            place-items: center;
+        }
+
+        .meta-tag {
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 12px;
+            color: var(--text-muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .main-shell {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            animation: pageEnter 320ms var(--ease) both;
+        }
+
+        @keyframes pageEnter {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .result-grid {
+            width: 100%;
+            max-width: 1080px;
+            display: grid;
+            grid-template-columns: 4fr 8fr;
+            gap: 24px;
+            align-items: start;
+        }
+
+        .left-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-hairline);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 1px 2px rgba(31, 27, 22, 0.04);
+        }
+
+        .recommendation-card {
+            border-color: var(--border-hairline);
+        }
+
+        .kicker {
+            font-size: 12px;
+            font-family: "IBM Plex Mono", monospace;
+            color: var(--text-muted);
+            margin: 0 0 8px 0;
+        }
+
+        .predicted-role {
+            margin: 0 0 8px 0;
+            font-size: 28px;
+            line-height: 1.15;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+        }
+
+        .confidence-line {
+            margin: 0;
+            font-size: 14px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .confidence-value {
+            font-family: "IBM Plex Mono", monospace;
+            font-weight: 500;
+            color: var(--accent);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .section-heading {
+            margin: 0 0 12px 0;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        .profile-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .profile-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 32px;
+            border-top: 1px solid var(--border-hairline);
+            font-size: 13px;
+        }
+
+        .profile-row span:first-child {
+            color: var(--text-muted);
+        }
+
+        .profile-row span:last-child {
+            font-weight: 500;
+            color: var(--text-primary);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .btn-secondary {
+            height: 40px;
+            padding: 0 16px;
+            border-radius: 8px;
+            border: 1px solid var(--border-strong);
+            background-color: var(--bg-card);
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            transition: background-color 150ms var(--ease), border-color 150ms var(--ease), transform 120ms var(--ease);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-raised);
+        }
+
+        .btn-secondary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-secondary:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        .chart-card {
+            padding: 24px;
+        }
+
+        .chart-header {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .chart-title {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .chart-wrap {
+            position: relative;
+            height: 240px;
+            width: 100%;
+        }
+
+        .score-table {
+            margin-top: 16px;
+            border-top: 1px solid var(--border-hairline);
+            padding-top: 12px;
+        }
+
+        .score-row {
+            display: grid;
+            grid-template-columns: 24px 1fr 72px;
+            align-items: center;
+            height: 32px;
+            font-size: 13px;
+            gap: 8px;
+        }
+
+        .score-row.is-top {
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .score-rank {
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 12px;
+            color: var(--text-muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .score-pct {
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 13px;
+            text-align: right;
+            font-variant-numeric: tabular-nums;
+            color: var(--text-secondary);
+        }
+
+        .score-row.is-top .score-pct {
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .empty-state {
+            padding: 48px 16px;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        @media (max-width: 900px) {
+            .result-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .topbar .meta-tag {
+                display: none;
+            }
+
+            .main-shell {
+                padding: 16px;
+            }
+
+            .predicted-role {
+                font-size: 24px;
+            }
+        }
+    </style>
 </head>
-
 <body>
-
-<div class="dashboard-card">
-    
-    <div class="header">
-        <i class="bi bi-graph-up"></i> Career Prediction Result
-    </div>
-
-    <div class="content">
-
-        <div class="row row-flex">
-            
-            <!-- LEFT SIDE: DATA -->
-            <div class="col-lg-5 col-md-12 mb-4">
-                <div class="title">Your Input Summary</div>
-
-                <div class="data-box">
-                    <div class="data-item"><span>Age:</span> {{ age }}</div>
-                    <div class="data-item"><span>Programming Skills:</span> {{ programming }}</div>
-                    <div class="data-item"><span>Math Skills:</span> {{ math }}</div>
-                    <div class="data-item"><span>Communication:</span> {{ communication }}</div>
-                    <div class="data-item"><span>Creativity:</span> {{ creativity }}</div>
-                    <div class="data-item"><span>Interests:</span> {{ interests }}</div>
-                    <div class="data-item"><span>Study Hours:</span> {{ study_hours }}</div>
-                </div>
-
-                <div class="career-box">
-                    <i class="bi bi-check2-circle"></i>
-                    Suggested Career: <span class="text-primary">{{ result }}</span>
-                </div>
-
-                <a href="/" class="btn btn-custom"><i class="bi bi-arrow-left"></i> Back to Form</a>
-            </div>
-
-            <!-- RIGHT SIDE: PIE CHART -->
-            <div class="col-lg-7 col-md-12 d-flex justify-content-center align-items-center">
-                <canvas id="careerChart" style="max-height:380px; width:100%;"></canvas>
-            </div>
-
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="/">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/>
+                    </svg>
+                </span>
+                <span>Career Path Predictor</span>
+            </a>
+            <span class="meta-tag">Evaluation complete</span>
         </div>
-    </div>
-</div>
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </header>
 
-<script>
-    let pro = {};
+    <main class="main-shell">
+        <div class="result-grid">
+            <div class="left-stack">
+                <section class="card recommendation-card">
+                    <p class="kicker">Top recommendation</p>
+                    <h1 class="predicted-role">{{ result }}</h1>
+                    <p class="confidence-line">
+                        <span>Model confidence</span>
+                        <span class="confidence-value" id="topConfidence">--</span>
+                    </p>
+                </section>
 
-    try {
-        pro = {{ probabilities | tojson | safe }};
-    } catch (e) {
-        console.log("Error loading probabilities", e);
-        pro = {};
-    }
+                <section class="card">
+                    <h2 class="section-heading">Submitted profile</h2>
+                    <ul class="profile-list">
+                        <li class="profile-row"><span>Age</span><span>{{ age }}</span></li>
+                        <li class="profile-row"><span>Study hours / week</span><span>{{ study_hours }}</span></li>
+                        <li class="profile-row"><span>Programming skills</span><span>{{ programming }}</span></li>
+                        <li class="profile-row"><span>Math skills</span><span>{{ math }}</span></li>
+                        <li class="profile-row"><span>Communication</span><span>{{ communication }}</span></li>
+                        <li class="profile-row"><span>Creativity</span><span>{{ creativity }}</span></li>
+                        <li class="profile-row"><span>Primary interest</span><span>{{ interests }}</span></li>
+                    </ul>
+                </section>
 
-    const labels = Object.keys(pro || {});
-    const values = Object.values(pro || {});
+                <a href="/" class="btn-secondary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/>
+                    </svg>
+                    <span>Back to Form</span>
+                </a>
+            </div>
 
-    // If no data, show fallback
-    if (labels.length === 0) {
-        document.getElementById("careerChart").outerHTML =
-            "<p style='text-align:center;font-weight:600;'>No probability data available</p>";
-    } else {
-        new Chart(document.getElementById('careerChart'), {
-            type: 'pie',
-            data: {
-                labels: labels,
-                datasets: [{
-                    data: values,
-                    borderWidth: 1,
-                    hoverOffset: 8
-                }]
-            },
-            options: {
-                plugins: {
-                    legend: { position: 'top' },
-                    tooltip: {
-                        callbacks: {
-                            label: (ctx) => `${ctx.label}: ${parseFloat(ctx.raw).toFixed(2)}%`
+            <section class="card chart-card">
+                <div class="chart-header">
+                    <h2 class="chart-title">Fit across all five tracks</h2>
+                    <span class="meta-tag">Probability (%)</span>
+                </div>
+
+                <div class="chart-wrap" id="chartContainer">
+                    <canvas id="careerChart"></canvas>
+                </div>
+
+                <div class="score-table" id="scoreTable"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        let pro = {};
+        try {
+            pro = {{ probabilities | tojson | safe }};
+        } catch (e) {
+            pro = {};
+        }
+
+        const entries = Object.entries(pro || {}).sort((a, b) => b[1] - a[1]);
+
+        if (entries.length === 0) {
+            document.getElementById("chartContainer").innerHTML =
+                '<div class="empty-state">No probability data available for this request</div>';
+        } else {
+            const labels = entries.map(([k]) => k);
+            const values = entries.map(([, v]) => Number(v));
+            const topConfidenceEl = document.getElementById("topConfidence");
+            topConfidenceEl.textContent = `${values[0].toFixed(2)}%`;
+
+            const colors = values.map((_, i) => (i === 0 ? "#1d4ed8" : "#d6cfc3"));
+
+            new Chart(document.getElementById("careerChart"), {
+                type: "bar",
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        data: values,
+                        backgroundColor: colors,
+                        borderRadius: 6,
+                        barThickness: 26
+                    }]
+                },
+                options: {
+                    indexAxis: "y",
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    animation: {
+                        duration: 420
+                    },
+                    scales: {
+                        x: {
+                            min: 0,
+                            max: 100,
+                            grid: {
+                                color: "rgba(31, 27, 22, 0.06)"
+                            },
+                            border: {
+                                display: false
+                            },
+                            ticks: {
+                                color: "#7b7266",
+                                font: {
+                                    family: "IBM Plex Mono, monospace",
+                                    size: 11
+                                },
+                                callback: (v) => `${v}%`
+                            }
+                        },
+                        y: {
+                            grid: {
+                                display: false
+                            },
+                            border: {
+                                display: false
+                            },
+                            ticks: {
+                                color: "#1f1b16",
+                                font: {
+                                    family: "Instrument Sans, sans-serif",
+                                    size: 13,
+                                    weight: 500
+                                }
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: "#1f1b16",
+                            titleFont: { family: "Instrument Sans, sans-serif", size: 13 },
+                            bodyFont: { family: "IBM Plex Mono, monospace", size: 12 },
+                            padding: 10,
+                            cornerRadius: 8,
+                            callbacks: {
+                                label: (ctx) => ` ${parseFloat(ctx.raw).toFixed(2)}%`
+                            }
                         }
                     }
                 }
-            }
-        });
-    }
-</script>
+            });
 
+            const scoreTable = document.getElementById("scoreTable");
+            scoreTable.innerHTML = entries.map(([label, val], idx) => {
+                const rank = String(idx + 1).padStart(2, "0");
+                const cls = idx === 0 ? "score-row is-top" : "score-row";
+                return `<div class="${cls}">
+                    <span class="score-rank">${rank}</span>
+                    <span>${label}</span>
+                    <span class="score-pct">${Number(val).toFixed(2)}%</span>
+                </div>`;
+            }).join("");
+        }
+    </script>
 </body>
 </html>

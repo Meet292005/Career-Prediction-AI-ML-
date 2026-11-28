@@ -1,142 +1,559 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <title>Career Input Form</title>
+    <title>Career Path Predictor</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --bg-page: #f7f4ee;
+            --bg-card: #fdfbf7;
+            --bg-raised: #efe9df;
+            --border-hairline: rgba(31, 27, 22, 0.10);
+            --border-strong: rgba(31, 27, 22, 0.22);
+            --text-primary: #1f1b16;
+            --text-secondary: #5e554a;
+            --text-muted: #7b7266;
+            --accent: #1d4ed8;
+            --accent-hover: #1e40af;
+            --accent-soft: rgba(29, 78, 216, 0.08);
+            --ease: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
         body {
-            background: linear-gradient(135deg, #a5c7ff, #e0ecff);
+            margin: 0;
+            background-color: var(--bg-page);
+            color: var(--text-primary);
+            font-family: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            font-size: 15px;
+            line-height: 1.5;
             min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .topbar {
+            height: 56px;
+            border-bottom: 1px solid var(--border-hairline);
+            background-color: var(--bg-card);
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 40px 10px;
-            font-family: 'Poppins', sans-serif;
+            padding: 0 24px;
         }
 
-        .box-wrapper {
-            background: white;
-            border-radius: 18px;
-            border: 1px solid rgba(0, 0, 0, 0.07);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-            max-width: 1000px;
+        .topbar-inner {
             width: 100%;
-            padding: 40px;
+            max-width: 1080px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
         }
 
-        .illustration img {
-            width: 100%;
-            max-width: 400px;
-            border-radius: 10px;
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text-primary);
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: -0.01em;
         }
 
-        @media(max-width: 768px) {
-            .illustration {
-                text-align: center;
-                margin-bottom: 20px;
+        .brand-mark {
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            background-color: var(--text-primary);
+            color: var(--bg-card);
+            display: grid;
+            place-items: center;
+        }
+
+        .meta-tag {
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 12px;
+            color: var(--text-muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .main-shell {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            animation: pageEnter 320ms var(--ease) both;
+        }
+
+        @keyframes pageEnter {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
             }
         }
 
+        .layout-grid {
+            width: 100%;
+            max-width: 1080px;
+            display: grid;
+            grid-template-columns: 5fr 7fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        .intro-col {
+            padding-top: 8px;
+        }
+
+        h1 {
+            margin: 0 0 12px 0;
+            font-size: 32px;
+            line-height: 1.15;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: var(--text-primary);
+        }
+
+        .subtitle {
+            margin: 0 0 24px 0;
+            font-size: 15px;
+            line-height: 1.55;
+            color: var(--text-secondary);
+            max-width: 42ch;
+        }
+
+        .tracks-panel {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-hairline);
+            border-radius: 12px;
+            padding: 16px 20px;
+            box-shadow: 0 1px 2px rgba(31, 27, 22, 0.04);
+        }
+
+        .panel-label {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            margin: 0 0 12px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .track-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .track-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 36px;
+            border-top: 1px solid var(--border-hairline);
+            font-size: 14px;
+            color: var(--text-primary);
+        }
+
+        .track-left {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .track-index {
+            font-family: "IBM Plex Mono", monospace;
+            font-size: 12px;
+            color: var(--text-muted);
+            font-variant-numeric: tabular-nums;
+            width: 20px;
+        }
+
+        .track-domain {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .profile-preview {
+            margin-top: 16px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            background-color: var(--bg-raised);
+            border: 1px solid var(--border-hairline);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        .profile-preview strong {
+            font-weight: 500;
+            color: var(--text-primary);
+            font-family: "IBM Plex Mono", monospace;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .form-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-hairline);
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 8px 24px rgba(31, 27, 22, 0.05);
+        }
+
+        .form-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border-hairline);
+        }
+
+        .form-title {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .fields-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .field-full {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        label svg {
+            color: var(--text-muted);
+            flex-shrink: 0;
+        }
+
+        input, select {
+            height: 40px;
+            width: 100%;
+            padding: 0 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border-strong);
+            background-color: #ffffff;
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 14px;
+            font-variant-numeric: tabular-nums;
+            transition: border-color 150ms var(--ease), box-shadow 150ms var(--ease), background-color 150ms var(--ease);
+        }
+
+        input:hover, select:hover {
+            border-color: rgba(31, 27, 22, 0.36);
+        }
+
+        input:focus-visible, select:focus-visible {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px var(--accent-soft);
+        }
+
+        .submit-row {
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        .hint-text {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
         .btn-primary {
-            background: #3b82f6;
+            height: 44px;
+            padding: 0 20px;
+            border-radius: 8px;
             border: none;
+            background-color: var(--text-primary);
+            color: var(--bg-card);
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            min-width: 176px;
+            transition: background-color 150ms var(--ease), transform 120ms var(--ease);
         }
 
         .btn-primary:hover {
-            background: #2563eb;
+            background-color: var(--accent);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-primary:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        @media (max-width: 900px) {
+            .layout-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .topbar .meta-tag {
+                display: none;
+            }
+
+            .main-shell {
+                padding: 16px;
+            }
+
+            .fields-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .submit-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
         }
     </style>
 </head>
-
 <body>
-
-    <div class="box-wrapper">
-        <div class="row align-items-center">
-
-            <!-- Illustration Column -->
-            <div class="col-md-6 illustration d-none d-md-block text-center">
-                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" alt="Career Illustration">
-            </div>
-
-            <!-- Form Column -->
-            <div class="col-md-6">
-
-                <h3 class="fw-bold mb-3 text-center text-md-start">Career Input Form</h3>
-
-                <form action="/predict" method="post">
-
-                    <div class="mb-3">
-                        <label class="form-label">Age</label>
-                        <input type="number" class="form-control" name="age" placeholder="Enter your age" required>
-                    </div>
-
-                    <div class="mb-3">
-                        <label class="form-label">Programming Skills</label>
-                        <select class="form-select" name="programming" required>
-                            <option>Low</option>
-                            <option>Medium</option>
-                            <option>High</option>
-                        </select>
-                    </div>
-
-                    <div class="mb-3">
-                        <label class="form-label">Math Skills</label>
-                        <select class="form-select" name="math" required>
-                            <option>Low</option>
-                            <option>Medium</option>
-                            <option>High</option>
-                        </select>
-                    </div>
-
-                    <div class="mb-3">
-                        <label class="form-label">Communication</label>
-                        <select class="form-select" name="communication" required>
-                            <option>Low</option>
-                            <option>Medium</option>
-                            <option>High</option>
-                        </select>
-                    </div>
-
-                    <div class="mb-3">
-                        <label class="form-label">Creativity</label>
-                        <select class="form-select" name="creativity" required>
-                            <option>Low</option>
-                            <option>Medium</option>
-                            <option>High</option>
-                        </select>
-                    </div>
-
-                    <div class="mb-4">
-                        <label class="form-label">Interests</label>
-                        <select class="form-select" name="interests" required>
-                            <option>Tech</option>
-                            <option>Business</option>
-                            <option>Design</option>
-                            <option>Science</option>
-                            <option>Social</option>
-                        </select>
-                    </div>
-
-                    <div class="mb-3">
-                        <label class="form-label">Study Hours (per week)</label>
-                        <input type="number" class="form-control" name="study_hours" placeholder="e.g., 10" required
-                            min="1" max="80">
-                    </div>
-
-
-                    <button type="submit" class="btn btn-primary w-100 py-2">
-                        Predict Career
-                    </button>
-                </form>
-            </div>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="/">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/>
+                    </svg>
+                </span>
+                <span>Career Path Predictor</span>
+            </a>
+            <span class="meta-tag">Random Forest · 5 tracks</span>
         </div>
-    </div>
+    </header>
 
+    <main class="main-shell">
+        <div class="layout-grid">
+            <section class="intro-col">
+                <h1>Evaluate your career fit</h1>
+                <p class="subtitle">Enter your skill levels, primary interest, and weekly study hours to compare fit across five technical and analytical career tracks.</p>
+
+                <div class="tracks-panel">
+                    <div class="panel-label">
+                        <span>Evaluated career tracks</span>
+                        <span class="meta-tag">05 roles</span>
+                    </div>
+                    <ul class="track-list">
+                        <li class="track-item">
+                            <span class="track-left"><span class="track-index">01</span>Software Engineer</span>
+                            <span class="track-domain">Systems &amp; code</span>
+                        </li>
+                        <li class="track-item">
+                            <span class="track-left"><span class="track-index">02</span>Data Scientist</span>
+                            <span class="track-domain">Models &amp; math</span>
+                        </li>
+                        <li class="track-item">
+                            <span class="track-left"><span class="track-index">03</span>UI/UX Designer</span>
+                            <span class="track-domain">Design &amp; craft</span>
+                        </li>
+                        <li class="track-item">
+                            <span class="track-left"><span class="track-index">04</span>Business Analyst</span>
+                            <span class="track-domain">Strategy &amp; data</span>
+                        </li>
+                        <li class="track-item">
+                            <span class="track-left"><span class="track-index">05</span>Psychologist</span>
+                            <span class="track-domain">People &amp; research</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="profile-preview" id="liveSummary">
+                    <span>Current profile</span>
+                    <strong id="summaryText">Age -- · -- hrs/wk · Tech</strong>
+                </div>
+            </section>
+
+            <section class="form-card">
+                <div class="form-header">
+                    <h2 class="form-title">Student profile</h2>
+                    <span class="meta-tag">7 inputs</span>
+                </div>
+
+                <form action="/predict" method="post" id="careerForm">
+                    <div class="fields-grid">
+                        <div class="field">
+                            <label for="age">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/>
+                                </svg>
+                                Age
+                            </label>
+                            <input type="number" id="age" name="age" placeholder="22" min="15" max="80" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="study_hours">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+                                </svg>
+                                Study hours per week
+                            </label>
+                            <input type="number" id="study_hours" name="study_hours" placeholder="16" min="1" max="80" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="programming">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+                                </svg>
+                                Programming skills
+                            </label>
+                            <select id="programming" name="programming" required>
+                                <option value="Low">Low</option>
+                                <option value="Medium">Medium</option>
+                                <option value="High">High</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="math">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/>
+                                </svg>
+                                Math skills
+                            </label>
+                            <select id="math" name="math" required>
+                                <option value="Low">Low</option>
+                                <option value="Medium">Medium</option>
+                                <option value="High">High</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="communication">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                                </svg>
+                                Communication
+                            </label>
+                            <select id="communication" name="communication" required>
+                                <option value="Low">Low</option>
+                                <option value="Medium">Medium</option>
+                                <option value="High">High</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="creativity">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                                </svg>
+                                Creativity
+                            </label>
+                            <select id="creativity" name="creativity" required>
+                                <option value="Low">Low</option>
+                                <option value="Medium">Medium</option>
+                                <option value="High">High</option>
+                            </select>
+                        </div>
+
+                        <div class="field field-full">
+                            <label for="interests">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+                                </svg>
+                                Primary interest
+                            </label>
+                            <select id="interests" name="interests" required>
+                                <option value="Tech">Tech</option>
+                                <option value="Business">Business</option>
+                                <option value="Design">Design</option>
+                                <option value="Science">Science</option>
+                                <option value="Social">Social</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="submit-row">
+                        <span class="hint-text">Scores all 5 roles with probability breakdown</span>
+                        <button type="submit" class="btn-primary">
+                            <span>Predict career</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            const ageEl = document.getElementById("age");
+            const hoursEl = document.getElementById("study_hours");
+            const interestEl = document.getElementById("interests");
+            const summaryEl = document.getElementById("summaryText");
+
+            function updateSummary() {
+                const ageVal = ageEl.value ? ageEl.value : "--";
+                const hrsVal = hoursEl.value ? hoursEl.value : "--";
+                const intVal = interestEl.value || "Tech";
+                summaryEl.textContent = `Age ${ageVal} · ${hrsVal} hrs/wk · ${intVal}`;
+            }
+
+            ageEl.addEventListener("input", updateSummary);
+            hoursEl.addEventListener("input", updateSummary);
+            interestEl.addEventListener("change", updateSummary);
+        })();
+    </script>
 </body>
-
 </html>
